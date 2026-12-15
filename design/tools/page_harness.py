@@ -12,9 +12,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PAGE = ROOT / "iwan" / "iwan" / "page" / "iwan"
 
-tr = {r[0]: r[1] for r in csv.reader((ROOT / "iwan" / "translations" / "ar.csv").open(encoding="utf-8")) if r}
+# Same keys Frappe builds: "text:context" when a row has a context.
+tr = {(r[0] + ":" + r[2] if len(r) > 2 and r[2] else r[0]): r[1] for r in csv.reader((ROOT / "iwan" / "translations" / "ar.csv").open(encoding="utf-8")) if r}
 # Arabic that ERPNext itself ships for these names (mock copy for the preview only).
 tr.update({
+	"Settings": "الإعدادات", "Save": "حفظ",
 	"Selling": "المبيعات", "Buying": "المشتريات", "Stock": "المخزون", "Accounting": "الحسابات",
 	"Assets": "الأصول", "Projects": "المشاريع",
 	"Customer": "العميل", "Quotation": "عرض سعر", "Sales Order": "أمر البيع", "Delivery Note": "إذن تسليم",
@@ -37,8 +39,8 @@ tr.update({
 })
 
 STUB = """
-window.__ = function (s, args) {
-	var t = (window.IWAN_TR[s] || s);
+window.__ = function (s, args, ctx) {
+	var t = (ctx && window.IWAN_TR[s + ":" + ctx]) || window.IWAN_TR[s] || s;
 	(args || []).forEach(function (a, i) { t = t.replace("{" + i + "}", a); });
 	return t;
 };
@@ -47,7 +49,14 @@ var noRead = (params.get("noread") || "").split(",");
 window.IWAN_LOG = [];
 window.frappe = {
 	pages: { iwan: {} }, // Desk creates this object before it runs the page script
-	ui: { make_app_page: function (o) {
+	get_route: function () { return (window.IWAN_ROUTE || "iwan").split("/"); },
+	msgprint: function (m) { IWAN_LOG.push(["msgprint", m]); },
+	ui: {
+	ThemeSwitcher: function () { this.show = function () {
+		IWAN_LOG.push(["theme-switcher"]);
+		var h = document.documentElement; h.setAttribute("data-theme", h.getAttribute("data-theme") === "dark" ? "light" : "dark");
+	}; },
+	make_app_page: function (o) {
 		o.parent.innerHTML = '<div class="page-head"><h1>' + o.title + '</h1></div><div class="layout-main-section"></div>';
 		var m = o.parent.querySelector(".layout-main-section");
 		return { main: { get: function () { return m; } } };
@@ -101,7 +110,9 @@ html = f"""<!DOCTYPE html>
   @media (max-width: 767.98px) {{ .layout-main-section {{ padding: 0 8px 16px; }} }}
   html.no-motion * {{ animation: none !important; transition: none !important; }}
 </style>
+<style>{(ROOT / "iwan" / "public" / "css" / "iwan.css").read_text(encoding="utf-8")}</style>
 <style>{(PAGE / "iwan.css").read_text(encoding="utf-8")}</style>
+<script>{(ROOT / "iwan" / "public" / "js" / "iwan.js").read_text(encoding="utf-8")}</script>
 </head>
 <body>
 <div class="preview-note">معاينة لصفحة إيوان ببيانات وهمية، من غير ERPNext. نفس ملفات الصفحة اللي في التطبيق.</div>
