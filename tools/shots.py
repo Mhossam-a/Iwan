@@ -94,6 +94,16 @@ SHOTS = [
     ("corridor-1440-light", "workspace-selling", 1440, 900, 1, dict(theme="light", open="path")),
     ("corridor-1440-dark", "sales-invoice", 1440, 900, 1, dict(theme="dark", open="path2")),
     ("corridor-390-light", "workspace-stock", 390, 844, 2, dict(theme="light", open="path")),
+    # إعدادات رواق
+    ("settings-1440-light", "rewaq-settings", 1440, 900, 1, dict(theme="light")),
+    ("settings-1440-dark", "rewaq-settings", 1440, 900, 1, dict(theme="dark")),
+    ("settings-390-light", "rewaq-settings", 390, 844, 2, dict(theme="light")),
+    ("settings-390-dark", "rewaq-settings", 390, 844, 2, dict(theme="dark")),
+    ("settings-390-text-xl", "rewaq-settings", 390, 844, 2, dict(theme="light", text="xl")),
+    ("settings-broken-1440-light", "rewaq-settings", 1440, 900, 1, dict(theme="light", **{"break": "corridor"})),
+    ("settings-off-1440-light", "rewaq-settings", 1440, 900, 1, dict(theme="light", rewaq="off")),
+    ("dock-icons-1440-light", "workspace-selling", 1440, 900, 1, dict(theme="light", dock="icons")),
+    ("workspace-1440-text-xl", "workspace-selling", 1440, 900, 1, dict(theme="light", text="xl")),
     # مساحة المشاريع
     ("projects-1440-light", "workspace-projects", 1440, 2000, 1, dict(theme="light")),
     ("projects-1440-dark", "workspace-projects", 1440, 2000, 1, dict(theme="dark")),
@@ -158,6 +168,15 @@ for theme in ("light", "dark"):
     AUDITS.append(("workspace-selling", 1440, dict(theme=theme, open="appearance", audit=1)))
     AUDITS.append(("workspace-selling", 1440, dict(theme=theme, q="سعر", audit=1)))
     AUDITS.append(("workspace-selling", 390, dict(theme=theme, open="menu", audit=1)))
+    for accent in ("lapis", "walnut", "graphite"):
+        for width in (1440, 390):
+            AUDITS.append(("rewaq-settings", width, dict(theme=theme, accent=accent, audit=1)))
+    for width in (1440, 390):
+        AUDITS.append(("rewaq-settings", width, dict(theme=theme, text="xl", audit=1)))
+        AUDITS.append(("workspace-selling", width, dict(theme=theme, text="xl", audit=1)))
+    AUDITS.append(("workspace-selling", 1440, dict(theme=theme, dock="icons", audit=1)))
+    AUDITS.append(("rewaq-settings", 1440, dict(theme=theme, rewaq="off", audit=1)))
+    AUDITS.append(("rewaq-settings", 1440, dict(theme=theme, audit=1, **{"break": "corridor"})))
     AUDITS.append(("workspace-selling", 1440, dict(theme=theme, open="path", audit=1)))
     AUDITS.append(("sales-invoice", 1440, dict(theme=theme, open="path2", audit=1)))
     AUDITS.append(("workspace-stock", 390, dict(theme=theme, open="path", audit=1)))

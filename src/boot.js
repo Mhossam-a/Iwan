@@ -49,6 +49,7 @@
     };
   }
   var PROPS = { accent: '--rw-accent', hover: '--rw-accent-hover', on: '--rw-on-accent', soft: '--rw-accent-soft', line: '--rw-accent-line', ink: '--rw-accent-ink' };
+  function flag(name, val, on) { if (on) d.setAttribute(name, val); else d.removeAttribute(name); }
   function apply(s) {
     var mode = s.mode || 'light';
     var dark = mode === 'dark' || (mode === 'automatic' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
@@ -56,6 +57,11 @@
     d.setAttribute('data-theme-mode', mode);
     d.setAttribute('data-theme', dark ? 'dark' : 'light');
     d.setAttribute('data-rw-accent', s.accent || 'lapis');
+    /* إعدادات القراءة والتنقل والحركة: علامات على <html> قبل أول رسم، فمفيش قفزة بعد التحميل */
+    flag('data-rw-text', s.text, s.text === 'lg' || s.text === 'xl');
+    flag('data-rw-dock', 'icons', s.dock === 'icons');
+    flag('data-rw-recent', 'off', s.recent === 'off');
+    flag('data-rw-motion', 'none', s.motion === 'none');
     var k, info = null;
     for (k in PROPS) d.style.removeProperty(PROPS[k]);
     if (s.accent === 'custom' && /^#[0-9a-f]{6}$/i.test(s.custom || '')) {
@@ -70,9 +76,11 @@
   if (p.get('theme')) s.mode = p.get('theme');
   if (p.get('accent')) s.accent = p.get('accent');
   if (p.get('custom')) { s.accent = 'custom'; s.custom = '#' + p.get('custom'); }
+  ['text', 'dock', 'recent', 'motion'].forEach(function (k) { if (p.get(k)) s[k] = p.get(k); });
   if (p.has('shot')) d.setAttribute('data-shot', '');
   /* مفتاح الإيقاف: ?rewaq=off أو rewaq-off=1 في التخزين. من غير data-rw مفيش ولا قاعدة من قواعد الإصلاح بتشتغل،
      وفي Desk كل CSS الثيم تحت :root[data-rw]، فـERPNext بيرجع لشكله الأصلي من غير ما حاجة تتكسر */
+  if (p.get('rewaq') === 'on') { try { localStorage.removeItem('rewaq-off'); } catch (e) { /* نكمّل */ } }
   var off = p.get('rewaq') === 'off';
   try { off = off || localStorage.getItem('rewaq-off') === '1'; } catch (e) { /* نكمّل */ }
   if (!off) d.setAttribute('data-rw', '');

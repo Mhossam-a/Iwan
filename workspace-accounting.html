@@ -59,6 +59,7 @@
     };
   }
   var PROPS = { accent: '--rw-accent', hover: '--rw-accent-hover', on: '--rw-on-accent', soft: '--rw-accent-soft', line: '--rw-accent-line', ink: '--rw-accent-ink' };
+  function flag(name, val, on) { if (on) d.setAttribute(name, val); else d.removeAttribute(name); }
   function apply(s) {
     var mode = s.mode || 'light';
     var dark = mode === 'dark' || (mode === 'automatic' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
@@ -66,6 +67,11 @@
     d.setAttribute('data-theme-mode', mode);
     d.setAttribute('data-theme', dark ? 'dark' : 'light');
     d.setAttribute('data-rw-accent', s.accent || 'lapis');
+    /* إعدادات القراءة والتنقل والحركة: علامات على <html> قبل أول رسم، فمفيش قفزة بعد التحميل */
+    flag('data-rw-text', s.text, s.text === 'lg' || s.text === 'xl');
+    flag('data-rw-dock', 'icons', s.dock === 'icons');
+    flag('data-rw-recent', 'off', s.recent === 'off');
+    flag('data-rw-motion', 'none', s.motion === 'none');
     var k, info = null;
     for (k in PROPS) d.style.removeProperty(PROPS[k]);
     if (s.accent === 'custom' && /^#[0-9a-f]{6}$/i.test(s.custom || '')) {
@@ -80,9 +86,11 @@
   if (p.get('theme')) s.mode = p.get('theme');
   if (p.get('accent')) s.accent = p.get('accent');
   if (p.get('custom')) { s.accent = 'custom'; s.custom = '#' + p.get('custom'); }
+  ['text', 'dock', 'recent', 'motion'].forEach(function (k) { if (p.get(k)) s[k] = p.get(k); });
   if (p.has('shot')) d.setAttribute('data-shot', '');
   /* مفتاح الإيقاف: ?rewaq=off أو rewaq-off=1 في التخزين. من غير data-rw مفيش ولا قاعدة من قواعد الإصلاح بتشتغل،
      وفي Desk كل CSS الثيم تحت :root[data-rw]، فـERPNext بيرجع لشكله الأصلي من غير ما حاجة تتكسر */
+  if (p.get('rewaq') === 'on') { try { localStorage.removeItem('rewaq-off'); } catch (e) { /* نكمّل */ } }
   var off = p.get('rewaq') === 'off';
   try { off = off || localStorage.getItem('rewaq-off') === '1'; } catch (e) { /* نكمّل */ }
   if (!off) d.setAttribute('data-rw', '');
@@ -196,6 +204,7 @@ bdi{unicode-bidi:isolate}
 :focus-visible{outline:2px solid var(--rw-focus); outline-offset:2px}
 .rw-vh{position:absolute!important; inline-size:1px; block-size:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0}
 .rw-icon{inline-size:20px; block-size:20px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; flex:none}
+.rw-icon .duo{fill:currentColor; fill-opacity:.18; stroke:none}
 .rw-skip{
   position:absolute; z-index:100; inset-inline-start:var(--rw-s-4); inset-block-start:-80px;
   padding:8px 14px; border-radius:var(--rw-r-sm); background:var(--rw-accent); color:var(--rw-on-accent);
@@ -280,14 +289,21 @@ kbd{
 .rw-dock ul{gap:4px}
 /* علامة «أنت هنا» في الـDock: قوس فوق، زي أقواس الرواق */
 .rw-dock__link{
-  display:flex; flex-direction:column; align-items:center; gap:3px; padding:9px 2px 7px;
-  border-radius:22px 22px 8px 8px; color:var(--rw-ink-2); text-decoration:none;
-  font-size:var(--rw-fs-xs); line-height:1.35; text-align:center;
+  display:flex; flex-direction:column; align-items:center; gap:4px; padding:5px 2px 7px; border-radius:var(--rw-r-md);
+  color:var(--rw-ink-2); text-decoration:none; font-size:var(--rw-fs-xs); line-height:1.35; text-align:center;
 }
-.rw-dock__link .rw-icon{inline-size:20px; block-size:20px; color:var(--rw-ink-3)}
-.rw-dock__link:hover{background:var(--rw-surface); color:var(--rw-ink)}
-.rw-dock__link[aria-current]{background:var(--rw-surface); color:var(--rw-accent-ink); font-weight:600; box-shadow:inset 0 0 0 1px var(--rw-accent-line)}
-.rw-dock__link[aria-current] .rw-icon{color:var(--rw-accent-ink)}
+/* البلاطة بشكل قوس (نفس شعار رواق): رمادي هادي عادي، وبلون التمييز للوحدة اللي إنت فيها */
+.rw-dock__tile{
+  display:grid; place-items:center; inline-size:46px; block-size:36px; border-radius:18px 18px 8px 8px;
+  color:var(--rw-ink-2); transform-origin:50% 100%;
+  transition:background-color var(--rw-dur) var(--rw-ease), color var(--rw-dur) var(--rw-ease), box-shadow var(--rw-dur) var(--rw-ease), transform 120ms var(--rw-ease);
+}
+.rw-dock__tile .rw-icon{inline-size:23px; block-size:23px; stroke-width:1.6}
+.rw-dock__link:hover{color:var(--rw-ink)}
+.rw-dock__link:hover .rw-dock__tile{background:var(--rw-surface); color:var(--rw-ink); box-shadow:0 0 0 1px var(--rw-line-strong); transform:translateY(-2px)}
+.rw-dock__link:active .rw-dock__tile{transform:scale(.93)}
+.rw-dock__link[aria-current]{color:var(--rw-ink); font-weight:700}
+.rw-dock__link[aria-current] .rw-dock__tile{background:var(--rw-accent); color:var(--rw-on-accent); box-shadow:0 4px 10px -4px var(--rw-accent); transform:none}
 .rw-modnav{grid-row:2; overflow-y:auto; display:flex; flex-direction:column; padding:var(--rw-s-4) var(--rw-s-3)}
 .rw-modnav__title{font-size:var(--rw-fs-md); font-weight:700; padding-inline:var(--rw-s-3); margin-block-end:var(--rw-s-2)}
 .rw-modnav__link{
@@ -382,6 +398,15 @@ kbd{
 .rw-color input{inline-size:44px; block-size:28px; padding:0 2px; border:1px solid var(--rw-line-strong); border-radius:var(--rw-r-sm); background:var(--rw-surface); cursor:pointer}
 .rw-contrast{font-size:var(--rw-fs-xs); color:var(--rw-ink-2); min-block-size:1em}
 .rw-contrast:empty{display:none}
+.rw-pop__more{display:flex; align-items:center; gap:8px; min-block-size:36px; margin-block-start:4px; padding-block-start:8px; border-block-start:1px solid var(--rw-line); color:var(--rw-accent-ink); font-weight:600; text-decoration:none}
+.rw-pop__more .rw-icon{inline-size:18px; block-size:18px}
+.rw-pop__more:hover{text-decoration:underline; text-underline-offset:3px}
+/* شريط المراجعة في صفحة الإعدادات: الأمثلة روابط */
+.rw-review__ex{display:flex; flex-wrap:wrap; align-items:center; gap:6px}
+a.rw-chip{text-decoration:none}
+a.rw-chip[aria-current] span{background:#EEF1F5; border-color:#EEF1F5; color:#1B2028; font-weight:600}
+a.rw-chip:focus-visible{outline:none}
+a.rw-chip:focus-visible span{outline:2px solid #9CC2F5; outline-offset:2px}
 
 /* 4) الأزرار ------------------------------------------------------------ */
 .rw-btn{
@@ -407,6 +432,10 @@ kbd{
   .rw-brand, .rw-avatar{position:relative}
   .rw-brand::after, .rw-avatar::after{content:""; position:absolute; inset:-5px}
   .rw-path__link{padding-block:12px}
+  /* اختيارات المظهر والإعدادات على اللمس */
+  .rw-seg span{padding-block:12px}
+  .rw-swatch{min-block-size:44px}
+  .rw-color input{block-size:44px}
 }
 
 /* 5) الحالة: اسم + شكل + لون (اللون وحده لا يكفي) ----------------------- */
@@ -806,6 +835,85 @@ mark.rw-hl{background:var(--rw-warn-bg); color:inherit; border-radius:2px; box-s
 .rw-allclear__title{font-weight:600}
 .rw-allclear__text{font-size:var(--rw-fs-sm)}
 
+/* 8c) إعدادات رواق ------------------------------------------------------ */
+/* حجم الكتابة: 14px هو الأساس. «أكبر» و«كبير» اختيار للمستخدم بس */
+:root[data-rw-text="lg"]{--rw-fs-xs:13px; --rw-fs-sm:14px; --rw-fs-md:15px; --rw-fs-lg:17px; --rw-fs-xl:21px}
+:root[data-rw-text="xl"]{--rw-fs-xs:14px; --rw-fs-sm:15px; --rw-fs-md:16px; --rw-fs-lg:18px; --rw-fs-xl:22px; --rw-fs-2xl:26px}
+/* الـDock أيقونات بس: الاسم بيظهر في تلميح جنبه عند الإشارة أو التركيز، وقارئ الشاشة بيقراه على طول */
+:root[data-rw-dock="icons"]{--rw-sidebar-w:276px}
+[data-rw-dock="icons"] .rw-sidebar{grid-template-columns:60px minmax(0,1fr)}
+[data-rw-dock="icons"] .rw-dock{overflow:visible; position:relative; z-index:3; padding-inline:4px}
+[data-rw-dock="icons"] .rw-dock__link{position:relative; padding-block:4px}
+[data-rw-dock="icons"] .rw-dock__label{position:absolute; inline-size:1px; block-size:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
+[data-rw-dock="icons"] .rw-dock__link::after{
+  content:attr(data-label); position:absolute; inset-block-start:50%; inset-inline-start:calc(100% + 6px); translate:0 -50%;
+  padding:4px 10px; border-radius:var(--rw-r-sm); background:var(--rw-ink); color:var(--rw-canvas); font-size:var(--rw-fs-sm); font-weight:600; white-space:nowrap;
+  opacity:0; pointer-events:none; transition:opacity 120ms var(--rw-ease);
+}
+[data-rw-dock="icons"] .rw-dock__link:hover::after, [data-rw-dock="icons"] .rw-dock__link:focus-visible::after{opacity:1}
+[data-rw-recent="off"] .rw-modnav__recent{display:none}
+
+.rw-settings{display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:var(--rw-s-6); align-items:start}
+.rw-settings__main{display:flex; flex-direction:column; gap:var(--rw-s-5); min-inline-size:0}
+.rw-set{background:var(--rw-surface); border:1px solid var(--rw-line); border-radius:var(--rw-r-lg); padding:var(--rw-s-2) var(--rw-s-5); scroll-margin-block-start:calc(var(--rw-topbar-h) + 16px)}
+.rw-set > h2{display:flex; align-items:center; gap:var(--rw-s-2); padding-block:var(--rw-s-4) var(--rw-s-1); font-size:var(--rw-fs-lg)}
+.rw-set__item{display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:var(--rw-s-3) var(--rw-s-6); padding-block:var(--rw-s-4)}
+.rw-set__item + .rw-set__item{border-block-start:1px solid var(--rw-line)}
+.rw-set__item--wide{grid-template-columns:minmax(0,1fr)}
+.rw-set__name{font-weight:600}
+.rw-set__desc{margin-block-start:2px; font-size:var(--rw-fs-sm); color:var(--rw-ink-2); max-inline-size:62ch}
+.rw-set .rw-seg{min-inline-size:240px}
+.rw-set .rw-seg span{padding:6px 10px}
+.rw-set .rw-swatches{grid-template-columns:repeat(4, minmax(0,1fr))}
+.rw-set .rw-color{justify-content:flex-start}
+.rw-set__actions{display:flex; flex-wrap:wrap; gap:var(--rw-s-2)}
+/* مفتاح تشغيل/إيقاف: الحالة باين من مكان الدائرة، مش من اللون بس */
+.rw-switch{display:flex; align-items:center; gap:10px; cursor:pointer}
+.rw-switch input{position:absolute; opacity:0; inline-size:1px; block-size:1px; margin:0}
+.rw-switch__track{position:relative; flex:none; inline-size:40px; block-size:24px; border-radius:12px; background:var(--rw-sunken); box-shadow:inset 0 0 0 1.5px var(--rw-line-strong); transition:background-color var(--rw-dur) var(--rw-ease)}
+.rw-switch__track::after{content:""; position:absolute; inset-block-start:4px; inset-inline-start:4px; inline-size:16px; block-size:16px; border-radius:50%; background:var(--rw-ink-2); transition:transform 160ms var(--rw-ease), background-color var(--rw-dur) var(--rw-ease)}
+.rw-switch input:checked + .rw-switch__track{background:var(--rw-accent); box-shadow:none}
+.rw-switch input:checked + .rw-switch__track::after{background:var(--rw-on-accent); transform:translateX(16px)}
+[dir="rtl"] .rw-switch input:checked + .rw-switch__track::after{transform:translateX(-16px)}
+.rw-switch input:focus-visible + .rw-switch__track{outline:2px solid var(--rw-focus); outline-offset:2px}
+.rw-switch__state{font-size:var(--rw-fs-sm); color:var(--rw-ink-2); min-inline-size:5ch}
+.rw-switch input:not(:checked) ~ .rw-switch__state .rw-on, .rw-switch input:checked ~ .rw-switch__state .rw-off{display:none}
+/* حالة أجزاء رواق */
+.rw-parts{list-style:none; margin:0; padding:0; display:flex; flex-direction:column}
+.rw-parts li{display:flex; align-items:center; justify-content:space-between; gap:var(--rw-s-3); padding-block:8px}
+.rw-parts li + li{border-block-start:1px dashed var(--rw-line)}
+/* رواق متوقف: رسالة واضحة وزرار يرجّعه */
+.rw-offnote{display:none; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:var(--rw-s-3); padding:var(--rw-s-4) var(--rw-s-5); border:1px solid var(--rw-warn-line); border-radius:var(--rw-r-lg); background:var(--rw-warn-bg); color:var(--rw-warn-fg)}
+[data-rw-off] .rw-offnote{display:flex}
+.rw-offnote__title{font-weight:700}
+.rw-offnote p{color:var(--rw-ink)}
+/* إعدادات الموقع: قراءة بس */
+.rw-sitecfg{margin:0; display:flex; flex-direction:column}
+.rw-sitecfg > div{display:flex; justify-content:space-between; gap:var(--rw-s-3); padding-block:8px}
+.rw-sitecfg > div + div{border-block-start:1px dashed var(--rw-line)}
+.rw-sitecfg dt{color:var(--rw-ink-2)}
+.rw-sitecfg dd{margin:0; font-weight:600}
+/* المعاينة */
+.rw-settings__side{position:sticky; inset-block-start:calc(var(--rw-topbar-h) + 24px); display:flex; flex-direction:column; gap:var(--rw-s-3)}
+.rw-settings__side > h2{font-size:var(--rw-fs-md)}
+.rw-preview{display:flex; flex-direction:column; gap:var(--rw-s-3); padding:var(--rw-s-4); background:var(--rw-surface); border:1px solid var(--rw-line); border-radius:var(--rw-r-lg)}
+.rw-preview__head{display:flex; align-items:center; gap:var(--rw-s-3)}
+.rw-preview__head .rw-dock__tile{background:var(--rw-accent); color:var(--rw-on-accent)}
+.rw-preview__title{font-weight:700}
+.rw-preview__sub{font-size:var(--rw-fs-sm); color:var(--rw-ink-2)}
+.rw-preview__row{display:flex; flex-wrap:wrap; align-items:center; gap:var(--rw-s-2)}
+.rw-preview__text{font-size:var(--rw-fs-md); color:var(--rw-ink)}
+@media (max-width:1023.98px){
+  .rw-settings{grid-template-columns:minmax(0,1fr)}
+  .rw-settings__side{position:static}
+}
+@media (max-width:640px){
+  .rw-set{padding-inline:var(--rw-s-4)}
+  .rw-set__item{grid-template-columns:minmax(0,1fr)}
+  .rw-set .rw-seg{min-inline-size:0}
+  .rw-set .rw-swatches{grid-template-columns:1fr 1fr}
+}
+
 /* 9) الانتقال السريع (بديل شريط البحث) -------------------------------- */
 .rw-cmd{
   inline-size:min(620px, calc(100vw - 24px)); max-block-size:min(72vh, 580px); margin:10vh auto auto; padding:0;
@@ -945,9 +1053,29 @@ a:hover > .rw-go, a:focus-visible > .rw-go{opacity:1; transform:none}
 .rw-modal[open]{opacity:1; transform:none}
 @starting-style{ .rw-modal[open]{opacity:0; transform:translateY(-8px)} }
 @starting-style{ .rw-cmd[open]{opacity:0; transform:translateY(-8px)} }
+/* «انتقل إلى»: القايمة بتنزل وتظهر، والسهم بيلف لتحت لفوق */
+.rw-menu{
+  opacity:0; transform:translateY(-6px);
+  transition:opacity 140ms var(--rw-ease), transform 140ms var(--rw-ease), overlay 140ms allow-discrete, display 140ms allow-discrete;
+}
+.rw-menu:popover-open{opacity:1; transform:none}
+@starting-style{ .rw-menu:popover-open{opacity:0; transform:translateY(-6px)} }
+.rw-path__more .rw-icon{transition:transform 180ms var(--rw-ease)}
+.rw-path__more[aria-expanded="true"] .rw-icon{transform:rotate(180deg)}
+/* «إنت هنا»: القوس بيطلع مرة واحدة لما الصفحة تفتح، وخط القائمة بيتمد. بيقولك إنت وصلت فين */
+@keyframes rw-arch-in{ from{transform:translateY(5px) scaleY(.6); opacity:.35} to{transform:none; opacity:1} }
+@keyframes rw-bar-in{ from{transform:scaleY(0)} to{transform:none} }
+.rw-dock__link[aria-current] .rw-dock__tile{animation:rw-arch-in 280ms var(--rw-ease) both}
+.rw-modnav__link[aria-current]::before{animation:rw-bar-in 240ms 100ms var(--rw-ease) both}
 [data-rw-switching] *, [data-rw-switching] *::before, [data-rw-switching] *::after,
 [data-shot] *, [data-shot] *::before, [data-shot] *::after,
 [data-rw-audit] *, [data-rw-audit] *::before, [data-rw-audit] *::after{transition:none!important}
+/* التصوير والفحص والإعداد «من غير حركة»: مفيش ولا حركة، والعنصر بيظهر في شكله النهائي على طول */
+[data-shot] *, [data-shot] *::before, [data-shot] *::after,
+[data-rw-audit] *, [data-rw-audit] *::before, [data-rw-audit] *::after,
+[data-rw-motion="none"] *, [data-rw-motion="none"] *::before, [data-rw-motion="none"] *::after{animation:none!important}
+[data-rw-motion="none"] *, [data-rw-motion="none"] *::before, [data-rw-motion="none"] *::after{transition:none!important}
+[data-rw-motion="none"]::view-transition-old(root), [data-rw-motion="none"]::view-transition-new(root){animation:none}
 /* تبديل الفاتح/الغامق: مزج واحد للصفحة كلها بدل ما كل عنصر يتحرك لوحده */
 ::view-transition-old(root), ::view-transition-new(root){animation-duration:180ms}
 
@@ -994,6 +1122,13 @@ a:hover > .rw-go, a:focus-visible > .rw-go{opacity:1; transform:none}
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2 2 0 0 1 6 4h5v15H6a2 2 0 0 0-2 1.5z"/><path d="M20 5.5A2 2 0 0 0 18 4h-5v15h5a2 2 0 0 1 2 1.5z"/></symbol>
   <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-2.5 6a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/></symbol>
   <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9.5 12 4l9 5.5"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20.5h18"/></symbol>
+  <!-- أيقونات الوحدات: نفس السُمك، وكل أيقونة فيها جزء مليان خفيف (duo) علشان تتعرف من بعيد -->
+  <symbol id="m-selling" viewBox="0 0 24 24"><path class="duo" d="M4.5 4h15L21 9a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0z"/><path d="M4.5 4h15L21 9a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0z"/><path d="M5 12.2V20h14v-7.8"/><path d="M10 20v-4.5h4V20"/></symbol>
+  <symbol id="m-accounting" viewBox="0 0 24 24"><rect class="duo" x="8" y="6" width="8" height="3.5" rx="1"/><rect x="5" y="3" width="14" height="18" rx="2.5"/><rect x="8" y="6" width="8" height="3.5" rx="1"/><path d="M8.6 13h.01M12 13h.01M15.4 13h.01M8.6 16.8h.01M12 16.8h.01M15.4 16.8h.01" stroke-width="2.3"/></symbol>
+  <symbol id="m-buying" viewBox="0 0 24 24"><path class="duo" d="M6.3 7h13.4l-1.5 7.4H7.9z"/><path d="M3 4h2.2l2.4 10.6a1 1 0 0 0 1 .8h8.7a1 1 0 0 0 1-.78L20 7H6"/><circle cx="9.5" cy="19.2" r="1.4"/><circle cx="17" cy="19.2" r="1.4"/></symbol>
+  <symbol id="m-stock" viewBox="0 0 24 24"><rect class="duo" x="8.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="8.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="3.5" y="13" width="7" height="7" rx="1.2"/><rect x="13.5" y="13" width="7" height="7" rx="1.2"/><path d="M12 3.5v2.6M7 13v2.6M17 13v2.6"/></symbol>
+  <symbol id="m-assets" viewBox="0 0 24 24"><path class="duo" d="M5.5 20.5V5.5A1.5 1.5 0 0 1 7 4h6.5A1.5 1.5 0 0 1 15 5.5v15z"/><path d="M5.5 20.5V5.5A1.5 1.5 0 0 1 7 4h6.5A1.5 1.5 0 0 1 15 5.5v15"/><path d="M15 10h3.5a1.5 1.5 0 0 1 1.5 1.5v9"/><path d="M3 20.5h18"/><path d="M8.7 8h3.1M8.7 11.5h3.1M8.7 15h3.1"/></symbol>
+  <symbol id="m-projects" viewBox="0 0 24 24"><rect class="duo" x="3.5" y="4" width="17" height="16" rx="2.5"/><rect x="3.5" y="4" width="17" height="16" rx="2.5"/><path d="M7.5 8.6h5M10.5 12h6M7.5 15.4h4" stroke-width="2.3"/></symbol>
   <symbol id="i-history" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.6"/><path d="M4 4v4.6h4.6"/><path d="M12 8v4.2l2.8 1.8"/></symbol>
   <symbol id="i-apps" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></symbol>
   <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
@@ -1035,7 +1170,7 @@ a:hover > .rw-go, a:focus-visible > .rw-go{opacity:1; transform:none}
     <span class="rw-brand__mark"><svg class="rw-icon" aria-hidden="true"><use href="#i-arch"/></svg></span><span class="rw-brand__name">رواق</span>
   </a>
   <nav class="rw-path" aria-label="مكانك في النظام"><ol><li data-menu="modules"><a class="rw-path__link" href="workspace-accounting.html" aria-current="page">الحسابات</a></li></ol></nav>
-  <script type="application/json" id="rw-modules">{"current": "الحسابات", "modules": [{"label": "المبيعات", "href": "workspace-selling.html", "icon": "i-tag", "current": false}, {"label": "الحسابات", "href": "workspace-accounting.html", "icon": "i-ledger", "current": true}, {"label": "المشتريات", "href": "workspace-buying.html", "icon": "i-cart", "current": false}, {"label": "المخزون", "href": "workspace-stock.html", "icon": "i-box", "current": false}, {"label": "الأصول", "href": "workspace-assets.html", "icon": "i-building", "current": false}, {"label": "المشاريع", "href": "workspace-projects.html", "icon": "i-flag", "current": false}], "links": [{"label": "قيد يومية", "report": false, "current": false}, {"label": "سند دفع", "report": false, "current": false}, {"label": "فاتورة مبيعات", "report": false, "current": false}, {"label": "فاتورة مشتريات", "report": false, "current": false}, {"label": "دليل الحسابات", "report": false, "current": false}, {"label": "دفتر الأستاذ العام", "report": true, "current": false}, {"label": "ميزان المراجعة", "report": true, "current": false}]}</script>
+  <script type="application/json" id="rw-modules">{"current": "الحسابات", "modules": [{"label": "المبيعات", "href": "workspace-selling.html", "icon": "m-selling", "current": false}, {"label": "الحسابات", "href": "workspace-accounting.html", "icon": "m-accounting", "current": true}, {"label": "المشتريات", "href": "workspace-buying.html", "icon": "m-buying", "current": false}, {"label": "المخزون", "href": "workspace-stock.html", "icon": "m-stock", "current": false}, {"label": "الأصول", "href": "workspace-assets.html", "icon": "m-assets", "current": false}, {"label": "المشاريع", "href": "workspace-projects.html", "icon": "m-projects", "current": false}], "links": [{"label": "قيد يومية", "report": false, "current": false}, {"label": "سند دفع", "report": false, "current": false}, {"label": "فاتورة مبيعات", "report": false, "current": false}, {"label": "فاتورة مشتريات", "report": false, "current": false}, {"label": "دليل الحسابات", "report": false, "current": false}, {"label": "دفتر الأستاذ العام", "report": true, "current": false}, {"label": "ميزان المراجعة", "report": true, "current": false}]}</script>
   <button class="rw-search" id="cmd-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+G">
     <svg class="rw-icon" aria-hidden="true"><use href="#i-search"/></svg>
     <span class="rw-search__label">ابحث أو انتقل<span class="rw-search__more"> إلى قائمة أو مستند</span></span>
@@ -1062,11 +1197,12 @@ a:hover > .rw-go, a:focus-visible > .rw-go{opacity:1; transform:none}
           <label class="rw-swatch"><input type="radio" name="rw-accent" value="lapis"><span class="rw-swatch__dot" style="--dot:#22508F;--dot-dark:#8FB1E3" aria-hidden="true"></span>لازوردي</label>
           <label class="rw-swatch"><input type="radio" name="rw-accent" value="walnut"><span class="rw-swatch__dot" style="--dot:#6B4628;--dot-dark:#D5B391" aria-hidden="true"></span>جوزي</label>
           <label class="rw-swatch"><input type="radio" name="rw-accent" value="graphite"><span class="rw-swatch__dot" style="--dot:#323A45;--dot-dark:#C8D0DB" aria-hidden="true"></span>رصاصي</label>
-          <label class="rw-swatch"><input type="radio" name="rw-accent" value="custom"><span class="rw-swatch__dot" id="custom-dot" style="--dot:#0B5F96" aria-hidden="true"></span>لون شركتك</label>
+          <label class="rw-swatch"><input type="radio" name="rw-accent" value="custom"><span class="rw-swatch__dot" id="custom-dot" data-rw-dot style="--dot:#0B5F96" aria-hidden="true"></span>لون شركتك</label>
         </div>
       </fieldset>
-      <label class="rw-color" for="custom-color">اختيار لون الشركة<input type="color" id="custom-color" value="#0b5f96"></label>
-      <p class="rw-contrast" id="contrast-msg" aria-live="polite"></p>
+      <label class="rw-color" for="custom-color">اختيار لون الشركة<input type="color" id="custom-color" data-rw-color value="#0b5f96"></label>
+      <p class="rw-contrast" id="contrast-msg" data-rw-contrast aria-live="polite"></p>
+      <a class="rw-pop__more" href="rewaq-settings.html"><svg class="rw-icon" aria-hidden="true"><use href="#i-gear"/></svg>كل إعدادات رواق</a>
     </div>
     <button class="rw-avatar" type="button" data-mock="مثال تصميم: قائمة الحساب غير مصممة بعد." aria-label="حسابك: أحمد (مستخدم تجريبي)">أ</button>
   </div>
@@ -1083,12 +1219,12 @@ a:hover > .rw-go, a:focus-visible > .rw-go{opacity:1; transform:none}
   </div>
   <nav class="rw-dock" aria-label="وحدات ERPNext">
     <ul>
-      <li><a class="rw-dock__link" href="workspace-selling.html"><svg class="rw-icon" aria-hidden="true"><use href="#i-tag"/></svg><span>المبيعات</span></a></li>
-      <li><a class="rw-dock__link" href="workspace-accounting.html" aria-current="page"><svg class="rw-icon" aria-hidden="true"><use href="#i-ledger"/></svg><span>الحسابات</span></a></li>
-      <li><a class="rw-dock__link" href="workspace-buying.html"><svg class="rw-icon" aria-hidden="true"><use href="#i-cart"/></svg><span>المشتريات</span></a></li>
-      <li><a class="rw-dock__link" href="workspace-stock.html"><svg class="rw-icon" aria-hidden="true"><use href="#i-box"/></svg><span>المخزون</span></a></li>
-      <li><a class="rw-dock__link" href="workspace-assets.html"><svg class="rw-icon" aria-hidden="true"><use href="#i-building"/></svg><span>الأصول</span></a></li>
-      <li><a class="rw-dock__link" href="workspace-projects.html"><svg class="rw-icon" aria-hidden="true"><use href="#i-flag"/></svg><span>المشاريع</span></a></li>
+      <li><a class="rw-dock__link" href="workspace-selling.html" data-label="المبيعات"><span class="rw-dock__tile"><svg class="rw-icon" aria-hidden="true"><use href="#m-selling"/></svg></span><span class="rw-dock__label">المبيعات</span></a></li>
+      <li><a class="rw-dock__link" href="workspace-accounting.html" data-label="الحسابات" aria-current="page"><span class="rw-dock__tile"><svg class="rw-icon" aria-hidden="true"><use href="#m-accounting"/></svg></span><span class="rw-dock__label">الحسابات</span></a></li>
+      <li><a class="rw-dock__link" href="workspace-buying.html" data-label="المشتريات"><span class="rw-dock__tile"><svg class="rw-icon" aria-hidden="true"><use href="#m-buying"/></svg></span><span class="rw-dock__label">المشتريات</span></a></li>
+      <li><a class="rw-dock__link" href="workspace-stock.html" data-label="المخزون"><span class="rw-dock__tile"><svg class="rw-icon" aria-hidden="true"><use href="#m-stock"/></svg></span><span class="rw-dock__label">المخزون</span></a></li>
+      <li><a class="rw-dock__link" href="workspace-assets.html" data-label="الأصول"><span class="rw-dock__tile"><svg class="rw-icon" aria-hidden="true"><use href="#m-assets"/></svg></span><span class="rw-dock__label">الأصول</span></a></li>
+      <li><a class="rw-dock__link" href="workspace-projects.html" data-label="المشاريع"><span class="rw-dock__tile"><svg class="rw-icon" aria-hidden="true"><use href="#m-projects"/></svg></span><span class="rw-dock__label">المشاريع</span></a></li>
     </ul>
   </nav>
   <nav class="rw-modnav" aria-labelledby="modnav-h">
@@ -1119,7 +1255,7 @@ a:hover > .rw-go, a:focus-visible > .rw-go{opacity:1; transform:none}
 
       <header class="rw-ws-head">
         <div class="rw-ws-head__title">
-          <span class="rw-ws-head__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-ledger"/></svg></span>
+          <span class="rw-ws-head__icon"><svg class="rw-icon" aria-hidden="true"><use href="#m-accounting"/></svg></span>
           <div>
             <h1>الحسابات</h1>
             <p class="rw-ws-head__sub rw-ok">السنة المالية <bdi dir="ltr">2026</bdi>، والأرقام محدّثة حتى <bdi dir="ltr">07:45</bdi> صباحًا</p>
@@ -1377,7 +1513,8 @@ a:hover > .rw-go, a:focus-visible > .rw-go{opacity:1; transform:none}
         <li><a class="rw-cmd__item" href="workspace-selling.html" data-k="selling workspace"><svg class="rw-icon" aria-hidden="true"><use href="#i-tag"/></svg>المبيعات<span class="rw-cmd__en"><bdi dir="ltr">Selling</bdi></span></a></li>
         <li><a class="rw-cmd__item" href="workspace-accounting.html" data-k="accounting accounts workspace"><svg class="rw-icon" aria-hidden="true"><use href="#i-ledger"/></svg>الحسابات<span class="rw-cmd__en"><bdi dir="ltr">Accounting</bdi></span></a></li>
         <li><a class="rw-cmd__item" href="workspace-buying.html" data-k="buying purchasing workspace مشتريات شراء"><svg class="rw-icon" aria-hidden="true"><use href="#i-cart"/></svg>المشتريات<span class="rw-cmd__en"><bdi dir="ltr">Buying</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="workspace-projects.html" data-k="projects workspace مشاريع مشروعات"><svg class="rw-icon" aria-hidden="true"><use href="#i-flag"/></svg>المشاريع<span class="rw-cmd__en"><bdi dir="ltr">Projects</bdi></span></a></li>
+        <li><a class="rw-cmd__item" href="workspace-projects.html" data-k="projects workspace مشاريع مشروعات"><svg class="rw-icon" aria-hidden="true"><use href="#m-projects"/></svg>المشاريع<span class="rw-cmd__en"><bdi dir="ltr">Projects</bdi></span></a></li>
+        <li><a class="rw-cmd__item" href="rewaq-settings.html" data-k="settings rewaq theme appearance اعدادات إعدادات الثيم المظهر الخط الحركة"><svg class="rw-icon" aria-hidden="true"><use href="#i-gear"/></svg>إعدادات رواق<span class="rw-cmd__en"><bdi dir="ltr">Rewaq Settings</bdi></span></a></li>
         <li><a class="rw-cmd__item" href="workspace-assets.html" data-k="assets workspace أصول ثابتة"><svg class="rw-icon" aria-hidden="true"><use href="#i-building"/></svg>الأصول<span class="rw-cmd__en"><bdi dir="ltr">Assets</bdi></span></a></li>
         <li><a class="rw-cmd__item" href="workspace-stock.html" data-k="stock inventory workspace مخزن"><svg class="rw-icon" aria-hidden="true"><use href="#i-box"/></svg>المخزون<span class="rw-cmd__en"><bdi dir="ltr">Stock</bdi></span></a></li>
       </ul>
@@ -1474,43 +1611,48 @@ a:hover > .rw-go, a:focus-visible > .rw-go{opacity:1; transform:none}
     say(m.getAttribute('data-mock') || 'مثال تصميم: هذه الشاشة غير مصممة بعد.');
   });
 
-  /* ---------- المظهر: فاتح / غامق / تلقائي + لون التمييز ---------- */
-  var msg = $('#contrast-msg'), colorIn = $('#custom-color'), dot = $('#custom-dot');
+  /* ---------- المظهر والإعدادات: نافذة «المظهر» وصفحة «إعدادات رواق» بيستخدموا نفس الأسماء ----------
+     كل إعداد بيتحفظ في المتصفح ده بس، وبيتطبق على طول. مفيش ولا إعداد بيكتب في ERPNext. */
+  var colorIns = $$('input[data-rw-color]'), dots = $$('[data-rw-dot]'), msgs = $$('[data-rw-contrast]');
+  var CHOICES = { 'rw-mode': ['mode', 'light'], 'rw-accent': ['accent', 'lapis'], 'rw-text': ['text', 'md'], 'rw-dock': ['dock', 'labels'], 'rw-motion': ['motion', 'auto'] };
   function sync() {
     var info = R.apply(state);
-    $$('input[name="rw-mode"]').forEach(function (i) { i.checked = i.value === (state.mode || 'light'); });
-    $$('input[name="rw-accent"]').forEach(function (i) { i.checked = i.value === (state.accent || 'lapis'); });
-    if (state.custom && colorIn) {
-      colorIn.value = state.custom;
-      dot.style.setProperty('--dot', state.custom);
-      dot.style.setProperty('--dot-dark', state.custom);
+    Object.keys(CHOICES).forEach(function (n) {
+      var key = CHOICES[n][0], def = CHOICES[n][1];
+      $$('input[name="' + n + '"]').forEach(function (i) { i.checked = i.value === (state[key] || def); });
+    });
+    $$('input[name="rw-recent"]').forEach(function (i) { i.checked = state.recent !== 'off'; });
+    if (state.custom) {
+      colorIns.forEach(function (c) { c.value = state.custom; });
+      dots.forEach(function (x) { x.style.setProperty('--dot', state.custom); x.style.setProperty('--dot-dark', state.custom); });
     }
-    if (!msg) return;
+    var html = '';
     if (info) {
       var r = '<bdi dir="ltr">' + info.ratio.toFixed(1) + ':1</bdi>';
-      msg.innerHTML = info.adjusted
+      html = info.adjusted
         ? 'عدّلنا درجة اللون لتبقى كتابة الأزرار مقروءة. التباين الآن ' + r + '.'
         : 'كتابة الأزرار مقروءة على هذا اللون. التباين ' + r + '.';
-    } else {
-      msg.textContent = '';
     }
+    msgs.forEach(function (m) { m.innerHTML = html; });
   }
+  function calm() { return state.motion === 'none' || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
   document.addEventListener('change', function (e) {
-    var t = e.target;
-    if (t.name === 'rw-mode') state.mode = t.value;
-    else if (t.name === 'rw-accent') { state.accent = t.value; if (t.value === 'custom' && !state.custom) state.custom = colorIn.value; }
-    else if (t === colorIn) { state.custom = t.value; state.accent = 'custom'; }
-    else return;
-    /* مزج واحد للصفحة كلها (View Transitions) لو المتصفح بيدعمه والمستخدم مش طالب تقليل الحركة */
-    var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var t = e.target, isColor = !!(t.hasAttribute && t.hasAttribute('data-rw-color'));
+    if (CHOICES[t.name]) state[CHOICES[t.name][0]] = t.value;
+    else if (t.name === 'rw-recent') state.recent = t.checked ? 'on' : 'off';
+    else if (!isColor) return;
+    if (t.name === 'rw-accent' && t.value === 'custom' && !state.custom && colorIns[0]) state.custom = colorIns[0].value;
+    if (isColor) { state.custom = t.value; state.accent = 'custom'; }
+    /* الوضع واللون: مزج واحد للصفحة كلها (View Transitions). الباقي بيتطبق على طول */
+    var smooth = (t.name === 'rw-mode' || t.name === 'rw-accent') && document.startViewTransition && !calm();
     d.setAttribute('data-rw-switching', '');
     function done() { setTimeout(function () { d.removeAttribute('data-rw-switching'); }, 60); }
     setTimeout(done, 600); /* احتياطي: مايفضلش الإيقاف شغال لو المتصفح ماكمّلش المزج */
-    if (document.startViewTransition && !calm && t !== colorIn) document.startViewTransition(sync).finished.then(done, done);
+    if (smooth) document.startViewTransition(sync).finished.then(done, done);
     else { sync(); done(); }
     save();
   });
-  if (colorIn) colorIn.addEventListener('input', function () { state.custom = colorIn.value; state.accent = 'custom'; sync(); });
+  colorIns.forEach(function (c) { c.addEventListener('input', function () { state.custom = c.value; state.accent = 'custom'; sync(); }); });
   if (window.matchMedia) {
     matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () { if (state.mode === 'automatic') sync(); });
   }
@@ -1892,7 +2034,45 @@ a:hover > .rw-go, a:focus-visible > .rw-go{opacity:1; transform:none}
     if (P.get('q')) { input.value = P.get('q'); run(); }
   }
 
+
+  /* ---------- صفحة «إعدادات رواق» ---------- */
+  R.settings = function () {
+    R.part('settings', function () {
+      var form = $('#rw-settings');
+      if (!form) return false;
+      form.addEventListener('submit', function (e) { e.preventDefault(); });
+      var reset = $('#rw-reset');
+      if (reset) reset.addEventListener('click', function () {
+        ['mode', 'accent', 'custom', 'text', 'dock', 'recent', 'motion'].forEach(function (k) { delete state[k]; });
+        sync(); save();
+        say('رجعت الإعدادات الأصلية: فاتح، ولازوردي، وكتابة 14px، والـDock بالأسماء.');
+      });
+      var offBtn = $('#rw-turn-off');
+      if (offBtn) offBtn.addEventListener('click', function () {
+        try { localStorage.setItem('rewaq-off', '1'); } catch (e) { say('المتصفح مانع الحفظ. استخدم ?rewaq=off في آخر الرابط.'); return; }
+        location.reload();
+      });
+    });
+  };
+  /* حالة كل جزء: بتظهر حتى لو رواق متوقف، علشان الدعم الفني يشوفها من غير كونسول */
+  var PART_NAMES = { logos: 'شعارات الشركات', corridor: 'قوايم «انتقل إلى» في المسار', workspace: 'أمثلة مساحة العمل', settings: 'صفحة الإعدادات' };
+  var PART_STATE = { ok: ['done', 'st-check', 'شغال'], failed: ['danger', 'st-ban', 'وقف'], skipped: ['neutral', 'st-draft', 'اتخطّى'], off: ['neutral', 'st-draft', 'متوقف'] };
+  function renderParts(list) {
+    list.innerHTML = Object.keys(R.parts).map(function (k) {
+      var s = PART_STATE[R.parts[k]] || PART_STATE.skipped;
+      return '<li><span>' + (PART_NAMES[k] || k) + '</span><span class="rw-status" data-tone="' + s[0] + '"><svg class="rw-icon" aria-hidden="true"><use href="#' + s[1] + '"/></svg><span class="rw-vh">الحالة: </span>' + s[2] + '</span></li>';
+    }).join('');
+  }
+
   R.ready = function () {
+    var list = $('#rw-parts');
+    if (list) renderParts(list);
+    /* تشغيل رواق تاني: شغال حتى لو كل الأجزاء متوقفة */
+    var on = $('#rw-turn-on');
+    if (on) on.addEventListener('click', function () { location.href = location.pathname + '?rewaq=on'; });
+    /* أمثلة صفحة الإعدادات في شريط المراجعة: روابط، والمختار عليه aria-current */
+    var ex = P.get('break') ? 'break=' + P.get('break') : (OFF ? 'rewaq=off' : '');
+    $$('.rw-review a.rw-chip').forEach(function (a) { if ((a.getAttribute('href').split('?')[1] || '') === ex) a.setAttribute('aria-current', 'page'); });
     if (P.get('open') === 'cmd') openCmd();
     if (P.get('open') === 'appearance' && pop && pop.showPopover) pop.showPopover();
     if (P.get('open') === 'company' && R.openCompany) R.openCompany();

@@ -27,43 +27,48 @@
     say(m.getAttribute('data-mock') || 'مثال تصميم: هذه الشاشة غير مصممة بعد.');
   });
 
-  /* ---------- المظهر: فاتح / غامق / تلقائي + لون التمييز ---------- */
-  var msg = $('#contrast-msg'), colorIn = $('#custom-color'), dot = $('#custom-dot');
+  /* ---------- المظهر والإعدادات: نافذة «المظهر» وصفحة «إعدادات رواق» بيستخدموا نفس الأسماء ----------
+     كل إعداد بيتحفظ في المتصفح ده بس، وبيتطبق على طول. مفيش ولا إعداد بيكتب في ERPNext. */
+  var colorIns = $$('input[data-rw-color]'), dots = $$('[data-rw-dot]'), msgs = $$('[data-rw-contrast]');
+  var CHOICES = { 'rw-mode': ['mode', 'light'], 'rw-accent': ['accent', 'lapis'], 'rw-text': ['text', 'md'], 'rw-dock': ['dock', 'labels'], 'rw-motion': ['motion', 'auto'] };
   function sync() {
     var info = R.apply(state);
-    $$('input[name="rw-mode"]').forEach(function (i) { i.checked = i.value === (state.mode || 'light'); });
-    $$('input[name="rw-accent"]').forEach(function (i) { i.checked = i.value === (state.accent || 'lapis'); });
-    if (state.custom && colorIn) {
-      colorIn.value = state.custom;
-      dot.style.setProperty('--dot', state.custom);
-      dot.style.setProperty('--dot-dark', state.custom);
+    Object.keys(CHOICES).forEach(function (n) {
+      var key = CHOICES[n][0], def = CHOICES[n][1];
+      $$('input[name="' + n + '"]').forEach(function (i) { i.checked = i.value === (state[key] || def); });
+    });
+    $$('input[name="rw-recent"]').forEach(function (i) { i.checked = state.recent !== 'off'; });
+    if (state.custom) {
+      colorIns.forEach(function (c) { c.value = state.custom; });
+      dots.forEach(function (x) { x.style.setProperty('--dot', state.custom); x.style.setProperty('--dot-dark', state.custom); });
     }
-    if (!msg) return;
+    var html = '';
     if (info) {
       var r = '<bdi dir="ltr">' + info.ratio.toFixed(1) + ':1</bdi>';
-      msg.innerHTML = info.adjusted
+      html = info.adjusted
         ? 'عدّلنا درجة اللون لتبقى كتابة الأزرار مقروءة. التباين الآن ' + r + '.'
         : 'كتابة الأزرار مقروءة على هذا اللون. التباين ' + r + '.';
-    } else {
-      msg.textContent = '';
     }
+    msgs.forEach(function (m) { m.innerHTML = html; });
   }
+  function calm() { return state.motion === 'none' || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
   document.addEventListener('change', function (e) {
-    var t = e.target;
-    if (t.name === 'rw-mode') state.mode = t.value;
-    else if (t.name === 'rw-accent') { state.accent = t.value; if (t.value === 'custom' && !state.custom) state.custom = colorIn.value; }
-    else if (t === colorIn) { state.custom = t.value; state.accent = 'custom'; }
-    else return;
-    /* مزج واحد للصفحة كلها (View Transitions) لو المتصفح بيدعمه والمستخدم مش طالب تقليل الحركة */
-    var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var t = e.target, isColor = !!(t.hasAttribute && t.hasAttribute('data-rw-color'));
+    if (CHOICES[t.name]) state[CHOICES[t.name][0]] = t.value;
+    else if (t.name === 'rw-recent') state.recent = t.checked ? 'on' : 'off';
+    else if (!isColor) return;
+    if (t.name === 'rw-accent' && t.value === 'custom' && !state.custom && colorIns[0]) state.custom = colorIns[0].value;
+    if (isColor) { state.custom = t.value; state.accent = 'custom'; }
+    /* الوضع واللون: مزج واحد للصفحة كلها (View Transitions). الباقي بيتطبق على طول */
+    var smooth = (t.name === 'rw-mode' || t.name === 'rw-accent') && document.startViewTransition && !calm();
     d.setAttribute('data-rw-switching', '');
     function done() { setTimeout(function () { d.removeAttribute('data-rw-switching'); }, 60); }
     setTimeout(done, 600); /* احتياطي: مايفضلش الإيقاف شغال لو المتصفح ماكمّلش المزج */
-    if (document.startViewTransition && !calm && t !== colorIn) document.startViewTransition(sync).finished.then(done, done);
+    if (smooth) document.startViewTransition(sync).finished.then(done, done);
     else { sync(); done(); }
     save();
   });
-  if (colorIn) colorIn.addEventListener('input', function () { state.custom = colorIn.value; state.accent = 'custom'; sync(); });
+  colorIns.forEach(function (c) { c.addEventListener('input', function () { state.custom = c.value; state.accent = 'custom'; sync(); }); });
   if (window.matchMedia) {
     matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () { if (state.mode === 'automatic') sync(); });
   }
@@ -445,7 +450,45 @@
     if (P.get('q')) { input.value = P.get('q'); run(); }
   }
 
+
+  /* ---------- صفحة «إعدادات رواق» ---------- */
+  R.settings = function () {
+    R.part('settings', function () {
+      var form = $('#rw-settings');
+      if (!form) return false;
+      form.addEventListener('submit', function (e) { e.preventDefault(); });
+      var reset = $('#rw-reset');
+      if (reset) reset.addEventListener('click', function () {
+        ['mode', 'accent', 'custom', 'text', 'dock', 'recent', 'motion'].forEach(function (k) { delete state[k]; });
+        sync(); save();
+        say('رجعت الإعدادات الأصلية: فاتح، ولازوردي، وكتابة 14px، والـDock بالأسماء.');
+      });
+      var offBtn = $('#rw-turn-off');
+      if (offBtn) offBtn.addEventListener('click', function () {
+        try { localStorage.setItem('rewaq-off', '1'); } catch (e) { say('المتصفح مانع الحفظ. استخدم ?rewaq=off في آخر الرابط.'); return; }
+        location.reload();
+      });
+    });
+  };
+  /* حالة كل جزء: بتظهر حتى لو رواق متوقف، علشان الدعم الفني يشوفها من غير كونسول */
+  var PART_NAMES = { logos: 'شعارات الشركات', corridor: 'قوايم «انتقل إلى» في المسار', workspace: 'أمثلة مساحة العمل', settings: 'صفحة الإعدادات' };
+  var PART_STATE = { ok: ['done', 'st-check', 'شغال'], failed: ['danger', 'st-ban', 'وقف'], skipped: ['neutral', 'st-draft', 'اتخطّى'], off: ['neutral', 'st-draft', 'متوقف'] };
+  function renderParts(list) {
+    list.innerHTML = Object.keys(R.parts).map(function (k) {
+      var s = PART_STATE[R.parts[k]] || PART_STATE.skipped;
+      return '<li><span>' + (PART_NAMES[k] || k) + '</span><span class="rw-status" data-tone="' + s[0] + '"><svg class="rw-icon" aria-hidden="true"><use href="#' + s[1] + '"/></svg><span class="rw-vh">الحالة: </span>' + s[2] + '</span></li>';
+    }).join('');
+  }
+
   R.ready = function () {
+    var list = $('#rw-parts');
+    if (list) renderParts(list);
+    /* تشغيل رواق تاني: شغال حتى لو كل الأجزاء متوقفة */
+    var on = $('#rw-turn-on');
+    if (on) on.addEventListener('click', function () { location.href = location.pathname + '?rewaq=on'; });
+    /* أمثلة صفحة الإعدادات في شريط المراجعة: روابط، والمختار عليه aria-current */
+    var ex = P.get('break') ? 'break=' + P.get('break') : (OFF ? 'rewaq=off' : '');
+    $$('.rw-review a.rw-chip').forEach(function (a) { if ((a.getAttribute('href').split('?')[1] || '') === ex) a.setAttribute('aria-current', 'page'); });
     if (P.get('open') === 'cmd') openCmd();
     if (P.get('open') === 'appearance' && pop && pop.showPopover) pop.showPopover();
     if (P.get('open') === 'company' && R.openCompany) R.openCompany();

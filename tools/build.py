@@ -19,19 +19,22 @@ import json as _json
 
 MOCK = 'data-mock="مثال تصميم: هذه القائمة غير مصممة بعد."'
 MODULES = {
-    "selling": ("المبيعات", "Selling", "i-tag", [("فاتورة مبيعات", "Sales Invoice", 0), ("أمر بيع", "Sales Order", 0), ("عرض سعر", "Quotation", 0), ("عميل", "Customer", 0), ("إذن تسليم", "Delivery Note", 0), ("تحليل المبيعات", "Sales Analytics", 1)]),
-    "accounting": ("الحسابات", "Accounting", "i-ledger", [("قيد يومية", "Journal Entry", 0), ("سند دفع", "Payment Entry", 0), ("فاتورة مبيعات", "Sales Invoice", 0), ("فاتورة مشتريات", "Purchase Invoice", 0), ("دليل الحسابات", "Chart of Accounts", 0), ("دفتر الأستاذ العام", "General Ledger", 1), ("ميزان المراجعة", "Trial Balance", 1)]),
-    "buying": ("المشتريات", "Buying", "i-cart", [("أمر شراء", "Purchase Order", 0), ("فاتورة مشتريات", "Purchase Invoice", 0), ("طلب مواد", "Material Request", 0), ("طلب عرض سعر", "Request for Quotation", 0), ("مورد", "Supplier", 0), ("تحليلات المشتريات", "Purchase Analytics", 1)]),
-    "stock": ("المخزون", "Stock", "i-box", [("صنف", "Item", 0), ("حركة مخزون", "Stock Entry", 0), ("إذن تسليم", "Delivery Note", 0), ("إيصال استلام", "Purchase Receipt", 0), ("رصيد المخزون", "Stock Balance", 1), ("دفتر المخزون", "Stock Ledger", 1)]),
-    "assets": ("الأصول", "Assets", "i-building", [("أصل", "Asset", 0), ("حركة أصل", "Asset Movement", 0), ("سجل صيانة الأصل", "Asset Maintenance Log", 0), ("إصلاح أصل", "Asset Repair", 0), ("سجل الأصول الثابتة", "Fixed Asset Register", 1)]),
-    "projects": ("المشاريع", "Projects", "i-flag", [("مشروع", "Project", 0), ("مهمة", "Task", 0), ("سجل الوقت", "Timesheet", 0), ("ملخص المشاريع", "Project Summary", 1)]),
+    "selling": ("المبيعات", "Selling", "m-selling", [("فاتورة مبيعات", "Sales Invoice", 0), ("أمر بيع", "Sales Order", 0), ("عرض سعر", "Quotation", 0), ("عميل", "Customer", 0), ("إذن تسليم", "Delivery Note", 0), ("تحليل المبيعات", "Sales Analytics", 1)]),
+    "accounting": ("الحسابات", "Accounting", "m-accounting", [("قيد يومية", "Journal Entry", 0), ("سند دفع", "Payment Entry", 0), ("فاتورة مبيعات", "Sales Invoice", 0), ("فاتورة مشتريات", "Purchase Invoice", 0), ("دليل الحسابات", "Chart of Accounts", 0), ("دفتر الأستاذ العام", "General Ledger", 1), ("ميزان المراجعة", "Trial Balance", 1)]),
+    "buying": ("المشتريات", "Buying", "m-buying", [("أمر شراء", "Purchase Order", 0), ("فاتورة مشتريات", "Purchase Invoice", 0), ("طلب مواد", "Material Request", 0), ("طلب عرض سعر", "Request for Quotation", 0), ("مورد", "Supplier", 0), ("تحليلات المشتريات", "Purchase Analytics", 1)]),
+    "stock": ("المخزون", "Stock", "m-stock", [("صنف", "Item", 0), ("حركة مخزون", "Stock Entry", 0), ("إذن تسليم", "Delivery Note", 0), ("إيصال استلام", "Purchase Receipt", 0), ("رصيد المخزون", "Stock Balance", 1), ("دفتر المخزون", "Stock Ledger", 1)]),
+    "assets": ("الأصول", "Assets", "m-assets", [("أصل", "Asset", 0), ("حركة أصل", "Asset Movement", 0), ("سجل صيانة الأصل", "Asset Maintenance Log", 0), ("إصلاح أصل", "Asset Repair", 0), ("سجل الأصول الثابتة", "Fixed Asset Register", 1)]),
+    "projects": ("المشاريع", "Projects", "m-projects", [("مشروع", "Project", 0), ("مهمة", "Task", 0), ("سجل الوقت", "Timesheet", 0), ("ملخص المشاريع", "Project Summary", 1)]),
 }
 # آخر ما فتحته: في Desk من سجل التنقل بتاع المستخدم (لازم يتأكد مصدره في v16)
 RECENT = [("ACC-SINV-2026-00042", "sales-invoice.html", "فاتورة مبيعات", True), ("شركة الأفق العقارية", None, "عميل", False), ("PUR-ORD-2026-00318", None, "أمر شراء", True)]
 # كل صفحة: (الوحدة، نوع المستند لو الصفحة مستند، اسم المستند)
 PAGES = {"workspace-selling": ("selling", None, None), "workspace-accounting": ("accounting", None, None), "workspace-buying": ("buying", None, None),
          "workspace-stock": ("stock", None, None), "workspace-assets": ("assets", None, None), "workspace-projects": ("projects", None, None),
-         "sales-invoice": ("selling", "Sales Invoice", "ACC-SINV-2026-00042")}
+         "sales-invoice": ("selling", "Sales Invoice", "ACC-SINV-2026-00042"),
+         "rewaq-settings": (None, None, None)}
+# صفحة الإعدادات مش وحدة: قائمتها أقسام الصفحة نفسها
+SETTINGS = ("إعدادات رواق", [("المظهر", "set-look"), ("القراءة", "set-read"), ("التنقل", "set-nav"), ("الحركة", "set-motion"), ("الأمان", "set-safety"), ("إعدادات الموقع", "set-site")])
 E = _html.escape
 
 
@@ -44,10 +47,15 @@ def corridor(page):
     dock = []
     for key, (label, en, ic, _links) in MODULES.items():
         cur = (' aria-current="page"' if not dt else ' aria-current="true"') if key == mod else ""
-        dock.append(f'      <li><a class="rw-dock__link" href="workspace-{key}.html"{cur}>{icon(ic)}<span>{E(label)}</span></a></li>')
-    label, en, ic, links = MODULES[mod]
-    here = ' aria-current="page"' if not dt else ""
-    items = [f'      <li><a class="rw-modnav__link" href="workspace-{mod}.html"{here}>نظرة عامة</a></li>']
+        dock.append(f'      <li><a class="rw-dock__link" href="workspace-{key}.html" data-label="{E(label)}"{cur}><span class="rw-dock__tile">{icon(ic)}</span><span class="rw-dock__label">{E(label)}</span></a></li>')
+    if mod is None:
+        label = SETTINGS[0]
+        items = [f'      <li><a class="rw-modnav__link" href="#{a}">{E(t)}</a></li>' for t, a in SETTINGS[1]]
+        links = []
+    else:
+        label, en, ic, links = MODULES[mod]
+        here = ' aria-current="page"' if not dt else ""
+        items = [f'      <li><a class="rw-modnav__link" href="workspace-{mod}.html"{here}>نظرة عامة</a></li>']
     for ar, en_dt, report in links:
         cur = ' aria-current="true"' if en_dt == dt else ""
         tag = '<span class="rw-modnav__tag">تقرير</span>' if report else ""
@@ -79,6 +87,11 @@ def corridor(page):
 
 def path(page):
     mod, dt, doc = PAGES[page]
+    if mod is None:
+        data = {"current": SETTINGS[0], "modules": [{"label": l, "href": f"workspace-{k}.html", "icon": ic, "current": False} for k, (l, e, ic, _x) in MODULES.items()], "links": []}
+        js = _json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+        return (f'<nav class="rw-path" aria-label="مكانك في النظام"><ol><li data-menu="modules"><span class="rw-path__here" aria-current="page">{E(SETTINGS[0])}</span></li></ol></nav>\n'
+                f'  <script type="application/json" id="rw-modules">{js}</script>')
     label = MODULES[mod][0]
     here = "" if dt else ' aria-current="page"'
     segs = [f'<li data-menu="modules"><a class="rw-path__link" href="workspace-{mod}.html"{here}>{E(label)}</a></li>']
@@ -94,7 +107,7 @@ def path(page):
             f'  <script type="application/json" id="rw-modules">{js}</script>')
 
 
-for name in ("sales-invoice", "workspace-selling", "workspace-accounting", "workspace-stock", "workspace-buying", "workspace-assets", "workspace-projects"):
+for name in ("sales-invoice", "workspace-selling", "workspace-accounting", "workspace-stock", "workspace-buying", "workspace-assets", "workspace-projects", "rewaq-settings"):
     page = (SRC / f"{name}.src.html").read_text(encoding="utf-8")
     page = page.replace("<!-- @boot -->", f"<script>\n{boot}</script>")
     page = page.replace("<!-- @css -->", f"<style>\n{css}</style>")
