@@ -267,6 +267,34 @@
 .iwan-root .iwan-btn:hover { background: var(--iw-sunken); }
 .iwan-root .iwan-btn--quiet { border-color: transparent; background: transparent; color: var(--iw-ink-2); }
 
+.iwan-choice__swatch--raised { background: #fff; box-shadow: 0 1px 2px rgb(16 24 40 / .08), 0 6px 12px -4px rgb(16 24 40 / .22); border-color: transparent; }
+.iwan-choice__swatch--flat { background: #fff; }
+.iwan-choice__swatch--on { background: linear-gradient(90deg, var(--iw-accent) 0 4px, #fff 4px); }
+.iwan-choice__swatch--off { background: linear-gradient(90deg, #c7c7c7 0 4px, #fff 4px); }
+
+.iwan-checks { display: flex; flex-wrap: wrap; gap: 8px; }
+.iwan-check {
+	position: relative; display: inline-flex; align-items: center; gap: 8px; min-block-size: 40px; margin: 0; padding-inline: 10px 14px;
+	border: 1px solid var(--iw-line); border-radius: 12px; background: var(--iw-surface); color: var(--iw-ink-2); font-weight: 500; cursor: pointer;
+}
+.iwan-check input { position: absolute; opacity: 0; inline-size: 1px; block-size: 1px; margin: 0; }
+.iwan-check__box { flex: none; inline-size: 18px; block-size: 18px; border: 1.5px solid var(--iw-line-strong); border-radius: 5px; background: var(--iw-surface); display: grid; place-items: center; }
+.iwan-check:has(input:checked) { border-color: var(--iw-accent-line); color: var(--iw-ink); font-weight: 600; }
+.iwan-check:has(input:checked) .iwan-check__box { border-color: var(--iw-accent); background: var(--iw-accent); }
+.iwan-check:has(input:checked) .iwan-check__box::after {
+	content: ""; inline-size: 12px; block-size: 12px; background: var(--iw-on-accent);
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.iwan-check:has(input:focus-visible) { outline: 2px solid var(--iw-accent); outline-offset: 2px; }
+.iwan-check .iwan-icon { inline-size: 18px; block-size: 18px; }
+.iwan-root .iwan-checks__note { min-block-size: 1em; margin-block: 6px 8px; font-size: 12px; color: var(--iw-danger-fg); }
+
+/* Workspace preview: real Desk widget classes, laid out side by side here only */
+.iwan-ws-preview { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin-block-start: 14px; align-items: start; }
+.iwan-ws-preview .widget { block-size: auto; }
+.iwan-ws-preview .link-item { display: block; }
+
 .iwan-preview__row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
 .iwan-preview__btn { display: inline-flex; align-items: center; min-block-size: 32px; padding-inline: 14px; border-radius: 8px; background: var(--iw-accent); color: var(--iw-on-accent); font-weight: 600; font-size: 13px; }
 .iwan-preview__nav { display: inline-flex; align-items: center; gap: 8px; min-block-size: 30px; padding-inline: 10px; border-radius: 8px; background: var(--iw-accent-soft); color: var(--iw-accent-ink); font-size: 13px; font-weight: 500; }
@@ -303,6 +331,7 @@
 	.iwan-card__num { font-size: 26px; }
 }
 @media (pointer: coarse) {
+	.iwan-check { min-block-size: 44px; }
 	.iwan-root .iwan-btn, .iwan-root .iwan-gear { min-block-size: 44px; }
 	.iwan-search, .iwan-report { min-block-size: 44px; }
 	.iwan-tile__new { min-block-size: 44px; }

@@ -93,7 +93,15 @@ function iwan_render(root) {
 	};
 
 	// What this user may see, decided once.
-	var modules = IWAN_MODULES.map(function (m) {
+	// Iwan page choices (Settings > Iwan page): hidden modules, and whether the
+	// "needs attention" numbers are counted at all. Saved in this browser.
+	var page_prefs = (function () {
+		try {
+			var v = JSON.parse(store.get("iwan-page") || "{}") || {};
+			return { hidden: Array.isArray(v.hidden) ? v.hidden : [], counts: v.counts !== false };
+		} catch (e) { return { hidden: [], counts: true }; }
+	})();
+	var all_modules = IWAN_MODULES.map(function (m) {
 		return {
 			key: m.key, label: __(m.label, null, "Iwan"), icon: m.icon,
 			lists: m.lists.filter(function (l) { return can("can_read", l[0]); }).map(function (l) {
@@ -110,6 +118,8 @@ function iwan_render(root) {
 		m.reports = flat;
 		return m;
 	}).filter(function (m) { return m.lists.length || m.reports.length; });
+	var modules = all_modules.filter(function (m) { return page_prefs.hidden.indexOf(m.key) < 0; });
+	if (!modules.length) modules = all_modules;
 
 	// The company in this session (Company Indicator or the user default).
 	var company = null;
@@ -196,7 +206,7 @@ function iwan_render(root) {
 		mark.innerHTML = icon(m.icon);
 		var token = ++load_token;
 		mainEl.innerHTML =
-			(m.cards.length ? '<h3 class="iwan-sub">' + esc(__("Needs attention", null, "Iwan")) + (company ? ' <span class="iwan-sub__note">' + esc(__("in {0}", ["%COMPANY%"], "Iwan")).replace("%COMPANY%", '<bdi dir="auto">' + esc(company) + "</bdi>") + "</span>" : "") + '</h3><ul class="iwan-cards">' +
+			(page_prefs.counts && m.cards.length ? '<h3 class="iwan-sub">' + esc(__("Needs attention", null, "Iwan")) + (company ? ' <span class="iwan-sub__note">' + esc(__("in {0}", ["%COMPANY%"], "Iwan")).replace("%COMPANY%", '<bdi dir="auto">' + esc(company) + "</bdi>") + "</span>" : "") + '</h3><ul class="iwan-cards">' +
 				m.cards.map(function (c, i) {
 					return '<li><a class="iwan-card" href="/desk/' + esc(slug(c[1])) + '" data-card="' + i + '" aria-busy="true">' +
 						'<span class="iwan-card__num" aria-hidden="true"><span class="iwan-skel"></span></span>' +
@@ -209,7 +219,7 @@ function iwan_render(root) {
 					return '<section class="iwan-report-group"><h4>' + esc(__(g[0], null, "Iwan")) + '</h4><ul class="iwan-reports">' + g[1].map(report_link).join("") + "</ul></section>";
 				}).join("") + "</div>" : "");
 		store.set("iwan-module", key);
-		m.cards.forEach(function (c, i) {
+		(page_prefs.counts ? m.cards : []).forEach(function (c, i) {
 			var a = mainEl.querySelector('[data-card="' + i + '"]');
 			var done = function (n, ok) {
 				if (token !== load_token || !a) return; // the user moved on
@@ -350,12 +360,30 @@ function iwan_render(root) {
 				choices("tone", [["cool", __("Cool stone", null, "Iwan"), __("Grey with a touch of blue. Calm on the eyes.", null, "Iwan")], ["warm", __("Warm sand", null, "Iwan"), __("Grey with a touch of sand. Softer in the evening.", null, "Iwan")], ["neutral", __("ERPNext grey", null, "Iwan"), __("ERPNext's own grey, unchanged.", null, "Iwan")]], p.tone)) +
 			section("strength", __("How much colour", null, "Iwan"), __("Where the main colour shows.", null, "Iwan"),
 				choices("strength", [["calm", __("Calm", null, "Iwan"), __("Main buttons and links only.", null, "Iwan")], ["clear", __("Clear", null, "Iwan"), __("Also the sidebar, the page you are on in it, and checkboxes.", null, "Iwan")]], p.strength)) +
+			section("ws_cards", __("Workspace cards", null, "Iwan"), __("Shortcuts, number cards and charts on ERPNext's workspace pages.", null, "Iwan"),
+				choices("ws_cards", [["raised", __("Raised", null, "Iwan"), __("A soft shadow lifts each card off the page.", null, "Iwan")], ["flat", __("Flat", null, "Iwan"), __("Like ERPNext: a thin line around each card.", null, "Iwan")]], p.ws_cards)) +
+			section("ws_accent", __("Workspace colour", null, "Iwan"), __("Where the main colour shows on workspace pages.", null, "Iwan"),
+				choices("ws_accent", [["on", __("Coloured", null, "Iwan"), __("Numbers, link headings and the shortcut under the pointer.", null, "Iwan")], ["off", __("No colour", null, "Iwan"), __("Workspaces stay grey.", null, "Iwan")]], p.ws_accent)) +
+			section("page", __("Iwan page", null, "Iwan"), __("The modules in Iwan's dock. Lists your account cannot open stay hidden either way.", null, "Iwan"),
+				'<div class="iwan-checks" role="group" aria-labelledby="iwan-set-page">' + all_modules.map(function (m) {
+					return '<label class="iwan-check"><input type="checkbox" data-page-module="' + m.key + '"' + (page_prefs.hidden.indexOf(m.key) < 0 ? " checked" : "") + ">" +
+						'<span class="iwan-check__box" aria-hidden="true"></span>' + icon(m.icon) + "<span>" + esc(m.label) + "</span></label>";
+				}).join("") + "</div>" +
+				'<p class="iwan-checks__note" aria-live="polite"></p>' +
+				'<label class="iwan-switch"><input type="checkbox" role="switch" data-set="counts"' + (page_prefs.counts ? " checked" : "") + '><span class="iwan-switch__track" aria-hidden="true"></span><span class="iwan-switch__text"></span></label>') +
 			section("mode", __("Light or dark", null, "Iwan"), __("ERPNext's own setting, saved with your account. Iwan has light and dark colours for every option above.", null, "Iwan"),
 				'<button type="button" class="iwan-btn" data-set="mode">' + icon("i-contrast") + "<span>" + esc(__("Choose light, dark or automatic", null, "Iwan")) + "</span></button>") +
 			section("preview", __("Preview", null, "Iwan"), __("How the main colour looks now.", null, "Iwan"),
 				'<div class="iwan-preview__row" aria-hidden="true"><span class="iwan-preview__btn">' + esc(__("Save")) + '</span>' +
 				'<span class="iwan-preview__nav">' + icon("i-invoice") + esc(__("Sales Invoice")) + '</span><span class="iwan-preview__link">' + esc(__("Open the document", null, "Iwan")) + "</span></div>" +
-				'<p class="iwan-preview__ratio" aria-live="polite"></p>') +
+				'<p class="iwan-preview__ratio" aria-live="polite"></p>' +
+				// Real Desk widget classes: on a Desk page Frappe's own workspace styles and
+				// Iwan's draw these exactly as they draw the workspace.
+				'<div class="iwan-ws-preview" aria-hidden="true">' +
+				'<div class="widget shortcut-widget-box"><div class="widget-head"><div class="widget-label"><div class="widget-title"><span class="ellipsis">' + esc(__("Sales Invoice")) + "</span></div></div></div></div>" +
+				'<div class="widget number-widget-box"><div class="widget-head"><div class="widget-label"><div class="widget-title"><span class="ellipsis">' + esc(__("Sales this month", null, "Iwan")) + '</span></div></div></div><div class="widget-body"><div class="widget-content"><div class="number"><bdi dir="ltr">1.2M</bdi></div></div></div></div>' +
+				'<div class="widget links-widget-box"><div class="widget-head"><div class="widget-label"><div class="widget-title">' + esc(__("Accounting", null, "Iwan")) + '</div></div></div><div class="widget-body"><span class="link-item">' + esc(__("General Ledger")) + '</span><span class="link-item">' + esc(__("Trial Balance")) + "</span></div></div>" +
+				"</div>") +
 			'<footer class="iwan-settings__foot"><p>' + esc(__("Saved in this browser only. Iwan writes nothing to ERPNext.", null, "Iwan")) + "</p>" +
 			'<button type="button" class="iwan-btn iwan-btn--quiet" data-set="reset">' + icon("i-refresh") + "<span>" + esc(__("Back to Iwan's defaults", null, "Iwan")) + "</span></button></footer>" +
 			"</div>";
@@ -365,7 +393,9 @@ function iwan_render(root) {
 		var api = window.iwan, box = mainEl.querySelector(".iwan-settings");
 		if (!api || !box) return;
 		var p = api.read(), on = !api.is_off();
-		box.querySelector(".iwan-switch__text").textContent = on ? __("Iwan is on", null, "Iwan") : __("Iwan is off", null, "Iwan");
+		var sw_text = function (k) { return box.querySelector('input[data-set="' + k + '"]').parentNode.querySelector(".iwan-switch__text"); };
+		sw_text("on").textContent = on ? __("Iwan is on", null, "Iwan") : __("Iwan is off", null, "Iwan");
+		sw_text("counts").textContent = page_prefs.counts ? __("Needs attention numbers shown", null, "Iwan") : __("Needs attention numbers hidden", null, "Iwan");
 		box.querySelector(".iwan-custom").hidden = p.accent !== "custom";
 		var d = api.derive(p.accent === "custom" ? p.custom : api.accents[p.accent]);
 		var fmt = function (n) { return '<bdi dir="ltr">' + n.toFixed(1) + ":1</bdi>"; };
@@ -381,13 +411,35 @@ function iwan_render(root) {
 		var box = mainEl.querySelector(".iwan-settings");
 		var val = function (n) { var i = box.querySelector('input[name="' + n + '"]:checked'); return i ? i.value : null; };
 		var picker = box.querySelector('input[data-set="custom"]');
-		window.iwan.save({ accent: val("iwan-accent"), custom: picker.value, tone: val("iwan-tone"), strength: val("iwan-strength") });
+		window.iwan.save({
+			accent: val("iwan-accent"), custom: picker.value, tone: val("iwan-tone"), strength: val("iwan-strength"),
+			ws_cards: val("iwan-ws_cards"), ws_accent: val("iwan-ws_accent"),
+		});
 		var dot = box.querySelector(".iwan-sw__dot--custom");
 		if (dot) dot.style.background = window.iwan.derive(picker.value)["L-solid"];
 		refresh_settings();
 	}
+	// Iwan page choices change the dock and the cards: save, then draw the page again.
+	function save_page_prefs(target) {
+		var box = mainEl.querySelector(".iwan-settings");
+		var hidden = Array.prototype.slice.call(box.querySelectorAll("input[data-page-module]"))
+			.filter(function (i) { return !i.checked; }).map(function (i) { return i.getAttribute("data-page-module"); });
+		if (hidden.length >= all_modules.length) {
+			target.checked = true;
+			box.querySelector(".iwan-checks__note").textContent = __("Keep at least one module.", null, "Iwan");
+			return;
+		}
+		var counts = box.querySelector('input[data-set="counts"]').checked;
+		store.set("iwan-page", JSON.stringify({ hidden: hidden, counts: counts }));
+		var focus_sel = target.hasAttribute("data-page-module") ? 'input[data-page-module="' + target.getAttribute("data-page-module") + '"]' : 'input[data-set="counts"]';
+		root.setAttribute("data-iwan-open", "settings"); // open straight on Settings, no counting first
+		iwan_render(root);
+		var again = root.querySelector(focus_sel);
+		if (again) again.focus();
+	}
 	mainEl.addEventListener("change", function (e) {
 		if (!e.target.closest(".iwan-settings")) return;
+		if (e.target.hasAttribute("data-page-module") || e.target.getAttribute("data-set") === "counts") { save_page_prefs(e.target); return; }
 		if (e.target.getAttribute("data-set") === "on") window.iwan.set_off(!e.target.checked);
 		save_from_form();
 	});
@@ -441,6 +493,8 @@ function iwan_render(root) {
 	});
 
 	var route = (frappe.get_route && frappe.get_route()) || [];
-	show_module(route[1] === "settings" ? "settings" : current);
+	var open_settings = route[1] === "settings" || root.getAttribute("data-iwan-open") === "settings";
+	root.removeAttribute("data-iwan-open");
+	show_module(open_settings ? "settings" : current);
 	window.iwan_refresh_recent();
 }

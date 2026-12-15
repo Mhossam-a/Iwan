@@ -3,7 +3,7 @@
 // only (localStorage), so nothing is written to ERPNext.
 // ?iwan=off turns the theme off in this browser, ?iwan=on turns it back on.
 (function () {
-	var VERSION = "0.3.0";
+	var VERSION = "0.4.0";
 	// Same list as design/tools/build_theme_css.py (the build checks it).
 	var ACCENTS = {
 		lapis: "#22508f",
@@ -13,7 +13,7 @@
 		amber: "#8a5a0b",
 		graphite: "#323a45",
 	};
-	var DEFAULTS = { accent: "lapis", custom: "", tone: "cool", strength: "clear" };
+	var DEFAULTS = { accent: "lapis", custom: "", tone: "cool", strength: "clear", ws_cards: "raised", ws_accent: "on" };
 	var KEY = "iwan-prefs", OFF = "iwan-off";
 	var html = document.documentElement;
 
@@ -90,6 +90,8 @@
 			custom: valid_hex(p.custom) ? String(p.custom).toLowerCase() : "",
 			tone: pick(p.tone, ["cool", "warm", "neutral"], DEFAULTS.tone),
 			strength: pick(p.strength, ["clear", "calm"], DEFAULTS.strength),
+			ws_cards: pick(p.ws_cards, ["raised", "flat"], DEFAULTS.ws_cards),
+			ws_accent: pick(p.ws_accent, ["on", "off"], DEFAULTS.ws_accent),
 		};
 	}
 	function storage(fn, fallback) { try { return fn(); } catch (e) { return fallback; } }
@@ -112,6 +114,8 @@
 		html.setAttribute("data-iwan-accent", p.accent);
 		html.setAttribute("data-iwan-tone", p.tone);
 		html.setAttribute("data-iwan-strength", p.strength);
+		html.setAttribute("data-iwan-ws-cards", p.ws_cards);
+		html.setAttribute("data-iwan-ws-accent", p.ws_accent);
 		var d = p.accent === "custom" ? derive(p.custom) : null;
 		CUSTOM_VARS.forEach(function (k) {
 			if (d) html.style.setProperty("--iw-" + k, d[k]);

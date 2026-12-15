@@ -90,6 +90,22 @@ window.frappe = {
 };
 """
 
+# Frappe v16 workspace widget rules (desktop.scss, flattened by hand; colours as in Desk light).
+FRAPPE_WIDGETS = """
+:root { --card-bg: #fff; --surface-base: #fff; --outline-gray-1: #ededed; --outline-gray-3: #c7c7c7; --border-color: #ededed;
+  --ink-gray-5: #7c7c7c; --ink-gray-6: #525252; --ink-gray-8: #171717; --ink-gray-9: #0f0f0f; --invert-neutral: #171717; }
+.widget { display: flex; flex-direction: column; padding: 7px; border-radius: 12px; background-color: var(--card-bg); }
+.widget .widget-title { font-size: 14px; font-weight: 500; color: var(--ink-gray-8); }
+.widget.shortcut-widget-box { padding: 6px 10px; border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer; }
+.widget.shortcut-widget-box:hover { border-color: var(--invert-neutral); }
+.widget.links-widget-box { padding: 16px 8px 0; background-color: transparent; }
+.widget.links-widget-box .widget-head .widget-label .widget-title { font-size: 13px; color: var(--ink-gray-9); }
+.widget.links-widget-box .link-item { padding-block: 3px; font-size: 13px; color: var(--ink-gray-6); }
+.widget.number-widget-box { gap: 6px; padding: 12px 16px; border: 1px solid var(--outline-gray-1); background-color: var(--surface-base); }
+.widget.number-widget-box .widget-title { font-size: 13px; color: var(--ink-gray-5); }
+.widget.number-widget-box .widget-body .widget-content .number { font-size: 20px; font-weight: 600; color: var(--ink-gray-8); }
+"""
+
 html = f"""<!DOCTYPE html>
 <html lang="ar" dir="rtl" data-theme="light">
 <head>
@@ -110,6 +126,7 @@ html = f"""<!DOCTYPE html>
   @media (max-width: 767.98px) {{ .layout-main-section {{ padding: 0 8px 16px; }} }}
   html.no-motion * {{ animation: none !important; transition: none !important; }}
 </style>
+<style>{FRAPPE_WIDGETS}</style>
 <style>{(ROOT / "iwan" / "public" / "css" / "iwan.css").read_text(encoding="utf-8")}</style>
 <style>{(PAGE / "iwan.css").read_text(encoding="utf-8")}</style>
 <script>{(ROOT / "iwan" / "public" / "js" / "iwan.js").read_text(encoding="utf-8")}</script>

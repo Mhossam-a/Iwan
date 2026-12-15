@@ -173,6 +173,29 @@ html:not([data-iwan-off]):not([data-theme="dark"]):not(.dark):not([data-iwan-ton
 	--surface-elevation-3: #ffffff;
 }
 
+/* ---- Readable muted text (Frappe's is 4.17:1) ----------------------- */
+html:not([data-iwan-off]):not([data-theme="dark"]):not(.dark):not([data-iwan-tone="warm"]):not([data-iwan-tone="neutral"]) {
+	--ink-gray-5: #656f7b;
+}
+html:not([data-iwan-off]):not([data-theme="dark"]):not(.dark)[data-iwan-tone="warm"] {
+	--ink-gray-5: #756d63;
+}
+html:not([data-iwan-off]):not([data-theme="dark"]):not(.dark)[data-iwan-tone="neutral"] {
+	--ink-gray-5: #6d6d6d;
+}
+html:not([data-iwan-off])[data-theme="dark"]:not([data-iwan-tone="warm"]):not([data-iwan-tone="neutral"]),
+html:not([data-iwan-off]).dark:not([data-iwan-tone="warm"]):not([data-iwan-tone="neutral"]) {
+	--ink-gray-5: #838d99;
+}
+html:not([data-iwan-off])[data-theme="dark"][data-iwan-tone="warm"],
+html:not([data-iwan-off]).dark[data-iwan-tone="warm"] {
+	--ink-gray-5: #938b82;
+}
+html:not([data-iwan-off])[data-theme="dark"][data-iwan-tone="neutral"],
+html:not([data-iwan-off]).dark[data-iwan-tone="neutral"] {
+	--ink-gray-5: #8c8c8c;
+}
+
 /* ---- Accent in use ------------------------------------------------- */
 html:not([data-iwan-off]):not([data-theme="dark"]):not(.dark) {
 	--primary: var(--iw-L-solid);
@@ -226,6 +249,55 @@ html:not([data-iwan-off]):not([data-iwan-strength="calm"]) .body-sidebar .active
 	background: var(--iw-accent-soft);
 }
 html:not([data-iwan-off]):not([data-iwan-strength="calm"]) .body-sidebar .active-sidebar .item-anchor {
+	color: var(--iw-accent-ink);
+}
+
+/* ---- Workspaces: raised cards (default; "flat" = Frappe's own) ------- */
+html:not([data-iwan-off]):not([data-iwan-ws-cards="flat"]) .widget.shortcut-widget-box,
+html:not([data-iwan-off]):not([data-iwan-ws-cards="flat"]) .widget.number-widget-box,
+html:not([data-iwan-off]):not([data-iwan-ws-cards="flat"]) .widget.dashboard-widget-box,
+html:not([data-iwan-off]):not([data-iwan-ws-cards="flat"]) .widget.quick-list-widget-box {
+	background-color: var(--surface-elevation-1, var(--card-bg));
+	border-color: var(--outline-gray-1);
+	box-shadow: 0 1px 2px rgb(16 24 40 / .05), 0 4px 12px -6px rgb(16 24 40 / .10);
+	transition: box-shadow 160ms ease, border-color 160ms ease;
+}
+html:not([data-iwan-off]):not([data-iwan-ws-cards="flat"]) .widget.shortcut-widget-box:hover,
+html:not([data-iwan-off]):not([data-iwan-ws-cards="flat"]) .widget.number-widget-box:hover {
+	box-shadow: 0 2px 4px rgb(16 24 40 / .06), 0 10px 24px -10px rgb(16 24 40 / .18);
+}
+html:not([data-iwan-off])[data-theme="dark"]:not([data-iwan-ws-cards="flat"]) .widget.shortcut-widget-box,
+html:not([data-iwan-off])[data-theme="dark"]:not([data-iwan-ws-cards="flat"]) .widget.number-widget-box,
+html:not([data-iwan-off])[data-theme="dark"]:not([data-iwan-ws-cards="flat"]) .widget.dashboard-widget-box,
+html:not([data-iwan-off])[data-theme="dark"]:not([data-iwan-ws-cards="flat"]) .widget.quick-list-widget-box,
+html:not([data-iwan-off]).dark:not([data-iwan-ws-cards="flat"]) .widget.shortcut-widget-box,
+html:not([data-iwan-off]).dark:not([data-iwan-ws-cards="flat"]) .widget.number-widget-box,
+html:not([data-iwan-off]).dark:not([data-iwan-ws-cards="flat"]) .widget.dashboard-widget-box,
+html:not([data-iwan-off]).dark:not([data-iwan-ws-cards="flat"]) .widget.quick-list-widget-box {
+	box-shadow: 0 1px 2px rgb(0 0 0 / .35), 0 6px 16px -8px rgb(0 0 0 / .5);
+}
+
+/* ---- Workspaces: main colour (default; "off" = grey) --------------- */
+html:not([data-iwan-off]):not([data-iwan-ws-accent="off"]) .widget.number-widget-box .widget-content .number {
+	color: var(--iw-accent-ink);
+}
+html:not([data-iwan-off]):not([data-iwan-ws-accent="off"]) .widget.number-widget-box {
+	background-image: linear-gradient(var(--iw-accent), var(--iw-accent));
+	background-size: 3px 100%;
+	background-repeat: no-repeat;
+	background-position: left top;
+}
+html:not([data-iwan-off]):not([data-iwan-ws-accent="off"])[dir="rtl"] .widget.number-widget-box {
+	background-position: right top;
+}
+html:not([data-iwan-off]):not([data-iwan-ws-accent="off"]) .widget.links-widget-box .widget-head .widget-label .widget-title {
+	color: var(--iw-accent-ink);
+}
+html:not([data-iwan-off]):not([data-iwan-ws-accent="off"]) .widget.shortcut-widget-box:hover {
+	--icon-stroke: var(--iw-accent-ink);
+	border-color: var(--iw-accent);
+}
+html:not([data-iwan-off]):not([data-iwan-ws-accent="off"]) .widget.shortcut-widget-box:hover .widget-label .widget-title {
 	color: var(--iw-accent-ink);
 }
 

@@ -6,6 +6,18 @@ A calm, Arabic-first Desk theme for ERPNext v16.
 
 ## اللي فيه / What it does
 
+**النسخة 0.4.0: إعدادات مساحات العمل وصفحة إيوان**
+
+في إيوان ‹ الإعدادات:
+- **كروت مساحات العمل:** «بارزة» (ظل خفيف بيرفع الاختصارات وكروت الأرقام والرسوم عن الصفحة) أو «مسطّحة» زي ERPNext.
+- **لون مساحات العمل:** «ملوّنة» (الأرقام بلون إيوان وشريط على جنب الكارت، وعناوين أعمدة الروابط، والاختصار اللي عليه الماوس) أو «من غير لون».
+- **صفحة إيوان:** تختار الوحدات اللي تظهر في الـDock (لازم واحدة على الأقل)، وتقدر تخفي أرقام «محتاج متابعة»، وساعتها الصفحة مابتعدّش أي حاجة.
+- المعاينة فيها كروت مساحة عمل حقيقية، بنفس كلاسات Desk.
+
+كل ده ألوان وظلال وإطارات بس: مفيش مقاس أو مسافة بتتغير، فمفيش كارت بيتحرك. ولو حد مختار لون لكارت رقم في ERPNext، لونه بيفضل زي ما هو.
+
+إصلاح: **الكلام الباهت** (عنوان كارت الرقم، والـplaceholder، وعناوين المجموعات في القائمة الجانبية) تباينه 4.17:1 في ERPNext نفسه، أقل من 4.5. إيوان بيخليه 4.85:1 على الأقل في كل الخلفيات، فاتح وغامق.
+
 **النسخة 0.3.0: الإعدادات**
 
 افتح إيوان ‹ **الإعدادات** (أو `/desk/iwan/settings`). كل اختيار بيتطبّق على ERPNext كله في نفس اللحظة:
@@ -40,7 +52,7 @@ A calm, Arabic-first Desk theme for ERPNext v16.
 
 معاينة الصفحة ببيانات وهمية: [`design/iwan-page-preview.html`](design/iwan-page-preview.html). وباقي التصميم في [`design/`](design/README.md).
 
-Iwan 0.3.0 adds Settings (Iwan > Settings): on/off, six accents or any colour (auto-adjusted for contrast), cool/warm/Frappe greys, calm or clear colour, and Desk's own light/dark switch. Saved per browser; nothing is written to ERPNext. All Iwan translations now carry the context "Iwan" so they never change Frappe or ERPNext wording.
+Iwan 0.4.0 adds workspace settings (raised or flat cards; coloured or grey numbers, link headings and shortcuts), Iwan page settings (which modules show; needs-attention numbers on or off) and readable muted text (Frappe's ink-gray-5 is 4.17:1). Iwan 0.3.0 adds Settings (Iwan > Settings): on/off, six accents or any colour (auto-adjusted for contrast), cool/warm/Frappe greys, calm or clear colour, and Desk's own light/dark switch. Saved per browser; nothing is written to ERPNext. All Iwan translations now carry the context "Iwan" so they never change Frappe or ERPNext wording.
 
 Iwan 0.1.0 adds its own Desk page (`/desk/iwan`, on the apps screen): a labelled module dock, live "needs attention" counts for the session company, each module's lists and reports, search and recently opened. It only counts documents the user can already see and never writes data.
 
