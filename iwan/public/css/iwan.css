@@ -1,4 +1,4 @@
-/* Iwan 0.0.1: first safe step on a real Desk.
+/* Iwan 0.0.2: first safe step on a real Desk.
    It only changes CSS variables that Desk already uses; it does not restyle
    Desk elements, so it cannot hide or move anything.
 
@@ -10,9 +10,21 @@
    known bug (frappe/frappe#48467), so changing it before we inspect a v16
    test site could make text unreadable. */
 
-html:not([data-iwan-off]):not([data-theme="dark"]) {
-	/* Lapis accent instead of near-black: white on #22508F is 8.0:1. */
+/* Older Bootstrap buttons (.btn.btn-primary uses var(--btn-primary)),
+   checkboxes (--checkbox-gradient uses var(--primary)) and links.
+   Lapis instead of near-black: white on #22508F is 8.0:1. */
+html:not([data-iwan-off]):not([data-theme="dark"]):not(.dark) {
 	--primary: #22508f;
 	--primary-color: #22508f;
 	--btn-primary: #22508f;
+}
+
+/* v16 header buttons are Espresso buttons (.es-button). Their solid variant
+   reads local variables set on .es-button itself (button.css), so the
+   override has to sit on the button. Red (danger) buttons are left alone.
+   Text stays --ink-base (white in light mode): 8.0:1, 10.5:1, 12.6:1. */
+html:not([data-iwan-off]):not([data-theme="dark"]):not(.dark) .es-button:not([data-theme="red"]) {
+	--bt-solid-bg: #22508f;
+	--bt-solid-bg-hover: #1a3f72;
+	--bt-solid-bg-active: #15335d;
 }

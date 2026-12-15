@@ -9,7 +9,7 @@
 		if (localStorage.getItem(KEY) === "1") {
 			document.documentElement.setAttribute("data-iwan-off", "");
 		} else {
-			document.documentElement.setAttribute("data-iwan", "0.0.1");
+			document.documentElement.setAttribute("data-iwan", "0.0.2");
 		}
 	} catch (e) {
 		// Storage blocked: keep Desk as it is and say why in the console.

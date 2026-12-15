@@ -6,11 +6,11 @@ A calm, Arabic-first Desk theme for ERPNext v16.
 
 ## الحالة دلوقتي / Status
 
-**النسخة 0.0.1: أول خطوة آمنة على موقع حقيقي.** بتغيّر لون التمييز في الوضع الفاتح بس (لازوردي بدل الأسود)، عن طريق متغيرات CSS اللي Desk بيستخدمها أصلًا. مفيش DocTypes، ولا أحداث على المستندات، ولا مهام مجدولة، فمش بتقرا ولا بتكتب أي بيانات.
+**النسخة 0.0.2: أول خطوة آمنة على موقع حقيقي.** بتغيّر لون التمييز في الوضع الفاتح بس (لازوردي بدل الأسود)، عن طريق متغيرات CSS اللي Desk بيستخدمها أصلًا. مفيش DocTypes، ولا أحداث على المستندات، ولا مهام مجدولة، فمش بتقرا ولا بتكتب أي بيانات.
 
 التصميم الكامل (الـDock بأسماء، وقايمة «انتقل إلى»، والإعدادات، والحالات) لسه نموذج في [`design/`](design/README.md). هيدخل التطبيق خطوة خطوة بعد ما نفحص شكل صفحات Desk على موقع اختبار v16.
 
-Version 0.0.1 only recolours the light-mode accent through Desk's own CSS variables. The full design is a static mock in [`design/`](design/README.md).
+Version 0.0.2 only recolours the light-mode accent through Desk's own CSS variables. The full design is a static mock in [`design/`](design/README.md).
 
 ## التثبيت / Install
 
