@@ -1,6 +1,6 @@
 /* يشتغل في <head> قبل الرسم: يحدد الوضع واللون قبل ما الصفحة تظهر، فمفيش وميض. */
 (function () {
-  var KEY = 'rewaq-theme', d = document.documentElement;
+  var KEY = 'iwan-theme', d = document.documentElement;
   var W = [255, 255, 255], K = [0, 0, 0];
   function rgb(h) { h = h.replace('#', ''); var n = parseInt(h, 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
   function hex(c) { return '#' + c.map(function (v) { return (v < 16 ? '0' : '') + v.toString(16); }).join(''); }
@@ -48,7 +48,7 @@
       ratio: ratio(acc, on), adjusted: hex(acc) !== hex(base)
     };
   }
-  var PROPS = { accent: '--rw-accent', hover: '--rw-accent-hover', on: '--rw-on-accent', soft: '--rw-accent-soft', line: '--rw-accent-line', ink: '--rw-accent-ink' };
+  var PROPS = { accent: '--iw-accent', hover: '--iw-accent-hover', on: '--iw-on-accent', soft: '--iw-accent-soft', line: '--iw-accent-line', ink: '--iw-accent-ink' };
   function flag(name, val, on) { if (on) d.setAttribute(name, val); else d.removeAttribute(name); }
   function apply(s) {
     var mode = s.mode || 'light';
@@ -56,12 +56,12 @@
     /* نفس اسم السمة اللي Desk بيستخدمها للوضع الغامق (data-theme) — يتأكد منها على النسخة المثبتة */
     d.setAttribute('data-theme-mode', mode);
     d.setAttribute('data-theme', dark ? 'dark' : 'light');
-    d.setAttribute('data-rw-accent', s.accent || 'lapis');
+    d.setAttribute('data-iw-accent', s.accent || 'lapis');
     /* إعدادات القراءة والتنقل والحركة: علامات على <html> قبل أول رسم، فمفيش قفزة بعد التحميل */
-    flag('data-rw-text', s.text, s.text === 'lg' || s.text === 'xl');
-    flag('data-rw-dock', 'icons', s.dock === 'icons');
-    flag('data-rw-recent', 'off', s.recent === 'off');
-    flag('data-rw-motion', 'none', s.motion === 'none');
+    flag('data-iw-text', s.text, s.text === 'lg' || s.text === 'xl');
+    flag('data-iw-dock', 'icons', s.dock === 'icons');
+    flag('data-iw-recent', 'off', s.recent === 'off');
+    flag('data-iw-motion', 'none', s.motion === 'none');
     var k, info = null;
     for (k in PROPS) d.style.removeProperty(PROPS[k]);
     if (s.accent === 'custom' && /^#[0-9a-f]{6}$/i.test(s.custom || '')) {
@@ -78,23 +78,23 @@
   if (p.get('custom')) { s.accent = 'custom'; s.custom = '#' + p.get('custom'); }
   ['text', 'dock', 'recent', 'motion'].forEach(function (k) { if (p.get(k)) s[k] = p.get(k); });
   if (p.has('shot')) d.setAttribute('data-shot', '');
-  /* مفتاح الإيقاف: ?rewaq=off أو rewaq-off=1 في التخزين. من غير data-rw مفيش ولا قاعدة من قواعد الإصلاح بتشتغل،
+  /* مفتاح الإيقاف: ?iwan=off أو iwan-off=1 في التخزين. من غير data-rw مفيش ولا قاعدة من قواعد الإصلاح بتشتغل،
      وفي Desk كل CSS الثيم تحت :root[data-rw]، فـERPNext بيرجع لشكله الأصلي من غير ما حاجة تتكسر */
-  if (p.get('rewaq') === 'on') { try { localStorage.removeItem('rewaq-off'); } catch (e) { /* نكمّل */ } }
-  var off = p.get('rewaq') === 'off';
-  try { off = off || localStorage.getItem('rewaq-off') === '1'; } catch (e) { /* نكمّل */ }
+  if (p.get('iwan') === 'on') { try { localStorage.removeItem('iwan-off'); } catch (e) { /* نكمّل */ } }
+  var off = p.get('iwan') === 'off';
+  try { off = off || localStorage.getItem('iwan-off') === '1'; } catch (e) { /* نكمّل */ }
   if (!off) d.setAttribute('data-rw', '');
   /* شركة الجلسة: في Desk من frappe.boot (لازم يتأكد في v16). هنا ثابتة في المثال */
-  d.setAttribute('data-rw-company', p.get('company') || 'شركة المثال للتجارة');
+  d.setAttribute('data-iw-company', p.get('company') || 'شركة المثال للتجارة');
   /* قواعد الشعارات من آخر زيارة بتتحط قبل أول رسم، فالشعار مابيظهرش متأخر ولا بيعمل وميض */
   try {
-    var lg = JSON.parse(localStorage.getItem('rewaq-co-logos') || 'null');
+    var lg = JSON.parse(localStorage.getItem('iwan-co-logos') || 'null');
     if (lg && lg.css) {
-      var st = document.createElement('style'); st.id = 'rw-co-logos'; st.textContent = lg.css;
+      var st = document.createElement('style'); st.id = 'iw-co-logos'; st.textContent = lg.css;
       document.head.appendChild(st);
-      if (lg.any) d.setAttribute('data-rw-logos', '');
+      if (lg.any) d.setAttribute('data-iw-logos', '');
     }
   } catch (e) { /* التخزين ممنوع: الشعارات هتتحسب بعد التحميل */ }
-  window.Rewaq = { KEY: KEY, state: s, apply: apply, derive: derive, ratio: ratio, rgb: rgb, params: p };
+  window.Iwan = { KEY: KEY, state: s, apply: apply, derive: derive, ratio: ratio, rgb: rgb, params: p };
   try { apply(s); } catch (e) { /* لو حصل أي خطأ الصفحة تفضل بالوضع الفاتح الافتراضي */ }
 })();

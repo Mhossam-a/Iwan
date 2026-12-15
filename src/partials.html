@@ -54,7 +54,7 @@
   <symbol id="st-clock" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M8 4.8V8l2.2 1.6"/></symbol>
   <symbol id="st-open" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/></symbol>
   <symbol id="st-half" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 2.5a5.5 5.5 0 0 1 0 11z" fill="currentColor" stroke="none"/></symbol>
-  <symbol id="st-check" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="currentColor" stroke="none"/><path d="m5.3 8.2 1.8 1.8 3.6-3.8" style="stroke:var(--rw-st-bg,#fff)" stroke-width="1.8"/></symbol>
+  <symbol id="st-check" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="currentColor" stroke="none"/><path d="m5.3 8.2 1.8 1.8 3.6-3.8" style="stroke:var(--iw-st-bg,#fff)" stroke-width="1.8"/></symbol>
   <symbol id="st-draft" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5" stroke-dasharray="2.4 2"/></symbol>
   <symbol id="st-solid" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5" fill="currentColor"/></symbol>
   <symbol id="st-ban" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M4.2 11.8 11.8 4.2"/></symbol>
@@ -62,157 +62,157 @@
 </svg>
 
 <!-- @@topbar -->
-<header class="rw-topbar">
-  <button class="rw-btn rw-btn--ghost rw-btn--icon rw-only-narrow" id="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="فتح القائمة">
-    <svg class="rw-icon" aria-hidden="true"><use href="#i-menu"/></svg>
+<header class="iw-topbar">
+  <button class="iw-btn iw-btn--ghost iw-btn--icon iw-only-narrow" id="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="فتح القائمة">
+    <svg class="iw-icon" aria-hidden="true"><use href="#i-menu"/></svg>
   </button>
-  <a class="rw-brand" href="workspace-selling.html">
-    <span class="rw-brand__mark"><svg class="rw-icon" aria-hidden="true"><use href="#i-arch"/></svg></span><span class="rw-brand__name">رواق</span>
+  <a class="iw-brand" href="workspace-selling.html">
+    <span class="iw-brand__mark"><svg class="iw-icon" aria-hidden="true"><use href="#i-arch"/></svg></span><span class="iw-brand__name">إيوان</span>
   </a>
   {{path}}
-  <button class="rw-search" id="cmd-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+G">
-    <svg class="rw-icon" aria-hidden="true"><use href="#i-search"/></svg>
-    <span class="rw-search__label">ابحث أو انتقل<span class="rw-search__more"> إلى قائمة أو مستند</span></span>
-    <span class="rw-vh">، الاختصار</span>
+  <button class="iw-search" id="cmd-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+G">
+    <svg class="iw-icon" aria-hidden="true"><use href="#i-search"/></svg>
+    <span class="iw-search__label">ابحث أو انتقل<span class="iw-search__more"> إلى قائمة أو مستند</span></span>
+    <span class="iw-vh">، الاختصار</span>
     <kbd><bdi dir="ltr">Ctrl G</bdi></kbd>
   </button>
-  <div class="rw-topbar__end">
-    <button class="rw-btn rw-btn--ghost rw-appearance-btn" id="appearance-btn" type="button" popovertarget="appearance" aria-haspopup="dialog" aria-label="المظهر">
-      <svg class="rw-icon" aria-hidden="true"><use href="#i-contrast"/></svg><span class="rw-appearance-btn__label">المظهر</span>
+  <div class="iw-topbar__end">
+    <button class="iw-btn iw-btn--ghost iw-appearance-btn" id="appearance-btn" type="button" popovertarget="appearance" aria-haspopup="dialog" aria-label="المظهر">
+      <svg class="iw-icon" aria-hidden="true"><use href="#i-contrast"/></svg><span class="iw-appearance-btn__label">المظهر</span>
     </button>
-    <div class="rw-pop" id="appearance" popover role="dialog" aria-labelledby="appearance-h">
-      <h2 class="rw-pop__title" id="appearance-h">المظهر</h2>
-      <fieldset class="rw-field">
+    <div class="iw-pop" id="appearance" popover role="dialog" aria-labelledby="appearance-h">
+      <h2 class="iw-pop__title" id="appearance-h">المظهر</h2>
+      <fieldset class="iw-field">
         <legend>الوضع</legend>
-        <div class="rw-seg">
-          <label><input type="radio" name="rw-mode" value="light"><span>فاتح</span></label>
-          <label><input type="radio" name="rw-mode" value="dark"><span>غامق</span></label>
-          <label><input type="radio" name="rw-mode" value="automatic"><span>تلقائي</span></label>
+        <div class="iw-seg">
+          <label><input type="radio" name="iw-mode" value="light"><span>فاتح</span></label>
+          <label><input type="radio" name="iw-mode" value="dark"><span>غامق</span></label>
+          <label><input type="radio" name="iw-mode" value="automatic"><span>تلقائي</span></label>
         </div>
       </fieldset>
-      <fieldset class="rw-field">
+      <fieldset class="iw-field">
         <legend>لون التمييز</legend>
-        <div class="rw-swatches">
-          <label class="rw-swatch"><input type="radio" name="rw-accent" value="lapis"><span class="rw-swatch__dot" style="--dot:#22508F;--dot-dark:#8FB1E3" aria-hidden="true"></span>لازوردي</label>
-          <label class="rw-swatch"><input type="radio" name="rw-accent" value="walnut"><span class="rw-swatch__dot" style="--dot:#6B4628;--dot-dark:#D5B391" aria-hidden="true"></span>جوزي</label>
-          <label class="rw-swatch"><input type="radio" name="rw-accent" value="graphite"><span class="rw-swatch__dot" style="--dot:#323A45;--dot-dark:#C8D0DB" aria-hidden="true"></span>رصاصي</label>
-          <label class="rw-swatch"><input type="radio" name="rw-accent" value="custom"><span class="rw-swatch__dot" id="custom-dot" data-rw-dot style="--dot:#0B5F96" aria-hidden="true"></span>لون شركتك</label>
+        <div class="iw-swatches">
+          <label class="iw-swatch"><input type="radio" name="iw-accent" value="lapis"><span class="iw-swatch__dot" style="--dot:#22508F;--dot-dark:#8FB1E3" aria-hidden="true"></span>لازوردي</label>
+          <label class="iw-swatch"><input type="radio" name="iw-accent" value="walnut"><span class="iw-swatch__dot" style="--dot:#6B4628;--dot-dark:#D5B391" aria-hidden="true"></span>جوزي</label>
+          <label class="iw-swatch"><input type="radio" name="iw-accent" value="graphite"><span class="iw-swatch__dot" style="--dot:#323A45;--dot-dark:#C8D0DB" aria-hidden="true"></span>رصاصي</label>
+          <label class="iw-swatch"><input type="radio" name="iw-accent" value="custom"><span class="iw-swatch__dot" id="custom-dot" data-iw-dot style="--dot:#0B5F96" aria-hidden="true"></span>لون شركتك</label>
         </div>
       </fieldset>
-      <label class="rw-color" for="custom-color">اختيار لون الشركة<input type="color" id="custom-color" data-rw-color value="#0b5f96"></label>
-      <p class="rw-contrast" id="contrast-msg" data-rw-contrast aria-live="polite"></p>
-      <a class="rw-pop__more" href="rewaq-settings.html"><svg class="rw-icon" aria-hidden="true"><use href="#i-gear"/></svg>كل إعدادات رواق</a>
+      <label class="iw-color" for="custom-color">اختيار لون الشركة<input type="color" id="custom-color" data-iw-color value="#0b5f96"></label>
+      <p class="iw-contrast" id="contrast-msg" data-iw-contrast aria-live="polite"></p>
+      <a class="iw-pop__more" href="iwan-settings.html"><svg class="iw-icon" aria-hidden="true"><use href="#i-gear"/></svg>كل إعدادات إيوان</a>
     </div>
-    <button class="rw-avatar" type="button" data-mock="مثال تصميم: قائمة الحساب غير مصممة بعد." aria-label="حسابك: أحمد (مستخدم تجريبي)">أ</button>
+    <button class="iw-avatar" type="button" data-mock="مثال تصميم: قائمة الحساب غير مصممة بعد." aria-label="حسابك: أحمد (مستخدم تجريبي)">أ</button>
   </div>
 </header>
 
 <!-- بيانات وهمية بدل frappe.db.get_list("Company", {fields: ["name", "company_logo"]}) -->
-<script type="application/json" id="rw-companies">[{"name": "مجموعة المثال القابضة", "company_logo": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2764%27%20height%3D%2764%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20x%3D%278%27%20y%3D%279%27%20width%3D%2748%27%20height%3D%2711%27%20rx%3D%273%27%20fill%3D%27%231F3A63%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%2727%27%20width%3D%2736%27%20height%3D%2711%27%20rx%3D%273%27%20fill%3D%27%231F3A63%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%2745%27%20width%3D%2724%27%20height%3D%2711%27%20rx%3D%273%27%20fill%3D%27%231F3A63%27%2F%3E%3Ccircle%20cx%3D%2748%27%20cy%3D%2750.5%27%20r%3D%277%27%20fill%3D%27%23B8742A%27%2F%3E%3C%2Fsvg%3E"}, {"name": "شركة المثال للتجارة", "company_logo": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2764%27%20height%3D%2764%27%20viewBox%3D%270%200%2064%2064%27%3E%3Cpath%20d%3D%27M32%203%2061%2032%2032%2061%203%2032Z%27%20fill%3D%27%23A4581F%27%2F%3E%3Cpath%20d%3D%27M32%2017%2047%2032%2032%2047%2017%2032Z%27%20fill%3D%27%23fff%27%2F%3E%3Cpath%20d%3D%27M32%2025%2039%2032%2032%2039%2025%2032Z%27%20fill%3D%27%23A4581F%27%2F%3E%3C%2Fsvg%3E"}, {"name": "شركة المثال للمقاولات", "company_logo": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27192%27%20height%3D%2764%27%20viewBox%3D%270%200%20192%2064%27%3E%3Cpath%20d%3D%27M6%2054%2028%2010%2050%2054Z%27%20fill%3D%27%232B6C8F%27%2F%3E%3Ctext%20x%3D%2758%27%20y%3D%2745%27%20font-family%3D%27Arial%2C%20sans-serif%27%20font-size%3D%2731%27%20font-weight%3D%27700%27%20fill%3D%27%2322313F%27%3EMITHAL%3C%2Ftext%3E%3C%2Fsvg%3E"}, {"name": "مصنع المثال للألمنيوم", "company_logo": ""}, {"name": "مؤسسة رواق للخدمات", "company_logo": "data:image/png;base64,AAAA"}]</script>
+<script type="application/json" id="iw-companies">[{"name": "مجموعة المثال القابضة", "company_logo": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2764%27%20height%3D%2764%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20x%3D%278%27%20y%3D%279%27%20width%3D%2748%27%20height%3D%2711%27%20rx%3D%273%27%20fill%3D%27%231F3A63%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%2727%27%20width%3D%2736%27%20height%3D%2711%27%20rx%3D%273%27%20fill%3D%27%231F3A63%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%2745%27%20width%3D%2724%27%20height%3D%2711%27%20rx%3D%273%27%20fill%3D%27%231F3A63%27%2F%3E%3Ccircle%20cx%3D%2748%27%20cy%3D%2750.5%27%20r%3D%277%27%20fill%3D%27%23B8742A%27%2F%3E%3C%2Fsvg%3E"}, {"name": "شركة المثال للتجارة", "company_logo": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2764%27%20height%3D%2764%27%20viewBox%3D%270%200%2064%2064%27%3E%3Cpath%20d%3D%27M32%203%2061%2032%2032%2061%203%2032Z%27%20fill%3D%27%23A4581F%27%2F%3E%3Cpath%20d%3D%27M32%2017%2047%2032%2032%2047%2017%2032Z%27%20fill%3D%27%23fff%27%2F%3E%3Cpath%20d%3D%27M32%2025%2039%2032%2032%2039%2025%2032Z%27%20fill%3D%27%23A4581F%27%2F%3E%3C%2Fsvg%3E"}, {"name": "شركة المثال للمقاولات", "company_logo": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27192%27%20height%3D%2764%27%20viewBox%3D%270%200%20192%2064%27%3E%3Cpath%20d%3D%27M6%2054%2028%2010%2050%2054Z%27%20fill%3D%27%232B6C8F%27%2F%3E%3Ctext%20x%3D%2758%27%20y%3D%2745%27%20font-family%3D%27Arial%2C%20sans-serif%27%20font-size%3D%2731%27%20font-weight%3D%27700%27%20fill%3D%27%2322313F%27%3EMITHAL%3C%2Ftext%3E%3C%2Fsvg%3E"}, {"name": "مصنع المثال للألمنيوم", "company_logo": ""}, {"name": "مؤسسة إيوان للخدمات", "company_logo": "data:image/png;base64,AAAA"}]</script>
 
 <!-- @@sidebar -->
-<aside class="rw-sidebar" id="sidebar" aria-label="القائمة الجانبية">
-  <div class="rw-drawer-head">
+<aside class="iw-sidebar" id="sidebar" aria-label="القائمة الجانبية">
+  <div class="iw-drawer-head">
     <h2>القائمة</h2>
-    <button class="rw-btn rw-btn--ghost rw-btn--icon" id="drawer-close" type="button" aria-label="إغلاق القائمة">
-      <svg class="rw-icon" aria-hidden="true"><use href="#i-x"/></svg>
+    <button class="iw-btn iw-btn--ghost iw-btn--icon" id="drawer-close" type="button" aria-label="إغلاق القائمة">
+      <svg class="iw-icon" aria-hidden="true"><use href="#i-x"/></svg>
     </button>
   </div>
   {{corridor}}
 </aside>
-<div class="rw-scrim" hidden></div>
+<div class="iw-scrim" hidden></div>
 
 <!-- @@cmd -->
-<dialog class="rw-cmd" id="cmd" aria-labelledby="cmd-title">
-  <form method="dialog" class="rw-cmd__head" role="search">
-    <h2 class="rw-vh" id="cmd-title">انتقال سريع</h2>
-    <svg class="rw-icon" aria-hidden="true"><use href="#i-search"/></svg>
-    <label class="rw-vh" for="cmd-q">اسم القائمة أو رقم المستند</label>
+<dialog class="iw-cmd" id="cmd" aria-labelledby="cmd-title">
+  <form method="dialog" class="iw-cmd__head" role="search">
+    <h2 class="iw-vh" id="cmd-title">انتقال سريع</h2>
+    <svg class="iw-icon" aria-hidden="true"><use href="#i-search"/></svg>
+    <label class="iw-vh" for="cmd-q">اسم القائمة أو رقم المستند</label>
     <input id="cmd-q" type="text" enterkeyhint="go" autocomplete="off" spellcheck="false" placeholder="اسم القائمة أو رقم المستند، بالعربي أو بالإنجليزي">
-    <button class="rw-btn rw-btn--ghost rw-btn--icon" value="close" aria-label="إغلاق"><svg class="rw-icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <button class="iw-btn iw-btn--ghost iw-btn--icon" value="close" aria-label="إغلاق"><svg class="iw-icon" aria-hidden="true"><use href="#i-x"/></svg></button>
   </form>
-  <div class="rw-cmd__list">
-    <section class="rw-cmd__group" aria-labelledby="cmd-g-recent">
+  <div class="iw-cmd__list">
+    <section class="iw-cmd__group" aria-labelledby="cmd-g-recent">
       <h3 id="cmd-g-recent">فتحتها مؤخرًا</h3>
       <ul>
-        <li><a class="rw-cmd__item" href="sales-invoice.html" data-k="sales invoice sinv"><svg class="rw-icon" aria-hidden="true"><use href="#i-invoice"/></svg><bdi dir="ltr">ACC-SINV-2026-00042</bdi><span class="rw-cmd__sub">مؤسسة الندى للتجارة</span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="sales order"><svg class="rw-icon" aria-hidden="true"><use href="#i-order"/></svg><bdi dir="ltr">SAL-ORD-2026-00287</bdi><span class="rw-cmd__sub">شركة الأفق للمقاولات</span></a></li>
+        <li><a class="iw-cmd__item" href="sales-invoice.html" data-k="sales invoice sinv"><svg class="iw-icon" aria-hidden="true"><use href="#i-invoice"/></svg><bdi dir="ltr">ACC-SINV-2026-00042</bdi><span class="iw-cmd__sub">مؤسسة الندى للتجارة</span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="sales order"><svg class="iw-icon" aria-hidden="true"><use href="#i-order"/></svg><bdi dir="ltr">SAL-ORD-2026-00287</bdi><span class="iw-cmd__sub">شركة الأفق للمقاولات</span></a></li>
       </ul>
     </section>
-    <section class="rw-cmd__group" aria-labelledby="cmd-g-ws">
+    <section class="iw-cmd__group" aria-labelledby="cmd-g-ws">
       <h3 id="cmd-g-ws">مساحات العمل</h3>
       <ul>
-        <li><a class="rw-cmd__item" href="workspace-selling.html" data-k="selling workspace"><svg class="rw-icon" aria-hidden="true"><use href="#i-tag"/></svg>المبيعات<span class="rw-cmd__en"><bdi dir="ltr">Selling</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="workspace-accounting.html" data-k="accounting accounts workspace"><svg class="rw-icon" aria-hidden="true"><use href="#i-ledger"/></svg>الحسابات<span class="rw-cmd__en"><bdi dir="ltr">Accounting</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="workspace-buying.html" data-k="buying purchasing workspace مشتريات شراء"><svg class="rw-icon" aria-hidden="true"><use href="#i-cart"/></svg>المشتريات<span class="rw-cmd__en"><bdi dir="ltr">Buying</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="workspace-projects.html" data-k="projects workspace مشاريع مشروعات"><svg class="rw-icon" aria-hidden="true"><use href="#m-projects"/></svg>المشاريع<span class="rw-cmd__en"><bdi dir="ltr">Projects</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="rewaq-settings.html" data-k="settings rewaq theme appearance اعدادات إعدادات الثيم المظهر الخط الحركة"><svg class="rw-icon" aria-hidden="true"><use href="#i-gear"/></svg>إعدادات رواق<span class="rw-cmd__en"><bdi dir="ltr">Rewaq Settings</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="workspace-assets.html" data-k="assets workspace أصول ثابتة"><svg class="rw-icon" aria-hidden="true"><use href="#i-building"/></svg>الأصول<span class="rw-cmd__en"><bdi dir="ltr">Assets</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="workspace-stock.html" data-k="stock inventory workspace مخزن"><svg class="rw-icon" aria-hidden="true"><use href="#i-box"/></svg>المخزون<span class="rw-cmd__en"><bdi dir="ltr">Stock</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="workspace-selling.html" data-k="selling workspace"><svg class="iw-icon" aria-hidden="true"><use href="#i-tag"/></svg>المبيعات<span class="iw-cmd__en"><bdi dir="ltr">Selling</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="workspace-accounting.html" data-k="accounting accounts workspace"><svg class="iw-icon" aria-hidden="true"><use href="#i-ledger"/></svg>الحسابات<span class="iw-cmd__en"><bdi dir="ltr">Accounting</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="workspace-buying.html" data-k="buying purchasing workspace مشتريات شراء"><svg class="iw-icon" aria-hidden="true"><use href="#i-cart"/></svg>المشتريات<span class="iw-cmd__en"><bdi dir="ltr">Buying</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="workspace-projects.html" data-k="projects workspace مشاريع مشروعات"><svg class="iw-icon" aria-hidden="true"><use href="#m-projects"/></svg>المشاريع<span class="iw-cmd__en"><bdi dir="ltr">Projects</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="iwan-settings.html" data-k="settings iwan theme appearance اعدادات إعدادات الثيم المظهر الخط الحركة"><svg class="iw-icon" aria-hidden="true"><use href="#i-gear"/></svg>إعدادات إيوان<span class="iw-cmd__en"><bdi dir="ltr">Iwan Settings</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="workspace-assets.html" data-k="assets workspace أصول ثابتة"><svg class="iw-icon" aria-hidden="true"><use href="#i-building"/></svg>الأصول<span class="iw-cmd__en"><bdi dir="ltr">Assets</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="workspace-stock.html" data-k="stock inventory workspace مخزن"><svg class="iw-icon" aria-hidden="true"><use href="#i-box"/></svg>المخزون<span class="iw-cmd__en"><bdi dir="ltr">Stock</bdi></span></a></li>
       </ul>
     </section>
-    <section class="rw-cmd__group" aria-labelledby="cmd-g-lists">
+    <section class="iw-cmd__group" aria-labelledby="cmd-g-lists">
       <h3 id="cmd-g-lists">القوائم</h3>
       <ul>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="sales invoice sinv"><svg class="rw-icon" aria-hidden="true"><use href="#i-invoice"/></svg>فاتورة مبيعات<span class="rw-cmd__en"><bdi dir="ltr">Sales Invoice</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="sales order so"><svg class="rw-icon" aria-hidden="true"><use href="#i-order"/></svg>أمر بيع<span class="rw-cmd__en"><bdi dir="ltr">Sales Order</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="quotation"><svg class="rw-icon" aria-hidden="true"><use href="#i-quote"/></svg>عرض سعر<span class="rw-cmd__en"><bdi dir="ltr">Quotation</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="delivery note dn"><svg class="rw-icon" aria-hidden="true"><use href="#i-truck"/></svg>إذن تسليم<span class="rw-cmd__en"><bdi dir="ltr">Delivery Note</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="payment entry pe"><svg class="rw-icon" aria-hidden="true"><use href="#i-pay"/></svg>دفعة<span class="rw-cmd__en"><bdi dir="ltr">Payment Entry</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="customer"><svg class="rw-icon" aria-hidden="true"><use href="#i-user"/></svg>عميل<span class="rw-cmd__en"><bdi dir="ltr">Customer</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="item"><svg class="rw-icon" aria-hidden="true"><use href="#i-box"/></svg>صنف<span class="rw-cmd__en"><bdi dir="ltr">Item</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="journal entry jv"><svg class="rw-icon" aria-hidden="true"><use href="#i-journal"/></svg>قيد يومية<span class="rw-cmd__en"><bdi dir="ltr">Journal Entry</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="general ledger gl"><svg class="rw-icon" aria-hidden="true"><use href="#i-book"/></svg>دفتر الأستاذ العام<span class="rw-cmd__en"><bdi dir="ltr">General Ledger</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="purchase order po شراء"><svg class="rw-icon" aria-hidden="true"><use href="#i-order"/></svg>أمر شراء<span class="rw-cmd__en"><bdi dir="ltr">Purchase Order</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="purchase invoice pinv شراء"><svg class="rw-icon" aria-hidden="true"><use href="#i-invoice"/></svg>فاتورة مشتريات<span class="rw-cmd__en"><bdi dir="ltr">Purchase Invoice</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="supplier موردين"><svg class="rw-icon" aria-hidden="true"><use href="#i-users"/></svg>مورد<span class="rw-cmd__en"><bdi dir="ltr">Supplier</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="asset أصل أصول ثابتة"><svg class="rw-icon" aria-hidden="true"><use href="#i-building"/></svg>أصل<span class="rw-cmd__en"><bdi dir="ltr">Asset</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="asset maintenance log صيانة"><svg class="rw-icon" aria-hidden="true"><use href="#i-wrench"/></svg>سجل صيانة الأصل<span class="rw-cmd__en"><bdi dir="ltr">Asset Maintenance Log</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="project مشروع مشروعات"><svg class="rw-icon" aria-hidden="true"><use href="#i-flag"/></svg>مشروع<span class="rw-cmd__en"><bdi dir="ltr">Project</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="task مهمة مهام"><svg class="rw-icon" aria-hidden="true"><use href="#i-check"/></svg>مهمة<span class="rw-cmd__en"><bdi dir="ltr">Task</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="timesheet سجل وقت ساعات"><svg class="rw-icon" aria-hidden="true"><use href="#i-clock"/></svg>سجل الوقت<span class="rw-cmd__en"><bdi dir="ltr">Timesheet</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="stock entry ste"><svg class="rw-icon" aria-hidden="true"><use href="#i-swap"/></svg>حركة مخزون<span class="rw-cmd__en"><bdi dir="ltr">Stock Entry</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="stock balance report"><svg class="rw-icon" aria-hidden="true"><use href="#i-chart"/></svg>رصيد المخزون<span class="rw-cmd__en"><bdi dir="ltr">Stock Balance</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="accounts receivable ar"><svg class="rw-icon" aria-hidden="true"><use href="#i-ledger"/></svg>الذمم المدينة<span class="rw-cmd__en"><bdi dir="ltr">Accounts Receivable</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="sales invoice sinv"><svg class="iw-icon" aria-hidden="true"><use href="#i-invoice"/></svg>فاتورة مبيعات<span class="iw-cmd__en"><bdi dir="ltr">Sales Invoice</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="sales order so"><svg class="iw-icon" aria-hidden="true"><use href="#i-order"/></svg>أمر بيع<span class="iw-cmd__en"><bdi dir="ltr">Sales Order</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="quotation"><svg class="iw-icon" aria-hidden="true"><use href="#i-quote"/></svg>عرض سعر<span class="iw-cmd__en"><bdi dir="ltr">Quotation</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="delivery note dn"><svg class="iw-icon" aria-hidden="true"><use href="#i-truck"/></svg>إذن تسليم<span class="iw-cmd__en"><bdi dir="ltr">Delivery Note</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="payment entry pe"><svg class="iw-icon" aria-hidden="true"><use href="#i-pay"/></svg>دفعة<span class="iw-cmd__en"><bdi dir="ltr">Payment Entry</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="customer"><svg class="iw-icon" aria-hidden="true"><use href="#i-user"/></svg>عميل<span class="iw-cmd__en"><bdi dir="ltr">Customer</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="item"><svg class="iw-icon" aria-hidden="true"><use href="#i-box"/></svg>صنف<span class="iw-cmd__en"><bdi dir="ltr">Item</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="journal entry jv"><svg class="iw-icon" aria-hidden="true"><use href="#i-journal"/></svg>قيد يومية<span class="iw-cmd__en"><bdi dir="ltr">Journal Entry</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="general ledger gl"><svg class="iw-icon" aria-hidden="true"><use href="#i-book"/></svg>دفتر الأستاذ العام<span class="iw-cmd__en"><bdi dir="ltr">General Ledger</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="purchase order po شراء"><svg class="iw-icon" aria-hidden="true"><use href="#i-order"/></svg>أمر شراء<span class="iw-cmd__en"><bdi dir="ltr">Purchase Order</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="purchase invoice pinv شراء"><svg class="iw-icon" aria-hidden="true"><use href="#i-invoice"/></svg>فاتورة مشتريات<span class="iw-cmd__en"><bdi dir="ltr">Purchase Invoice</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="supplier موردين"><svg class="iw-icon" aria-hidden="true"><use href="#i-users"/></svg>مورد<span class="iw-cmd__en"><bdi dir="ltr">Supplier</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="asset أصل أصول ثابتة"><svg class="iw-icon" aria-hidden="true"><use href="#i-building"/></svg>أصل<span class="iw-cmd__en"><bdi dir="ltr">Asset</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="asset maintenance log صيانة"><svg class="iw-icon" aria-hidden="true"><use href="#i-wrench"/></svg>سجل صيانة الأصل<span class="iw-cmd__en"><bdi dir="ltr">Asset Maintenance Log</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="project مشروع مشروعات"><svg class="iw-icon" aria-hidden="true"><use href="#i-flag"/></svg>مشروع<span class="iw-cmd__en"><bdi dir="ltr">Project</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="task مهمة مهام"><svg class="iw-icon" aria-hidden="true"><use href="#i-check"/></svg>مهمة<span class="iw-cmd__en"><bdi dir="ltr">Task</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="timesheet سجل وقت ساعات"><svg class="iw-icon" aria-hidden="true"><use href="#i-clock"/></svg>سجل الوقت<span class="iw-cmd__en"><bdi dir="ltr">Timesheet</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="stock entry ste"><svg class="iw-icon" aria-hidden="true"><use href="#i-swap"/></svg>حركة مخزون<span class="iw-cmd__en"><bdi dir="ltr">Stock Entry</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="stock balance report"><svg class="iw-icon" aria-hidden="true"><use href="#i-chart"/></svg>رصيد المخزون<span class="iw-cmd__en"><bdi dir="ltr">Stock Balance</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="accounts receivable ar"><svg class="iw-icon" aria-hidden="true"><use href="#i-ledger"/></svg>الذمم المدينة<span class="iw-cmd__en"><bdi dir="ltr">Accounts Receivable</bdi></span></a></li>
       </ul>
     </section>
-    <p class="rw-cmd__empty" id="cmd-empty" hidden>لا يوجد ما يطابق بحثك. جرّب الاسم بالإنجليزي أو رقم المستند.</p>
+    <p class="iw-cmd__empty" id="cmd-empty" hidden>لا يوجد ما يطابق بحثك. جرّب الاسم بالإنجليزي أو رقم المستند.</p>
   </div>
-  <div class="rw-cmd__foot" aria-hidden="true">
+  <div class="iw-cmd__foot" aria-hidden="true">
     <span><kbd>↑</kbd><kbd>↓</kbd> للتنقل</span>
     <span><kbd>Enter</kbd> للفتح</span>
     <span><kbd>Esc</kbd> للإغلاق</span>
   </div>
 </dialog>
-<div class="rw-toast" role="status" aria-live="polite"></div>
+<div class="iw-toast" role="status" aria-live="polite"></div>
 
 <!-- @@badge -->
 <div id="company-indicator-badge" class="company-indicator-inline">
             <button class="ci-pill" id="ci-open" type="button" aria-haspopup="dialog" style="--ci-h:28; --ci-s:52%">
-              <span class="ci-avatar" aria-hidden="true"><svg class="rw-icon"><use href="#i-building"/></svg></span>
-              <span class="ci-text"><span class="rw-vh">الأرقام لـ: </span><span class="company-name">شركة المثال للتجارة</span><span class="ci-branch"><svg class="rw-icon" aria-hidden="true"><use href="#i-pin"/></svg><span class="ci-branch-name">كل الفروع</span></span></span>
-              <span class="rw-vh">، تغيير الشركة أو الفرع</span>
-              <svg class="rw-icon ci-chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+              <span class="ci-avatar" aria-hidden="true"><svg class="iw-icon"><use href="#i-building"/></svg></span>
+              <span class="ci-text"><span class="iw-vh">الأرقام لـ: </span><span class="company-name">شركة المثال للتجارة</span><span class="ci-branch"><svg class="iw-icon" aria-hidden="true"><use href="#i-pin"/></svg><span class="ci-branch-name">كل الفروع</span></span></span>
+              <span class="iw-vh">، تغيير الشركة أو الفرع</span>
+              <svg class="iw-icon ci-chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
             </button>
             <button class="ci-lang" type="button" lang="en" data-mock="مثال تصميم: زر اللغة من تطبيق Company Indicator، ولم يتغير شيء هنا.">English</button>
           </div>
 
 <!-- @@company -->
-<dialog class="rw-modal" id="company-dlg" aria-labelledby="company-dlg-h">
-  <div class="rw-modal__head">
+<dialog class="iw-modal" id="company-dlg" aria-labelledby="company-dlg-h">
+  <div class="iw-modal__head">
     <h2 id="company-dlg-h">تغيير الشركة</h2>
-    <button class="rw-btn rw-btn--ghost rw-btn--icon" type="button" data-close aria-label="إغلاق"><svg class="rw-icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <button class="iw-btn iw-btn--ghost iw-btn--icon" type="button" data-close aria-label="إغلاق"><svg class="iw-icon" aria-hidden="true"><use href="#i-x"/></svg></button>
   </div>
-  <div class="rw-modal__body">
+  <div class="iw-modal__body">
     <div class="ci-switcher">
-      <label class="rw-vh" for="ci-q">ابحث عن شركة</label>
+      <label class="iw-vh" for="ci-q">ابحث عن شركة</label>
       <input class="form-control ci-search" id="ci-q" type="text" autocomplete="off" spellcheck="false" placeholder="ابحث عن شركة…">
       <div class="ci-list" role="listbox" aria-label="الشركات">
         <div class="ci-row is-group" role="option" aria-selected="false" tabindex="-1" style="--ci-depth:0; --ci-h:212; --ci-s:42%" data-branches=""><span class="ci-dot"></span><span class="ci-row-name" title="مجموعة المثال القابضة">مجموعة المثال القابضة</span><span class="ci-tag"><bdi dir="ltr">MHG</bdi></span></div>
         <div class="ci-row" role="option" aria-selected="false" tabindex="-1" style="--ci-depth:1; --ci-h:28; --ci-s:52%" data-branches="فرع الرياض|فرع جدة|فرع الدمام" data-current data-branch=""><span class="ci-dot"></span><span class="ci-row-name" title="شركة المثال للتجارة">شركة المثال للتجارة</span><span class="ci-tag"><bdi dir="ltr">SMT</bdi></span></div>
         <div class="ci-row" role="option" aria-selected="false" tabindex="-1" style="--ci-depth:1; --ci-h:198; --ci-s:48%" data-branches="فرع الرياض|فرع مكة"><span class="ci-dot"></span><span class="ci-row-name" title="شركة المثال للمقاولات">شركة المثال للمقاولات</span><span class="ci-tag"><bdi dir="ltr">SMC</bdi></span></div>
         <div class="ci-row" role="option" aria-selected="false" tabindex="-1" style="--ci-depth:1; --ci-h:42; --ci-s:50%" data-branches="مصنع الخرج"><span class="ci-dot"></span><span class="ci-row-name" title="مصنع المثال للألمنيوم">مصنع المثال للألمنيوم</span><span class="ci-tag"><bdi dir="ltr">SMF</bdi></span></div>
-        <div class="ci-row" role="option" aria-selected="false" tabindex="-1" style="--ci-depth:0; --ci-h:225; --ci-s:30%" data-branches=""><span class="ci-dot"></span><span class="ci-row-name" title="مؤسسة رواق للخدمات">مؤسسة رواق للخدمات</span><span class="ci-tag"><bdi dir="ltr">RWS</bdi></span></div>
+        <div class="ci-row" role="option" aria-selected="false" tabindex="-1" style="--ci-depth:0; --ci-h:225; --ci-s:30%" data-branches=""><span class="ci-dot"></span><span class="ci-row-name" title="مؤسسة إيوان للخدمات">مؤسسة إيوان للخدمات</span><span class="ci-tag"><bdi dir="ltr">RWS</bdi></span></div>
         <div class="ci-empty" hidden>لا توجد شركات</div>
       </div>
       <div class="ci-branch-row">
@@ -222,7 +222,7 @@
       <a class="ci-all" href="#" data-mock="مثال تصميم: الإعدادات الافتراضية للجلسة من Frappe، ولم يتغير شيء هنا.">كل الإعدادات الافتراضية…</a>
     </div>
   </div>
-  <div class="rw-modal__foot">
-    <button class="rw-btn rw-btn--primary" id="ci-switch" type="button">تبديل</button>
+  <div class="iw-modal__foot">
+    <button class="iw-btn iw-btn--primary" id="ci-switch" type="button">تبديل</button>
   </div>
 </dialog>

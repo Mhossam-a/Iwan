@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الموجز الصباحي | رواق (نموذج تصميم)</title>
+<title>الموجز الصباحي | إيوان (نموذج تصميم)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap">
 <script>
 /* يشتغل في <head> قبل الرسم: يحدد الوضع واللون قبل ما الصفحة تظهر، فمفيش وميض. */
 (function () {
-  var KEY = 'rewaq-theme', d = document.documentElement;
+  var KEY = 'iwan-theme', d = document.documentElement;
   var W = [255, 255, 255], K = [0, 0, 0];
   function rgb(h) { h = h.replace('#', ''); var n = parseInt(h, 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
   function hex(c) { return '#' + c.map(function (v) { return (v < 16 ? '0' : '') + v.toString(16); }).join(''); }
@@ -58,14 +58,14 @@
       ratio: ratio(acc, on), adjusted: hex(acc) !== hex(base)
     };
   }
-  var PROPS = { accent: '--rw-accent', hover: '--rw-accent-hover', on: '--rw-on-accent', soft: '--rw-accent-soft', line: '--rw-accent-line', ink: '--rw-accent-ink' };
+  var PROPS = { accent: '--iw-accent', hover: '--iw-accent-hover', on: '--iw-on-accent', soft: '--iw-accent-soft', line: '--iw-accent-line', ink: '--iw-accent-ink' };
   function apply(s) {
     var mode = s.mode || 'light';
     var dark = mode === 'dark' || (mode === 'automatic' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
     /* نفس اسم السمة اللي Desk بيستخدمها للوضع الغامق (data-theme) — يتأكد منها على النسخة المثبتة */
     d.setAttribute('data-theme-mode', mode);
     d.setAttribute('data-theme', dark ? 'dark' : 'light');
-    d.setAttribute('data-rw-accent', s.accent || 'lapis');
+    d.setAttribute('data-iw-accent', s.accent || 'lapis');
     var k, info = null;
     for (k in PROPS) d.style.removeProperty(PROPS[k]);
     if (s.accent === 'custom' && /^#[0-9a-f]{6}$/i.test(s.custom || '')) {
@@ -81,13 +81,13 @@
   if (p.get('accent')) s.accent = p.get('accent');
   if (p.get('custom')) { s.accent = 'custom'; s.custom = '#' + p.get('custom'); }
   if (p.has('shot')) d.setAttribute('data-shot', '');
-  window.Rewaq = { KEY: KEY, state: s, apply: apply, derive: derive, ratio: ratio, rgb: rgb, params: p };
+  window.Iwan = { KEY: KEY, state: s, apply: apply, derive: derive, ratio: ratio, rgb: rgb, params: p };
   try { apply(s); } catch (e) { /* لو حصل أي خطأ الصفحة تفضل بالوضع الفاتح الافتراضي */ }
 })();
 </script>
 <style>
 /* =====================================================================
-   رواق | Rewaq — ثيم مقترح لواجهة ERPNext Desk v16
+   إيوان | Iwan — ثيم مقترح لواجهة ERPNext Desk v16
    توكنز + مكونات. نموذج تصميم فقط: غير مربوط بأي نظام.
    القاعدة: كل الألوان متغيرات، وكل الاتجاهات خصائص منطقية (inline/block).
    ===================================================================== */
@@ -97,468 +97,468 @@
   color-scheme: light;
 
   /* الخط: 14px أساس */
-  --rw-font:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;
-  --rw-fs-xs:12px; --rw-fs-sm:13px; --rw-fs-md:14px; --rw-fs-lg:16px;
-  --rw-fs-xl:20px; --rw-fs-2xl:24px; --rw-fs-3xl:34px;
-  --rw-lh:1.65; --rw-lh-tight:1.3;
+  --iw-font:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  --iw-fs-xs:12px; --iw-fs-sm:13px; --iw-fs-md:14px; --iw-fs-lg:16px;
+  --iw-fs-xl:20px; --iw-fs-2xl:24px; --iw-fs-3xl:34px;
+  --iw-lh:1.65; --iw-lh-tight:1.3;
 
   /* المسافات: شبكة 4px */
-  --rw-s-1:4px; --rw-s-2:8px; --rw-s-3:12px; --rw-s-4:16px; --rw-s-5:20px;
-  --rw-s-6:24px; --rw-s-8:32px; --rw-s-10:40px;
+  --iw-s-1:4px; --iw-s-2:8px; --iw-s-3:12px; --iw-s-4:16px; --iw-s-5:20px;
+  --iw-s-6:24px; --iw-s-8:32px; --iw-s-10:40px;
 
-  --rw-r-sm:6px; --rw-r-md:10px; --rw-r-lg:14px; --rw-r-pill:999px;
-  --rw-sidebar-w:256px; --rw-topbar-h:56px; --rw-ctl-h:36px;
+  --iw-r-sm:6px; --iw-r-md:10px; --iw-r-lg:14px; --iw-r-pill:999px;
+  --iw-sidebar-w:256px; --iw-topbar-h:56px; --iw-ctl-h:36px;
 
   /* الأسطح والحبر: حجر بارد، مش أبيض صريح ولا كريمي */
-  --rw-canvas:#ECEEF1;  --rw-surface:#F9FAFB; --rw-sunken:#E3E6EA; --rw-overlay:#FCFCFD;
-  --rw-line:#D3D8DE;    --rw-line-strong:#7B8592;
-  --rw-ink:#18212C;     --rw-ink-2:#445061;   --rw-ink-3:#566273;
-  --rw-scrim:rgb(24 33 44 / .45);
-  --rw-pop-shadow:0 18px 40px rgb(24 33 44 / .18), 0 2px 6px rgb(24 33 44 / .08);
+  --iw-canvas:#ECEEF1;  --iw-surface:#F9FAFB; --iw-sunken:#E3E6EA; --iw-overlay:#FCFCFD;
+  --iw-line:#D3D8DE;    --iw-line-strong:#7B8592;
+  --iw-ink:#18212C;     --iw-ink-2:#445061;   --iw-ink-3:#566273;
+  --iw-scrim:rgb(24 33 44 / .45);
+  --iw-pop-shadow:0 18px 40px rgb(24 33 44 / .18), 0 2px 6px rgb(24 33 44 / .08);
 
   /* نغمات الحالة: اللون مساعد فقط، الاسم والشكل هما الأساس */
-  --rw-danger-fg:#9A1F1A; --rw-danger-bg:#F6E3E1; --rw-danger-line:#E6B9B4;
-  --rw-warn-fg:#774700;   --rw-warn-bg:#F5EAD1;   --rw-warn-line:#E0C893;
-  --rw-done-fg:#2C3846;   --rw-done-bg:#E1E6EC;   --rw-done-line:#C5CED9;
-  --rw-neutral-fg:#445061; --rw-neutral-line:#8C96A3;
+  --iw-danger-fg:#9A1F1A; --iw-danger-bg:#F6E3E1; --iw-danger-line:#E6B9B4;
+  --iw-warn-fg:#774700;   --iw-warn-bg:#F5EAD1;   --iw-warn-line:#E0C893;
+  --iw-done-fg:#2C3846;   --iw-done-bg:#E1E6EC;   --iw-done-line:#C5CED9;
+  --iw-neutral-fg:#445061; --iw-neutral-line:#8C96A3;
 
   /* لون التمييز الافتراضي: لازوردي */
-  --rw-accent:#22508F; --rw-accent-hover:#1A3F72; --rw-on-accent:#FFFFFF;
-  --rw-accent-soft:#E2E9F3; --rw-accent-line:#A9BEDB; --rw-accent-ink:#1E4882;
-  --rw-focus:var(--rw-accent);
+  --iw-accent:#22508F; --iw-accent-hover:#1A3F72; --iw-on-accent:#FFFFFF;
+  --iw-accent-soft:#E2E9F3; --iw-accent-line:#A9BEDB; --iw-accent-ink:#1E4882;
+  --iw-focus:var(--iw-accent);
 }
 
 [data-theme="dark"]{
   color-scheme: dark;
-  --rw-canvas:#12161B;  --rw-surface:#191E25; --rw-sunken:#20262E; --rw-overlay:#1D232B;
-  --rw-line:#2F3741;    --rw-line-strong:#6C7787;
-  --rw-ink:#E6EAF0;     --rw-ink-2:#B4BDC9;   --rw-ink-3:#9AA4B2;
-  --rw-scrim:rgb(5 8 12 / .62);
-  --rw-pop-shadow:0 18px 40px rgb(0 0 0 / .45), 0 2px 6px rgb(0 0 0 / .3);
+  --iw-canvas:#12161B;  --iw-surface:#191E25; --iw-sunken:#20262E; --iw-overlay:#1D232B;
+  --iw-line:#2F3741;    --iw-line-strong:#6C7787;
+  --iw-ink:#E6EAF0;     --iw-ink-2:#B4BDC9;   --iw-ink-3:#9AA4B2;
+  --iw-scrim:rgb(5 8 12 / .62);
+  --iw-pop-shadow:0 18px 40px rgb(0 0 0 / .45), 0 2px 6px rgb(0 0 0 / .3);
 
-  --rw-danger-fg:#F3ABA4; --rw-danger-bg:#3A1F20; --rw-danger-line:#5E3331;
-  --rw-warn-fg:#EAC47C;   --rw-warn-bg:#33280F;   --rw-warn-line:#5A4720;
-  --rw-done-fg:#CDD5DF;   --rw-done-bg:#26303A;   --rw-done-line:#3B4653;
-  --rw-neutral-fg:#B4BDC9; --rw-neutral-line:#6C7787;
+  --iw-danger-fg:#F3ABA4; --iw-danger-bg:#3A1F20; --iw-danger-line:#5E3331;
+  --iw-warn-fg:#EAC47C;   --iw-warn-bg:#33280F;   --iw-warn-line:#5A4720;
+  --iw-done-fg:#CDD5DF;   --iw-done-bg:#26303A;   --iw-done-line:#3B4653;
+  --iw-neutral-fg:#B4BDC9; --iw-neutral-line:#6C7787;
 
-  --rw-accent:#8FB1E3; --rw-accent-hover:#A9C3EA; --rw-on-accent:#0D121A;
-  --rw-accent-soft:#1D2A3B; --rw-accent-line:#36506F; --rw-accent-ink:#A6C2EB;
+  --iw-accent:#8FB1E3; --iw-accent-hover:#A9C3EA; --iw-on-accent:#0D121A;
+  --iw-accent-soft:#1D2A3B; --iw-accent-line:#36506F; --iw-accent-ink:#A6C2EB;
 }
 
 /* ألوان تمييز بديلة (قابلة للتبديل) */
-[data-rw-accent="walnut"]{
-  --rw-accent:#6B4628; --rw-accent-hover:#55371F; --rw-on-accent:#FFFFFF;
-  --rw-accent-soft:#EFE7DF; --rw-accent-line:#CDB49C; --rw-accent-ink:#5C3C21;
+[data-iw-accent="walnut"]{
+  --iw-accent:#6B4628; --iw-accent-hover:#55371F; --iw-on-accent:#FFFFFF;
+  --iw-accent-soft:#EFE7DF; --iw-accent-line:#CDB49C; --iw-accent-ink:#5C3C21;
 }
-[data-theme="dark"][data-rw-accent="walnut"]{
-  --rw-accent:#D5B391; --rw-accent-hover:#E0C4A7; --rw-on-accent:#1A120B;
-  --rw-accent-soft:#2D241C; --rw-accent-line:#5A4532; --rw-accent-ink:#DDBE9E;
+[data-theme="dark"][data-iw-accent="walnut"]{
+  --iw-accent:#D5B391; --iw-accent-hover:#E0C4A7; --iw-on-accent:#1A120B;
+  --iw-accent-soft:#2D241C; --iw-accent-line:#5A4532; --iw-accent-ink:#DDBE9E;
 }
-[data-rw-accent="graphite"]{
-  --rw-accent:#323A45; --rw-accent-hover:#222932; --rw-on-accent:#FFFFFF;
-  --rw-accent-soft:#E2E5EA; --rw-accent-line:#B3BAC4; --rw-accent-ink:#2A313B;
+[data-iw-accent="graphite"]{
+  --iw-accent:#323A45; --iw-accent-hover:#222932; --iw-on-accent:#FFFFFF;
+  --iw-accent-soft:#E2E5EA; --iw-accent-line:#B3BAC4; --iw-accent-ink:#2A313B;
 }
-[data-theme="dark"][data-rw-accent="graphite"]{
-  --rw-accent:#C8D0DB; --rw-accent-hover:#DCE2EA; --rw-on-accent:#12171D;
-  --rw-accent-soft:#262D36; --rw-accent-line:#46505D; --rw-accent-ink:#D2D9E2;
+[data-theme="dark"][data-iw-accent="graphite"]{
+  --iw-accent:#C8D0DB; --iw-accent-hover:#DCE2EA; --iw-on-accent:#12171D;
+  --iw-accent-soft:#262D36; --iw-accent-line:#46505D; --iw-accent-ink:#D2D9E2;
 }
 
 /* 2) الأساس ------------------------------------------------------------ */
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{
-  margin:0; font-family:var(--rw-font); font-size:var(--rw-fs-md); line-height:var(--rw-lh);
-  color:var(--rw-ink); background:var(--rw-canvas); -webkit-font-smoothing:antialiased;
+  margin:0; font-family:var(--iw-font); font-size:var(--iw-fs-md); line-height:var(--iw-lh);
+  color:var(--iw-ink); background:var(--iw-canvas); -webkit-font-smoothing:antialiased;
 }
 h1,h2,h3,h4,p,ol,ul,dl,dd{margin:0}
-h1,h2,h3,h4{line-height:var(--rw-lh-tight); font-weight:600}
-a{color:var(--rw-accent-ink); text-underline-offset:3px}
+h1,h2,h3,h4{line-height:var(--iw-lh-tight); font-weight:600}
+a{color:var(--iw-accent-ink); text-underline-offset:3px}
 button,input,select{font:inherit; color:inherit}
 bdi{unicode-bidi:isolate}
-.rw-num{font-variant-numeric:tabular-nums lining-nums}
-:focus-visible{outline:2px solid var(--rw-focus); outline-offset:2px}
-.rw-vh{position:absolute!important; inline-size:1px; block-size:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0}
-.rw-icon{inline-size:20px; block-size:20px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; flex:none}
-.rw-skip{
-  position:absolute; z-index:100; inset-inline-start:var(--rw-s-4); inset-block-start:-80px;
-  padding:8px 14px; border-radius:var(--rw-r-sm); background:var(--rw-accent); color:var(--rw-on-accent);
+.iw-num{font-variant-numeric:tabular-nums lining-nums}
+:focus-visible{outline:2px solid var(--iw-focus); outline-offset:2px}
+.iw-vh{position:absolute!important; inline-size:1px; block-size:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0}
+.iw-icon{inline-size:20px; block-size:20px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; flex:none}
+.iw-skip{
+  position:absolute; z-index:100; inset-inline-start:var(--iw-s-4); inset-block-start:-80px;
+  padding:8px 14px; border-radius:var(--iw-r-sm); background:var(--iw-accent); color:var(--iw-on-accent);
   font-weight:600; text-decoration:none;
 }
-.rw-skip:focus{inset-block-start:var(--rw-s-2)}
+.iw-skip:focus{inset-block-start:var(--iw-s-2)}
 
 /* 3) الهيكل ------------------------------------------------------------ */
-.rw-app{
+.iw-app{
   min-block-size:100vh; display:grid;
-  grid-template-columns:var(--rw-sidebar-w) minmax(0,1fr);
-  grid-template-rows:auto var(--rw-topbar-h) 1fr;
+  grid-template-columns:var(--iw-sidebar-w) minmax(0,1fr);
+  grid-template-rows:auto var(--iw-topbar-h) 1fr;
   grid-template-areas:"review review" "top top" "side main";
 }
-.rw-review{grid-area:review}
-.rw-topbar{grid-area:top}
-.rw-sidebar{grid-area:side}
-.rw-main{grid-area:main; min-inline-size:0; padding:var(--rw-s-6) var(--rw-s-8) var(--rw-s-10)}
-.rw-main:focus{outline:none}
-.rw-page{max-inline-size:1160px; margin-inline:auto; display:flex; flex-direction:column; gap:var(--rw-s-6)}
+.iw-review{grid-area:review}
+.iw-topbar{grid-area:top}
+.iw-sidebar{grid-area:side}
+.iw-main{grid-area:main; min-inline-size:0; padding:var(--iw-s-6) var(--iw-s-8) var(--iw-s-10)}
+.iw-main:focus{outline:none}
+.iw-page{max-inline-size:1160px; margin-inline:auto; display:flex; flex-direction:column; gap:var(--iw-s-6)}
 
 /* شريط المراجعة: خارج الثيم، يوضح إن ده نموذج */
-.rw-review{
-  display:flex; flex-wrap:wrap; align-items:center; gap:var(--rw-s-2) var(--rw-s-4);
-  padding:var(--rw-s-2) var(--rw-s-4); background:#262B33; color:#EEF1F5; font-size:var(--rw-fs-sm);
+.iw-review{
+  display:flex; flex-wrap:wrap; align-items:center; gap:var(--iw-s-2) var(--iw-s-4);
+  padding:var(--iw-s-2) var(--iw-s-4); background:#262B33; color:#EEF1F5; font-size:var(--iw-fs-sm);
 }
-.rw-review__tag{font-weight:600}
-.rw-review fieldset{border:0; margin:0; padding:0; display:flex; flex-wrap:wrap; align-items:center; gap:6px; min-inline-size:0}
-.rw-review__label{color:#D5DAE1}
-.rw-chip{position:relative; display:inline-block}
-.rw-chip input{position:absolute; inset:0; opacity:0; margin:0; cursor:pointer}
-.rw-chip span{display:block; padding:2px 10px; border:1px solid #6A7381; border-radius:var(--rw-r-pill); color:#D5DAE1}
-.rw-chip input:checked + span{background:#EEF1F5; border-color:#EEF1F5; color:#1B2028; font-weight:600}
-.rw-chip input:focus-visible + span{outline:2px solid #9CC2F5; outline-offset:2px}
+.iw-review__tag{font-weight:600}
+.iw-review fieldset{border:0; margin:0; padding:0; display:flex; flex-wrap:wrap; align-items:center; gap:6px; min-inline-size:0}
+.iw-review__label{color:#D5DAE1}
+.iw-chip{position:relative; display:inline-block}
+.iw-chip input{position:absolute; inset:0; opacity:0; margin:0; cursor:pointer}
+.iw-chip span{display:block; padding:2px 10px; border:1px solid #6A7381; border-radius:var(--iw-r-pill); color:#D5DAE1}
+.iw-chip input:checked + span{background:#EEF1F5; border-color:#EEF1F5; color:#1B2028; font-weight:600}
+.iw-chip input:focus-visible + span{outline:2px solid #9CC2F5; outline-offset:2px}
 
 /* الشريط العلوي */
-.rw-topbar{
-  position:sticky; inset-block-start:0; z-index:20; display:flex; align-items:center; gap:var(--rw-s-3);
-  padding-inline:var(--rw-s-4); background:var(--rw-surface); border-block-end:1px solid var(--rw-line);
+.iw-topbar{
+  position:sticky; inset-block-start:0; z-index:20; display:flex; align-items:center; gap:var(--iw-s-3);
+  padding-inline:var(--iw-s-4); background:var(--iw-surface); border-block-end:1px solid var(--iw-line);
 }
-.rw-brand{
-  display:inline-flex; align-items:center; gap:var(--rw-s-2); padding:2px 4px; border-radius:var(--rw-r-sm);
-  inline-size:calc(var(--rw-sidebar-w) - var(--rw-s-4) - var(--rw-s-3));
-  color:var(--rw-ink); text-decoration:none; font-size:var(--rw-fs-xl); font-weight:700;
+.iw-brand{
+  display:inline-flex; align-items:center; gap:var(--iw-s-2); padding:2px 4px; border-radius:var(--iw-r-sm);
+  inline-size:calc(var(--iw-sidebar-w) - var(--iw-s-4) - var(--iw-s-3));
+  color:var(--iw-ink); text-decoration:none; font-size:var(--iw-fs-xl); font-weight:700;
 }
-.rw-brand .rw-icon{inline-size:28px; block-size:28px; color:var(--rw-accent); stroke-width:1.8}
-.rw-search{
-  flex:0 1 460px; display:flex; align-items:center; gap:var(--rw-s-2); block-size:var(--rw-ctl-h);
-  padding-inline:var(--rw-s-3) var(--rw-s-2); background:var(--rw-canvas); color:var(--rw-ink-2);
-  border:1px solid var(--rw-line-strong); border-radius:var(--rw-r-sm); cursor:pointer; text-align:start;
+.iw-brand .iw-icon{inline-size:28px; block-size:28px; color:var(--iw-accent); stroke-width:1.8}
+.iw-search{
+  flex:0 1 460px; display:flex; align-items:center; gap:var(--iw-s-2); block-size:var(--iw-ctl-h);
+  padding-inline:var(--iw-s-3) var(--iw-s-2); background:var(--iw-canvas); color:var(--iw-ink-2);
+  border:1px solid var(--iw-line-strong); border-radius:var(--iw-r-sm); cursor:pointer; text-align:start;
 }
-.rw-search:hover{color:var(--rw-ink)}
-.rw-search .rw-icon{inline-size:18px; block-size:18px}
-.rw-search__label{flex:1}
+.iw-search:hover{color:var(--iw-ink)}
+.iw-search .iw-icon{inline-size:18px; block-size:18px}
+.iw-search__label{flex:1}
 kbd{
-  font:inherit; font-size:var(--rw-fs-xs); line-height:18px; padding:0 6px; border-radius:4px;
-  border:1px solid var(--rw-line-strong); background:var(--rw-surface); color:var(--rw-ink-2); white-space:nowrap;
+  font:inherit; font-size:var(--iw-fs-xs); line-height:18px; padding:0 6px; border-radius:4px;
+  border:1px solid var(--iw-line-strong); background:var(--iw-surface); color:var(--iw-ink-2); white-space:nowrap;
 }
-.rw-topbar__end{margin-inline-start:auto; display:flex; align-items:center; gap:var(--rw-s-2)}
-.rw-avatar{
+.iw-topbar__end{margin-inline-start:auto; display:flex; align-items:center; gap:var(--iw-s-2)}
+.iw-avatar{
   inline-size:34px; block-size:34px; border-radius:50%; cursor:pointer; font-weight:700;
-  border:1px solid var(--rw-accent-line); background:var(--rw-accent-soft); color:var(--rw-accent-ink);
+  border:1px solid var(--iw-accent-line); background:var(--iw-accent-soft); color:var(--iw-accent-ink);
 }
 
 /* القائمة الجانبية (يمين في RTL لأنها أول عمود) */
-.rw-sidebar{
-  position:sticky; inset-block-start:var(--rw-topbar-h); block-size:calc(100vh - var(--rw-topbar-h));
-  overflow-y:auto; display:flex; flex-direction:column; gap:var(--rw-s-5);
-  padding:var(--rw-s-4) var(--rw-s-3); background:var(--rw-canvas); border-inline-end:1px solid var(--rw-line);
+.iw-sidebar{
+  position:sticky; inset-block-start:var(--iw-topbar-h); block-size:calc(100vh - var(--iw-topbar-h));
+  overflow-y:auto; display:flex; flex-direction:column; gap:var(--iw-s-5);
+  padding:var(--iw-s-4) var(--iw-s-3); background:var(--iw-canvas); border-inline-end:1px solid var(--iw-line);
 }
-.rw-drawer-head{display:flex; align-items:center; justify-content:space-between; padding-inline:var(--rw-s-2)}
-.rw-drawer-head h2{font-size:var(--rw-fs-lg)}
-.rw-ws{display:flex; flex-direction:column; padding-inline:var(--rw-s-3)}
-.rw-ws__label{font-size:var(--rw-fs-xs); color:var(--rw-ink-3)}
-.rw-ws__name{font-size:var(--rw-fs-lg); font-weight:600}
-.rw-nav{display:flex; flex-direction:column; gap:var(--rw-s-4)}
-.rw-nav__group{font-size:var(--rw-fs-xs); font-weight:600; color:var(--rw-ink-3); padding-inline:var(--rw-s-3); margin-block-end:var(--rw-s-1)}
-.rw-nav ul{list-style:none; padding:0; display:flex; flex-direction:column; gap:2px}
-.rw-nav__link{
-  position:relative; display:flex; align-items:center; gap:var(--rw-s-3); min-block-size:36px;
-  padding-inline:var(--rw-s-3); border-radius:var(--rw-r-sm); color:var(--rw-ink-2); text-decoration:none;
+.iw-drawer-head{display:flex; align-items:center; justify-content:space-between; padding-inline:var(--iw-s-2)}
+.iw-drawer-head h2{font-size:var(--iw-fs-lg)}
+.iw-ws{display:flex; flex-direction:column; padding-inline:var(--iw-s-3)}
+.iw-ws__label{font-size:var(--iw-fs-xs); color:var(--iw-ink-3)}
+.iw-ws__name{font-size:var(--iw-fs-lg); font-weight:600}
+.iw-nav{display:flex; flex-direction:column; gap:var(--iw-s-4)}
+.iw-nav__group{font-size:var(--iw-fs-xs); font-weight:600; color:var(--iw-ink-3); padding-inline:var(--iw-s-3); margin-block-end:var(--iw-s-1)}
+.iw-nav ul{list-style:none; padding:0; display:flex; flex-direction:column; gap:2px}
+.iw-nav__link{
+  position:relative; display:flex; align-items:center; gap:var(--iw-s-3); min-block-size:36px;
+  padding-inline:var(--iw-s-3); border-radius:var(--iw-r-sm); color:var(--iw-ink-2); text-decoration:none;
 }
-.rw-nav__link .rw-icon{inline-size:18px; block-size:18px; color:var(--rw-ink-3)}
-.rw-nav__link:hover{background:var(--rw-sunken); color:var(--rw-ink)}
-.rw-nav__link[aria-current="page"]{background:var(--rw-surface); color:var(--rw-ink); font-weight:600; box-shadow:0 0 0 1px var(--rw-line)}
+.iw-nav__link .iw-icon{inline-size:18px; block-size:18px; color:var(--iw-ink-3)}
+.iw-nav__link:hover{background:var(--iw-sunken); color:var(--iw-ink)}
+.iw-nav__link[aria-current="page"]{background:var(--iw-surface); color:var(--iw-ink); font-weight:600; box-shadow:0 0 0 1px var(--iw-line)}
 /* «العمود»: علامة الصفحة الحالية على جهة البداية */
-.rw-nav__link[aria-current="page"]::before{
+.iw-nav__link[aria-current="page"]::before{
   content:""; position:absolute; inset-block:8px; inset-inline-start:0; inline-size:3px;
-  border-radius:3px; background:var(--rw-accent);
+  border-radius:3px; background:var(--iw-accent);
 }
-.rw-nav__link[aria-current="page"] .rw-icon{color:var(--rw-accent-ink)}
+.iw-nav__link[aria-current="page"] .iw-icon{color:var(--iw-accent-ink)}
 
 /* لوحة المظهر */
-.rw-appearance{
-  margin-block-start:auto; display:flex; flex-direction:column; gap:var(--rw-s-3); padding:var(--rw-s-3);
-  background:var(--rw-surface); border:1px solid var(--rw-line); border-radius:var(--rw-r-md);
+.iw-appearance{
+  margin-block-start:auto; display:flex; flex-direction:column; gap:var(--iw-s-3); padding:var(--iw-s-3);
+  background:var(--iw-surface); border:1px solid var(--iw-line); border-radius:var(--iw-r-md);
 }
-.rw-appearance h2{font-size:var(--rw-fs-sm)}
-.rw-field{border:0; margin:0; padding:0; min-inline-size:0}
-.rw-field legend{padding:0; margin-block-end:6px; font-size:var(--rw-fs-xs); font-weight:600; color:var(--rw-ink-3)}
-.rw-seg{display:flex; gap:2px; padding:3px; background:var(--rw-sunken); border-radius:8px}
-.rw-seg label{flex:1; position:relative}
-.rw-seg input{position:absolute; inset:0; opacity:0; margin:0; cursor:pointer}
-.rw-seg span{display:block; padding:3px 4px; border-radius:6px; text-align:center; font-size:var(--rw-fs-sm); color:var(--rw-ink-2)}
-.rw-seg input:checked + span{background:var(--rw-surface); color:var(--rw-ink); font-weight:600; box-shadow:0 0 0 1px var(--rw-line-strong)}
-.rw-seg input:focus-visible + span{outline:2px solid var(--rw-focus); outline-offset:1px}
-.rw-swatches{display:grid; grid-template-columns:1fr 1fr; gap:6px}
-.rw-swatch{
+.iw-appearance h2{font-size:var(--iw-fs-sm)}
+.iw-field{border:0; margin:0; padding:0; min-inline-size:0}
+.iw-field legend{padding:0; margin-block-end:6px; font-size:var(--iw-fs-xs); font-weight:600; color:var(--iw-ink-3)}
+.iw-seg{display:flex; gap:2px; padding:3px; background:var(--iw-sunken); border-radius:8px}
+.iw-seg label{flex:1; position:relative}
+.iw-seg input{position:absolute; inset:0; opacity:0; margin:0; cursor:pointer}
+.iw-seg span{display:block; padding:3px 4px; border-radius:6px; text-align:center; font-size:var(--iw-fs-sm); color:var(--iw-ink-2)}
+.iw-seg input:checked + span{background:var(--iw-surface); color:var(--iw-ink); font-weight:600; box-shadow:0 0 0 1px var(--iw-line-strong)}
+.iw-seg input:focus-visible + span{outline:2px solid var(--iw-focus); outline-offset:1px}
+.iw-swatches{display:grid; grid-template-columns:1fr 1fr; gap:6px}
+.iw-swatch{
   position:relative; display:flex; align-items:center; gap:8px; padding:5px 8px; cursor:pointer;
-  border:1px solid var(--rw-line); border-radius:var(--rw-r-sm); font-size:var(--rw-fs-sm); color:var(--rw-ink-2);
+  border:1px solid var(--iw-line); border-radius:var(--iw-r-sm); font-size:var(--iw-fs-sm); color:var(--iw-ink-2);
 }
-.rw-swatch input{position:absolute; inset:0; opacity:0; margin:0; cursor:pointer}
-.rw-swatch__dot{inline-size:16px; block-size:16px; border-radius:50%; background:var(--dot); box-shadow:inset 0 0 0 1px rgb(0 0 0 / .18)}
-[data-theme="dark"] .rw-swatch__dot{background:var(--dot-dark, var(--dot))}
-.rw-swatch:has(input:checked){border-color:var(--rw-accent); box-shadow:inset 0 0 0 1px var(--rw-accent); color:var(--rw-ink); font-weight:600}
-.rw-swatch:has(input:focus-visible){outline:2px solid var(--rw-focus); outline-offset:2px}
-.rw-color{display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:var(--rw-fs-sm); color:var(--rw-ink-2)}
-.rw-color input{inline-size:44px; block-size:28px; padding:0 2px; border:1px solid var(--rw-line-strong); border-radius:var(--rw-r-sm); background:var(--rw-surface); cursor:pointer}
-.rw-contrast{font-size:var(--rw-fs-xs); color:var(--rw-ink-2); min-block-size:1em}
-.rw-contrast:empty{display:none}
+.iw-swatch input{position:absolute; inset:0; opacity:0; margin:0; cursor:pointer}
+.iw-swatch__dot{inline-size:16px; block-size:16px; border-radius:50%; background:var(--dot); box-shadow:inset 0 0 0 1px rgb(0 0 0 / .18)}
+[data-theme="dark"] .iw-swatch__dot{background:var(--dot-dark, var(--dot))}
+.iw-swatch:has(input:checked){border-color:var(--iw-accent); box-shadow:inset 0 0 0 1px var(--iw-accent); color:var(--iw-ink); font-weight:600}
+.iw-swatch:has(input:focus-visible){outline:2px solid var(--iw-focus); outline-offset:2px}
+.iw-color{display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:var(--iw-fs-sm); color:var(--iw-ink-2)}
+.iw-color input{inline-size:44px; block-size:28px; padding:0 2px; border:1px solid var(--iw-line-strong); border-radius:var(--iw-r-sm); background:var(--iw-surface); cursor:pointer}
+.iw-contrast{font-size:var(--iw-fs-xs); color:var(--iw-ink-2); min-block-size:1em}
+.iw-contrast:empty{display:none}
 
 /* 4) الأزرار ------------------------------------------------------------ */
-.rw-btn{
-  display:inline-flex; align-items:center; justify-content:center; gap:var(--rw-s-2);
-  min-block-size:var(--rw-ctl-h); padding-inline:14px; border:1px solid transparent; border-radius:var(--rw-r-sm);
+.iw-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:var(--iw-s-2);
+  min-block-size:var(--iw-ctl-h); padding-inline:14px; border:1px solid transparent; border-radius:var(--iw-r-sm);
   font-weight:600; line-height:1.2; text-decoration:none; cursor:pointer; white-space:nowrap;
 }
-.rw-btn .rw-icon{inline-size:18px; block-size:18px}
-.rw-btn--primary{background:var(--rw-accent); color:var(--rw-on-accent)}
-.rw-btn--primary:hover{background:var(--rw-accent-hover)}
-.rw-btn--secondary{background:var(--rw-surface); color:var(--rw-ink); border-color:var(--rw-line-strong)}
-.rw-btn--secondary:hover{background:var(--rw-sunken)}
-.rw-btn--ghost{background:transparent; color:var(--rw-ink-2)}
-.rw-btn--ghost:hover{background:var(--rw-sunken); color:var(--rw-ink)}
-.rw-btn--icon{inline-size:var(--rw-ctl-h); padding:0}
-@media (pointer:coarse){ .rw-btn{min-block-size:44px} .rw-btn--icon{inline-size:44px} }
+.iw-btn .iw-icon{inline-size:18px; block-size:18px}
+.iw-btn--primary{background:var(--iw-accent); color:var(--iw-on-accent)}
+.iw-btn--primary:hover{background:var(--iw-accent-hover)}
+.iw-btn--secondary{background:var(--iw-surface); color:var(--iw-ink); border-color:var(--iw-line-strong)}
+.iw-btn--secondary:hover{background:var(--iw-sunken)}
+.iw-btn--ghost{background:transparent; color:var(--iw-ink-2)}
+.iw-btn--ghost:hover{background:var(--iw-sunken); color:var(--iw-ink)}
+.iw-btn--icon{inline-size:var(--iw-ctl-h); padding:0}
+@media (pointer:coarse){ .iw-btn{min-block-size:44px} .iw-btn--icon{inline-size:44px} }
 
 /* 5) الحالة: اسم + شكل + لون (اللون وحده لا يكفي) ----------------------- */
-.rw-status{
+.iw-status{
   display:inline-flex; align-items:center; gap:6px; padding-block:1px; padding-inline:8px 10px;
-  border:1px solid var(--rw-st-line); border-radius:var(--rw-r-pill); background:var(--rw-st-bg); color:var(--rw-st-fg);
-  font-size:var(--rw-fs-sm); font-weight:600; line-height:20px; white-space:nowrap;
+  border:1px solid var(--iw-st-line); border-radius:var(--iw-r-pill); background:var(--iw-st-bg); color:var(--iw-st-fg);
+  font-size:var(--iw-fs-sm); font-weight:600; line-height:20px; white-space:nowrap;
 }
-.rw-status .rw-icon{inline-size:14px; block-size:14px; stroke-width:1.8}
-.rw-status[data-tone="danger"]{--rw-st-fg:var(--rw-danger-fg); --rw-st-bg:var(--rw-danger-bg); --rw-st-line:var(--rw-danger-line)}
-.rw-status[data-tone="warn"]  {--rw-st-fg:var(--rw-warn-fg);   --rw-st-bg:var(--rw-warn-bg);   --rw-st-line:var(--rw-warn-line)}
-.rw-status[data-tone="done"]  {--rw-st-fg:var(--rw-done-fg);   --rw-st-bg:var(--rw-done-bg);   --rw-st-line:var(--rw-done-line)}
-.rw-status[data-tone="neutral"]{--rw-st-fg:var(--rw-neutral-fg); --rw-st-bg:transparent; --rw-st-line:var(--rw-neutral-line); border-style:dashed}
+.iw-status .iw-icon{inline-size:14px; block-size:14px; stroke-width:1.8}
+.iw-status[data-tone="danger"]{--iw-st-fg:var(--iw-danger-fg); --iw-st-bg:var(--iw-danger-bg); --iw-st-line:var(--iw-danger-line)}
+.iw-status[data-tone="warn"]  {--iw-st-fg:var(--iw-warn-fg);   --iw-st-bg:var(--iw-warn-bg);   --iw-st-line:var(--iw-warn-line)}
+.iw-status[data-tone="done"]  {--iw-st-fg:var(--iw-done-fg);   --iw-st-bg:var(--iw-done-bg);   --iw-st-line:var(--iw-done-line)}
+.iw-status[data-tone="neutral"]{--iw-st-fg:var(--iw-neutral-fg); --iw-st-bg:transparent; --iw-st-line:var(--iw-neutral-line); border-style:dashed}
 /* «الحالة غير متوفرة» حالة واجهة، مش حالة مستند: بلا كبسولة */
-.rw-unknown{display:inline-flex; align-items:center; gap:6px; font-size:var(--rw-fs-sm); color:var(--rw-ink-2)}
-.rw-unknown .rw-icon{inline-size:16px; block-size:16px}
+.iw-unknown{display:inline-flex; align-items:center; gap:6px; font-size:var(--iw-fs-sm); color:var(--iw-ink-2)}
+.iw-unknown .iw-icon{inline-size:16px; block-size:16px}
 
 /* 6) الخطوة التالية: وصف منفصل عن الحالة، والزر يظهر فقط لو مسموح ---------- */
-.rw-next{
-  display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:var(--rw-s-3) var(--rw-s-4);
-  padding:var(--rw-s-4) var(--rw-s-5); border:1px solid var(--rw-next-line, var(--rw-line)); border-radius:var(--rw-r-md);
-  background:var(--rw-next-bg, var(--rw-surface));
+.iw-next{
+  display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:var(--iw-s-3) var(--iw-s-4);
+  padding:var(--iw-s-4) var(--iw-s-5); border:1px solid var(--iw-next-line, var(--iw-line)); border-radius:var(--iw-r-md);
+  background:var(--iw-next-bg, var(--iw-surface));
 }
-.rw-next__mark{
-  display:grid; place-items:center; inline-size:40px; block-size:40px; border-radius:var(--rw-r-sm);
-  background:var(--rw-next-mark-bg, var(--rw-sunken)); color:var(--rw-next-mark, var(--rw-ink-2));
+.iw-next__mark{
+  display:grid; place-items:center; inline-size:40px; block-size:40px; border-radius:var(--iw-r-sm);
+  background:var(--iw-next-mark-bg, var(--iw-sunken)); color:var(--iw-next-mark, var(--iw-ink-2));
 }
-.rw-next__mark .rw-icon{inline-size:24px; block-size:24px}
-.rw-next__body{display:flex; flex-direction:column; gap:2px; min-inline-size:0}
-.rw-next__label{font-size:var(--rw-fs-sm); font-weight:600; color:var(--rw-next-label, var(--rw-ink-2))}
-.rw-next__text{font-size:var(--rw-fs-lg); font-weight:600; color:var(--rw-ink)}
-.rw-next__why{color:var(--rw-ink-2)}
-.rw-next__note{display:flex; align-items:flex-start; gap:6px; margin-block-start:6px; font-size:var(--rw-fs-sm); color:var(--rw-ink-2)}
-.rw-next__note .rw-icon{inline-size:16px; block-size:16px; margin-block-start:2px}
-.rw-next__act{display:flex; flex-wrap:wrap; gap:var(--rw-s-2)}
-.rw-next[data-kind="action"]{
-  --rw-next-bg:var(--rw-accent-soft); --rw-next-line:var(--rw-accent-line);
-  --rw-next-mark-bg:var(--rw-accent); --rw-next-mark:var(--rw-on-accent); --rw-next-label:var(--rw-accent-ink);
+.iw-next__mark .iw-icon{inline-size:24px; block-size:24px}
+.iw-next__body{display:flex; flex-direction:column; gap:2px; min-inline-size:0}
+.iw-next__label{font-size:var(--iw-fs-sm); font-weight:600; color:var(--iw-next-label, var(--iw-ink-2))}
+.iw-next__text{font-size:var(--iw-fs-lg); font-weight:600; color:var(--iw-ink)}
+.iw-next__why{color:var(--iw-ink-2)}
+.iw-next__note{display:flex; align-items:flex-start; gap:6px; margin-block-start:6px; font-size:var(--iw-fs-sm); color:var(--iw-ink-2)}
+.iw-next__note .iw-icon{inline-size:16px; block-size:16px; margin-block-start:2px}
+.iw-next__act{display:flex; flex-wrap:wrap; gap:var(--iw-s-2)}
+.iw-next[data-kind="action"]{
+  --iw-next-bg:var(--iw-accent-soft); --iw-next-line:var(--iw-accent-line);
+  --iw-next-mark-bg:var(--iw-accent); --iw-next-mark:var(--iw-on-accent); --iw-next-label:var(--iw-accent-ink);
 }
-.rw-next[data-kind="done"]{
-  --rw-next-bg:var(--rw-done-bg); --rw-next-line:var(--rw-done-line);
-  --rw-next-mark-bg:var(--rw-surface); --rw-next-mark:var(--rw-done-fg);
+.iw-next[data-kind="done"]{
+  --iw-next-bg:var(--iw-done-bg); --iw-next-line:var(--iw-done-line);
+  --iw-next-mark-bg:var(--iw-surface); --iw-next-mark:var(--iw-done-fg);
 }
-.rw-next[data-kind="unavailable"]{--rw-next-bg:transparent; --rw-next-line:var(--rw-neutral-line); border-style:dashed}
-.rw-next--compact{grid-template-columns:auto minmax(0,1fr); padding:var(--rw-s-3) var(--rw-s-4)}
-.rw-next--compact .rw-next__mark{inline-size:32px; block-size:32px}
-.rw-next--compact .rw-next__mark .rw-icon{inline-size:20px; block-size:20px}
-.rw-next--compact .rw-next__text{font-size:var(--rw-fs-md)}
-.rw-next--compact .rw-next__act{grid-column:2}
+.iw-next[data-kind="unavailable"]{--iw-next-bg:transparent; --iw-next-line:var(--iw-neutral-line); border-style:dashed}
+.iw-next--compact{grid-template-columns:auto minmax(0,1fr); padding:var(--iw-s-3) var(--iw-s-4)}
+.iw-next--compact .iw-next__mark{inline-size:32px; block-size:32px}
+.iw-next--compact .iw-next__mark .iw-icon{inline-size:20px; block-size:20px}
+.iw-next--compact .iw-next__text{font-size:var(--iw-fs-md)}
+.iw-next--compact .iw-next__act{grid-column:2}
 
 /* 7) المستند ------------------------------------------------------------ */
-.rw-crumb ol{list-style:none; padding:0; display:flex; flex-wrap:wrap; align-items:center; gap:var(--rw-s-2); font-size:var(--rw-fs-sm); color:var(--rw-ink-3)}
-.rw-crumb li + li::before{content:"/"; margin-inline-end:var(--rw-s-2); color:var(--rw-ink-3)}
-.rw-crumb a{color:var(--rw-ink-2); text-decoration:none; border-radius:4px}
-.rw-crumb a:hover{text-decoration:underline}
+.iw-crumb ol{list-style:none; padding:0; display:flex; flex-wrap:wrap; align-items:center; gap:var(--iw-s-2); font-size:var(--iw-fs-sm); color:var(--iw-ink-3)}
+.iw-crumb li + li::before{content:"/"; margin-inline-end:var(--iw-s-2); color:var(--iw-ink-3)}
+.iw-crumb a{color:var(--iw-ink-2); text-decoration:none; border-radius:4px}
+.iw-crumb a:hover{text-decoration:underline}
 
-.rw-doc-head{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:var(--rw-s-5) var(--rw-s-8)}
-.rw-doc-head__id{display:flex; flex-direction:column; gap:var(--rw-s-2); min-inline-size:0}
-.rw-doc-head__titlerow{display:flex; flex-wrap:wrap; align-items:center; gap:var(--rw-s-2) var(--rw-s-3)}
-.rw-doc-head h1{font-size:var(--rw-fs-2xl)}
-.rw-doc-head__customer{display:flex; flex-wrap:wrap; align-items:baseline; gap:var(--rw-s-2); font-size:var(--rw-fs-lg)}
-.rw-doc-head__customer a{color:var(--rw-ink); font-weight:500}
-.rw-code{font-size:var(--rw-fs-sm); color:var(--rw-ink-3)}
-.rw-facts{display:flex; flex-wrap:wrap; gap:var(--rw-s-1) var(--rw-s-6)}
-.rw-facts > div{display:flex; align-items:baseline; gap:6px}
-.rw-facts dt{font-size:var(--rw-fs-sm); color:var(--rw-ink-3)}
-.rw-facts dd{font-weight:500}
-.rw-derived{display:inline-flex; align-items:center; gap:4px; font-size:var(--rw-fs-sm); font-weight:600}
-.rw-derived .rw-icon{inline-size:15px; block-size:15px}
-.rw-derived[data-tone="danger"]{color:var(--rw-danger-fg)}
-.rw-derived[data-tone="muted"]{color:var(--rw-ink-2); font-weight:500}
+.iw-doc-head{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:var(--iw-s-5) var(--iw-s-8)}
+.iw-doc-head__id{display:flex; flex-direction:column; gap:var(--iw-s-2); min-inline-size:0}
+.iw-doc-head__titlerow{display:flex; flex-wrap:wrap; align-items:center; gap:var(--iw-s-2) var(--iw-s-3)}
+.iw-doc-head h1{font-size:var(--iw-fs-2xl)}
+.iw-doc-head__customer{display:flex; flex-wrap:wrap; align-items:baseline; gap:var(--iw-s-2); font-size:var(--iw-fs-lg)}
+.iw-doc-head__customer a{color:var(--iw-ink); font-weight:500}
+.iw-code{font-size:var(--iw-fs-sm); color:var(--iw-ink-3)}
+.iw-facts{display:flex; flex-wrap:wrap; gap:var(--iw-s-1) var(--iw-s-6)}
+.iw-facts > div{display:flex; align-items:baseline; gap:6px}
+.iw-facts dt{font-size:var(--iw-fs-sm); color:var(--iw-ink-3)}
+.iw-facts dd{font-weight:500}
+.iw-derived{display:inline-flex; align-items:center; gap:4px; font-size:var(--iw-fs-sm); font-weight:600}
+.iw-derived .iw-icon{inline-size:15px; block-size:15px}
+.iw-derived[data-tone="danger"]{color:var(--iw-danger-fg)}
+.iw-derived[data-tone="muted"]{color:var(--iw-ink-2); font-weight:500}
 
-.rw-figure{display:flex; flex-direction:column; gap:2px; text-align:end}
-.rw-figure__label{font-size:var(--rw-fs-sm); font-weight:500; color:var(--rw-ink-2)}
-.rw-figure__value{font-size:var(--rw-fs-3xl); font-weight:600; line-height:1.15; font-variant-numeric:tabular-nums}
-.rw-figure__cur{margin-inline-start:6px; font-size:var(--rw-fs-lg); font-weight:500; color:var(--rw-ink-2)}
-.rw-figure__sub{font-size:var(--rw-fs-sm); color:var(--rw-ink-3)}
+.iw-figure{display:flex; flex-direction:column; gap:2px; text-align:end}
+.iw-figure__label{font-size:var(--iw-fs-sm); font-weight:500; color:var(--iw-ink-2)}
+.iw-figure__value{font-size:var(--iw-fs-3xl); font-weight:600; line-height:1.15; font-variant-numeric:tabular-nums}
+.iw-figure__cur{margin-inline-start:6px; font-size:var(--iw-fs-lg); font-weight:500; color:var(--iw-ink-2)}
+.iw-figure__sub{font-size:var(--iw-fs-sm); color:var(--iw-ink-3)}
 
-.rw-doc-body{display:grid; grid-template-columns:minmax(0,1fr); gap:var(--rw-s-6); align-items:start}
-.rw-section{display:flex; flex-direction:column; gap:var(--rw-s-3); min-inline-size:0}
-.rw-section__head{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:var(--rw-s-1) var(--rw-s-3)}
-.rw-section__head h2{font-size:var(--rw-fs-lg)}
-.rw-section__meta{font-size:var(--rw-fs-sm); color:var(--rw-ink-3)}
-.rw-sheet{background:var(--rw-surface); border:1px solid var(--rw-line); border-radius:var(--rw-r-md); overflow:hidden}
+.iw-doc-body{display:grid; grid-template-columns:minmax(0,1fr); gap:var(--iw-s-6); align-items:start}
+.iw-section{display:flex; flex-direction:column; gap:var(--iw-s-3); min-inline-size:0}
+.iw-section__head{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:var(--iw-s-1) var(--iw-s-3)}
+.iw-section__head h2{font-size:var(--iw-fs-lg)}
+.iw-section__meta{font-size:var(--iw-fs-sm); color:var(--iw-ink-3)}
+.iw-sheet{background:var(--iw-surface); border:1px solid var(--iw-line); border-radius:var(--iw-r-md); overflow:hidden}
 
-.rw-table{inline-size:100%; border-collapse:collapse}
-.rw-table th{
-  padding:9px 12px; background:var(--rw-sunken); border-block-end:1px solid var(--rw-line);
-  font-size:var(--rw-fs-sm); font-weight:600; color:var(--rw-ink-2); text-align:start; white-space:nowrap;
+.iw-table{inline-size:100%; border-collapse:collapse}
+.iw-table th{
+  padding:9px 12px; background:var(--iw-sunken); border-block-end:1px solid var(--iw-line);
+  font-size:var(--iw-fs-sm); font-weight:600; color:var(--iw-ink-2); text-align:start; white-space:nowrap;
 }
-.rw-table td{padding:12px; border-block-end:1px solid var(--rw-line); vertical-align:top}
-.rw-table tbody tr:last-child td{border-block-end:0}
-.rw-table .is-num{text-align:end; font-variant-numeric:tabular-nums; white-space:nowrap}
-.rw-table .rw-col-idx{inline-size:44px; color:var(--rw-ink-3)}
-.rw-item__name{font-weight:500}
-.rw-item__code{display:block; font-size:var(--rw-fs-sm); color:var(--rw-ink-3)}
-.rw-item__calc{display:none; font-size:var(--rw-fs-sm); color:var(--rw-ink-2)}
-.rw-unit{color:var(--rw-ink-2)}
-.rw-empty{padding:var(--rw-s-6) var(--rw-s-4)!important; text-align:center; color:var(--rw-ink-2)}
+.iw-table td{padding:12px; border-block-end:1px solid var(--iw-line); vertical-align:top}
+.iw-table tbody tr:last-child td{border-block-end:0}
+.iw-table .is-num{text-align:end; font-variant-numeric:tabular-nums; white-space:nowrap}
+.iw-table .iw-col-idx{inline-size:44px; color:var(--iw-ink-3)}
+.iw-item__name{font-weight:500}
+.iw-item__code{display:block; font-size:var(--iw-fs-sm); color:var(--iw-ink-3)}
+.iw-item__calc{display:none; font-size:var(--iw-fs-sm); color:var(--iw-ink-2)}
+.iw-unit{color:var(--iw-ink-2)}
+.iw-empty{padding:var(--iw-s-6) var(--iw-s-4)!important; text-align:center; color:var(--iw-ink-2)}
 
-.rw-totals{display:flex; flex-direction:column; gap:10px; padding:var(--rw-s-4) var(--rw-s-5)}
-.rw-totals > div{display:flex; justify-content:space-between; align-items:baseline; gap:var(--rw-s-4)}
-.rw-totals dt{color:var(--rw-ink-2)}
-.rw-totals dd{font-variant-numeric:tabular-nums; text-align:end; white-space:nowrap}
-.rw-totals .is-grand{padding-block-start:10px; border-block-start:1px solid var(--rw-line); font-weight:600}
-.rw-totals .is-grand dt{color:var(--rw-ink)}
-.rw-totals .is-due{padding-block-start:10px; border-block-start:1px solid var(--rw-line)}
-.rw-totals .is-due dt{color:var(--rw-ink); font-weight:600}
-.rw-totals .is-due dd{font-size:var(--rw-fs-lg); font-weight:700}
+.iw-totals{display:flex; flex-direction:column; gap:10px; padding:var(--iw-s-4) var(--iw-s-5)}
+.iw-totals > div{display:flex; justify-content:space-between; align-items:baseline; gap:var(--iw-s-4)}
+.iw-totals dt{color:var(--iw-ink-2)}
+.iw-totals dd{font-variant-numeric:tabular-nums; text-align:end; white-space:nowrap}
+.iw-totals .is-grand{padding-block-start:10px; border-block-start:1px solid var(--iw-line); font-weight:600}
+.iw-totals .is-grand dt{color:var(--iw-ink)}
+.iw-totals .is-due{padding-block-start:10px; border-block-start:1px solid var(--iw-line)}
+.iw-totals .is-due dt{color:var(--iw-ink); font-weight:600}
+.iw-totals .is-due dd{font-size:var(--iw-fs-lg); font-weight:700}
 
-.rw-alert{
-  display:flex; align-items:flex-start; gap:var(--rw-s-3); padding:var(--rw-s-3) var(--rw-s-4);
-  background:var(--rw-surface); border:1px dashed var(--rw-neutral-line); border-radius:var(--rw-r-md);
+.iw-alert{
+  display:flex; align-items:flex-start; gap:var(--iw-s-3); padding:var(--iw-s-3) var(--iw-s-4);
+  background:var(--iw-surface); border:1px dashed var(--iw-neutral-line); border-radius:var(--iw-r-md);
 }
-.rw-alert > .rw-icon{margin-block-start:2px; color:var(--rw-ink-2)}
-.rw-alert__body{flex:1; display:flex; flex-direction:column; gap:2px}
-.rw-alert__title{font-weight:600}
-.rw-alert__text{color:var(--rw-ink-2)}
+.iw-alert > .iw-icon{margin-block-start:2px; color:var(--iw-ink-2)}
+.iw-alert__body{flex:1; display:flex; flex-direction:column; gap:2px}
+.iw-alert__title{font-weight:600}
+.iw-alert__text{color:var(--iw-ink-2)}
 #doc-alert:empty{display:none}
 
 /* 8) الموجز الصباحي ---------------------------------------------------- */
-.rw-brief-head{display:flex; flex-direction:column; gap:var(--rw-s-3)}
-.rw-brief-head h1{font-size:var(--rw-fs-2xl)}
-.rw-brief-meta{display:flex; flex-wrap:wrap; gap:var(--rw-s-1) var(--rw-s-5); color:var(--rw-ink-2); font-size:var(--rw-fs-sm)}
-.rw-lead{max-inline-size:46ch; font-size:var(--rw-fs-xl); line-height:1.6; font-weight:500}
-.rw-lead strong{font-weight:700}
-.rw-cards{display:grid; grid-template-columns:minmax(0,1fr); gap:var(--rw-s-5); align-items:start}
-.rw-card{
-  display:flex; flex-direction:column; gap:var(--rw-s-4); padding:var(--rw-s-5); min-inline-size:0;
-  background:var(--rw-surface); border:1px solid var(--rw-line); border-radius:var(--rw-r-lg);
+.iw-brief-head{display:flex; flex-direction:column; gap:var(--iw-s-3)}
+.iw-brief-head h1{font-size:var(--iw-fs-2xl)}
+.iw-brief-meta{display:flex; flex-wrap:wrap; gap:var(--iw-s-1) var(--iw-s-5); color:var(--iw-ink-2); font-size:var(--iw-fs-sm)}
+.iw-lead{max-inline-size:46ch; font-size:var(--iw-fs-xl); line-height:1.6; font-weight:500}
+.iw-lead strong{font-weight:700}
+.iw-cards{display:grid; grid-template-columns:minmax(0,1fr); gap:var(--iw-s-5); align-items:start}
+.iw-card{
+  display:flex; flex-direction:column; gap:var(--iw-s-4); padding:var(--iw-s-5); min-inline-size:0;
+  background:var(--iw-surface); border:1px solid var(--iw-line); border-radius:var(--iw-r-lg);
 }
-.rw-card__head{display:flex; align-items:flex-start; justify-content:space-between; gap:var(--rw-s-4)}
-.rw-card__title{font-size:var(--rw-fs-lg)}
-.rw-card__def{margin-block-start:4px; font-size:var(--rw-fs-sm); color:var(--rw-ink-3)}
-.rw-tag{display:inline-block; margin-block-end:6px; padding:1px 8px; border-radius:4px; background:var(--rw-sunken); color:var(--rw-ink-2); font-size:var(--rw-fs-xs); font-weight:600}
-.rw-metric{display:flex; flex-direction:column; align-items:flex-end; text-align:end; white-space:nowrap}
-.rw-metric__value{font-size:var(--rw-fs-3xl); font-weight:600; line-height:1.1; font-variant-numeric:tabular-nums}
-.rw-metric__unit{font-size:var(--rw-fs-sm); color:var(--rw-ink-2)}
-.rw-card__sum{display:flex; flex-wrap:wrap; align-items:baseline; gap:var(--rw-s-2); color:var(--rw-ink-2)}
-.rw-card__sum strong{color:var(--rw-ink); font-size:var(--rw-fs-lg); font-variant-numeric:tabular-nums}
-.rw-breakdown{list-style:none; padding:0; display:flex; flex-direction:column; gap:var(--rw-s-2)}
-.rw-breakdown li{display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:var(--rw-s-3)}
-.rw-breakdown__count{color:var(--rw-ink-2)}
-.rw-breakdown__amount{font-variant-numeric:tabular-nums; font-weight:500}
-.rw-rows{list-style:none; padding:0; border-block-start:1px solid var(--rw-line)}
-.rw-row{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px var(--rw-s-4); padding-block:var(--rw-s-3); border-block-end:1px solid var(--rw-line)}
-.rw-row__start{display:flex; flex-wrap:wrap; align-items:baseline; gap:2px var(--rw-s-2)}
-.rw-row__id{font-weight:600; border-radius:4px}
-.rw-row__who{color:var(--rw-ink)}
-.rw-row__meta{grid-column:1; font-size:var(--rw-fs-sm); color:var(--rw-ink-2)}
-.rw-row__end{grid-column:2; grid-row:1 / span 2; display:flex; flex-direction:column; align-items:flex-end; gap:4px}
-.rw-row__amount{font-weight:600; font-variant-numeric:tabular-nums; white-space:nowrap}
-.rw-card__more{font-size:var(--rw-fs-sm); color:var(--rw-ink-2)}
-.rw-card__empty{color:var(--rw-ink-2)}
+.iw-card__head{display:flex; align-items:flex-start; justify-content:space-between; gap:var(--iw-s-4)}
+.iw-card__title{font-size:var(--iw-fs-lg)}
+.iw-card__def{margin-block-start:4px; font-size:var(--iw-fs-sm); color:var(--iw-ink-3)}
+.iw-tag{display:inline-block; margin-block-end:6px; padding:1px 8px; border-radius:4px; background:var(--iw-sunken); color:var(--iw-ink-2); font-size:var(--iw-fs-xs); font-weight:600}
+.iw-metric{display:flex; flex-direction:column; align-items:flex-end; text-align:end; white-space:nowrap}
+.iw-metric__value{font-size:var(--iw-fs-3xl); font-weight:600; line-height:1.1; font-variant-numeric:tabular-nums}
+.iw-metric__unit{font-size:var(--iw-fs-sm); color:var(--iw-ink-2)}
+.iw-card__sum{display:flex; flex-wrap:wrap; align-items:baseline; gap:var(--iw-s-2); color:var(--iw-ink-2)}
+.iw-card__sum strong{color:var(--iw-ink); font-size:var(--iw-fs-lg); font-variant-numeric:tabular-nums}
+.iw-breakdown{list-style:none; padding:0; display:flex; flex-direction:column; gap:var(--iw-s-2)}
+.iw-breakdown li{display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:var(--iw-s-3)}
+.iw-breakdown__count{color:var(--iw-ink-2)}
+.iw-breakdown__amount{font-variant-numeric:tabular-nums; font-weight:500}
+.iw-rows{list-style:none; padding:0; border-block-start:1px solid var(--iw-line)}
+.iw-row{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px var(--iw-s-4); padding-block:var(--iw-s-3); border-block-end:1px solid var(--iw-line)}
+.iw-row__start{display:flex; flex-wrap:wrap; align-items:baseline; gap:2px var(--iw-s-2)}
+.iw-row__id{font-weight:600; border-radius:4px}
+.iw-row__who{color:var(--iw-ink)}
+.iw-row__meta{grid-column:1; font-size:var(--iw-fs-sm); color:var(--iw-ink-2)}
+.iw-row__end{grid-column:2; grid-row:1 / span 2; display:flex; flex-direction:column; align-items:flex-end; gap:4px}
+.iw-row__amount{font-weight:600; font-variant-numeric:tabular-nums; white-space:nowrap}
+.iw-card__more{font-size:var(--iw-fs-sm); color:var(--iw-ink-2)}
+.iw-card__empty{color:var(--iw-ink-2)}
 
 /* 9) الانتقال السريع (بديل شريط البحث) -------------------------------- */
-.rw-cmd{
+.iw-cmd{
   inline-size:min(620px, calc(100vw - 24px)); max-block-size:min(72vh, 580px); margin:10vh auto auto; padding:0;
-  border:1px solid var(--rw-line); border-radius:var(--rw-r-lg); background:var(--rw-overlay); color:var(--rw-ink);
-  box-shadow:var(--rw-pop-shadow); overflow:hidden;
+  border:1px solid var(--iw-line); border-radius:var(--iw-r-lg); background:var(--iw-overlay); color:var(--iw-ink);
+  box-shadow:var(--iw-pop-shadow); overflow:hidden;
 }
-.rw-cmd[open]{display:flex; flex-direction:column}
-.rw-cmd::backdrop{background:var(--rw-scrim)}
-.rw-cmd__head{display:flex; align-items:center; gap:var(--rw-s-2); padding:var(--rw-s-2) var(--rw-s-3); border-block-end:1px solid var(--rw-line)}
-.rw-cmd__head:focus-within{box-shadow:inset 0 -2px 0 var(--rw-focus)}
-.rw-cmd__head > .rw-icon{color:var(--rw-ink-2)}
-.rw-cmd__head input{flex:1; min-inline-size:0; block-size:40px; border:0; background:transparent; font-size:var(--rw-fs-lg)}
-.rw-cmd__head input::placeholder{color:var(--rw-ink-3); opacity:1}
-.rw-cmd__head input:focus-visible{outline:none}
-.rw-cmd__list{overflow-y:auto; padding:var(--rw-s-2)}
-.rw-cmd__group h3{padding:var(--rw-s-2) var(--rw-s-3) var(--rw-s-1); font-size:var(--rw-fs-xs); font-weight:600; color:var(--rw-ink-3)}
-.rw-cmd__group ul{list-style:none; padding:0}
-.rw-cmd__item{
-  display:flex; align-items:center; gap:var(--rw-s-3); min-block-size:40px; padding-inline:var(--rw-s-3);
-  border-radius:var(--rw-r-sm); color:var(--rw-ink); text-decoration:none;
+.iw-cmd[open]{display:flex; flex-direction:column}
+.iw-cmd::backdrop{background:var(--iw-scrim)}
+.iw-cmd__head{display:flex; align-items:center; gap:var(--iw-s-2); padding:var(--iw-s-2) var(--iw-s-3); border-block-end:1px solid var(--iw-line)}
+.iw-cmd__head:focus-within{box-shadow:inset 0 -2px 0 var(--iw-focus)}
+.iw-cmd__head > .iw-icon{color:var(--iw-ink-2)}
+.iw-cmd__head input{flex:1; min-inline-size:0; block-size:40px; border:0; background:transparent; font-size:var(--iw-fs-lg)}
+.iw-cmd__head input::placeholder{color:var(--iw-ink-3); opacity:1}
+.iw-cmd__head input:focus-visible{outline:none}
+.iw-cmd__list{overflow-y:auto; padding:var(--iw-s-2)}
+.iw-cmd__group h3{padding:var(--iw-s-2) var(--iw-s-3) var(--iw-s-1); font-size:var(--iw-fs-xs); font-weight:600; color:var(--iw-ink-3)}
+.iw-cmd__group ul{list-style:none; padding:0}
+.iw-cmd__item{
+  display:flex; align-items:center; gap:var(--iw-s-3); min-block-size:40px; padding-inline:var(--iw-s-3);
+  border-radius:var(--iw-r-sm); color:var(--iw-ink); text-decoration:none;
 }
-.rw-cmd__item .rw-icon{inline-size:18px; block-size:18px; color:var(--rw-ink-2)}
-.rw-cmd__item:hover, .rw-cmd__item:focus-visible{background:var(--rw-accent-soft)}
-.rw-cmd__item:focus-visible{outline-offset:-2px}
-.rw-cmd__sub{color:var(--rw-ink-2); font-size:var(--rw-fs-sm)}
-.rw-cmd__en{margin-inline-start:auto; font-size:var(--rw-fs-sm); color:var(--rw-ink-3)}
-.rw-cmd__empty{padding:var(--rw-s-6) var(--rw-s-4); text-align:center; color:var(--rw-ink-2)}
-.rw-cmd__foot{display:flex; flex-wrap:wrap; gap:var(--rw-s-2) var(--rw-s-5); padding:var(--rw-s-2) var(--rw-s-4); border-block-start:1px solid var(--rw-line); font-size:var(--rw-fs-xs); color:var(--rw-ink-2)}
-.rw-cmd__foot span{display:inline-flex; align-items:center; gap:4px}
+.iw-cmd__item .iw-icon{inline-size:18px; block-size:18px; color:var(--iw-ink-2)}
+.iw-cmd__item:hover, .iw-cmd__item:focus-visible{background:var(--iw-accent-soft)}
+.iw-cmd__item:focus-visible{outline-offset:-2px}
+.iw-cmd__sub{color:var(--iw-ink-2); font-size:var(--iw-fs-sm)}
+.iw-cmd__en{margin-inline-start:auto; font-size:var(--iw-fs-sm); color:var(--iw-ink-3)}
+.iw-cmd__empty{padding:var(--iw-s-6) var(--iw-s-4); text-align:center; color:var(--iw-ink-2)}
+.iw-cmd__foot{display:flex; flex-wrap:wrap; gap:var(--iw-s-2) var(--iw-s-5); padding:var(--iw-s-2) var(--iw-s-4); border-block-start:1px solid var(--iw-line); font-size:var(--iw-fs-xs); color:var(--iw-ink-2)}
+.iw-cmd__foot span{display:inline-flex; align-items:center; gap:4px}
 
 /* 10) إشعار ------------------------------------------------------------ */
-.rw-toast{
-  position:fixed; z-index:70; inset-block-end:var(--rw-s-6); inset-inline:0; margin-inline:auto;
-  inline-size:max-content; max-inline-size:calc(100vw - 32px); padding:10px 16px; border-radius:var(--rw-r-md);
-  background:var(--rw-ink); color:var(--rw-canvas); font-size:var(--rw-fs-sm); box-shadow:var(--rw-pop-shadow);
+.iw-toast{
+  position:fixed; z-index:70; inset-block-end:var(--iw-s-6); inset-inline:0; margin-inline:auto;
+  inline-size:max-content; max-inline-size:calc(100vw - 32px); padding:10px 16px; border-radius:var(--iw-r-md);
+  background:var(--iw-ink); color:var(--iw-canvas); font-size:var(--iw-fs-sm); box-shadow:var(--iw-pop-shadow);
   opacity:0; transform:translateY(8px); transition:opacity .18s ease, transform .18s ease; pointer-events:none;
 }
-.rw-toast.is-on{opacity:1; transform:none}
+.iw-toast.is-on{opacity:1; transform:none}
 
 /* 11) المقاسات --------------------------------------------------------- */
 @media (min-width:1180px){
-  .rw-doc-body{grid-template-columns:minmax(0,1fr) 320px}
-  .rw-cards{grid-template-columns:repeat(2, minmax(0,1fr))}
+  .iw-doc-body{grid-template-columns:minmax(0,1fr) 320px}
+  .iw-cards{grid-template-columns:repeat(2, minmax(0,1fr))}
 }
 @media (min-width:1024px){
-  .rw-only-narrow, .rw-drawer-head, .rw-scrim{display:none!important}
+  .iw-only-narrow, .iw-drawer-head, .iw-scrim{display:none!important}
   /* وضع اللقطة: صفحة كاملة بدون عناصر ثابتة */
-  [data-shot] .rw-app{min-block-size:0}
-  [data-shot] .rw-sidebar{position:static; block-size:auto}
-  [data-shot] .rw-topbar{position:static}
+  [data-shot] .iw-app{min-block-size:0}
+  [data-shot] .iw-sidebar{position:static; block-size:auto}
+  [data-shot] .iw-topbar{position:static}
 }
 @media (max-width:1023.98px){
-  .rw-app{grid-template-columns:minmax(0,1fr); grid-template-areas:"review" "top" "main"}
-  .rw-brand{inline-size:auto}
-  .rw-sidebar{
+  .iw-app{grid-template-columns:minmax(0,1fr); grid-template-areas:"review" "top" "main"}
+  .iw-brand{inline-size:auto}
+  .iw-sidebar{
     position:fixed; z-index:50; inset-block:0; block-size:100%; inline-size:min(88vw, 320px);
     inset-inline-start:calc(-1 * min(88vw, 320px) - 24px); visibility:hidden;
-    border-inline-end:0; box-shadow:var(--rw-pop-shadow);
+    border-inline-end:0; box-shadow:var(--iw-pop-shadow);
     transition:inset-inline-start .22s ease, visibility 0s linear .22s;
   }
-  .rw-sidebar.is-open{inset-inline-start:0; visibility:visible; transition:inset-inline-start .22s ease}
-  .rw-scrim{position:fixed; inset:0; z-index:40; background:var(--rw-scrim)}
-  .rw-main{padding:var(--rw-s-5) var(--rw-s-4) var(--rw-s-10)}
-  [data-shot] .rw-topbar{position:static}
+  .iw-sidebar.is-open{inset-inline-start:0; visibility:visible; transition:inset-inline-start .22s ease}
+  .iw-scrim{position:fixed; inset:0; z-index:40; background:var(--iw-scrim)}
+  .iw-main{padding:var(--iw-s-5) var(--iw-s-4) var(--iw-s-10)}
+  [data-shot] .iw-topbar{position:static}
 }
 @media (max-width:640px){
-  .rw-topbar{gap:var(--rw-s-2); padding-inline:var(--rw-s-2) var(--rw-s-3)}
-  .rw-search{flex:0 0 auto; inline-size:44px; block-size:44px; padding:0; justify-content:center; margin-inline-start:auto; background:transparent; border-color:transparent}
-  .rw-search__label, .rw-search kbd{display:none}
-  .rw-search .rw-icon{inline-size:20px; block-size:20px}
-  .rw-topbar__end{margin-inline-start:0}
-  .rw-doc-head h1{font-size:var(--rw-fs-xl)}
-  .rw-figure{inline-size:100%; text-align:start; padding-block-start:var(--rw-s-3); border-block-start:1px solid var(--rw-line)}
-  .rw-figure__value{font-size:30px}
-  .rw-next{grid-template-columns:auto minmax(0,1fr); padding:var(--rw-s-4)}
-  .rw-next__act{grid-column:1 / -1}
-  .rw-next__act .rw-btn{flex:1}
-  .rw-next--compact .rw-next__act{grid-column:1 / -1}
-  .rw-col-idx, .rw-col-qty, .rw-col-rate{display:none}
-  .rw-item__calc{display:block}
-  .rw-lead{font-size:18px}
-  .rw-card{padding:var(--rw-s-4)}
-  .rw-metric__value{font-size:30px}
+  .iw-topbar{gap:var(--iw-s-2); padding-inline:var(--iw-s-2) var(--iw-s-3)}
+  .iw-search{flex:0 0 auto; inline-size:44px; block-size:44px; padding:0; justify-content:center; margin-inline-start:auto; background:transparent; border-color:transparent}
+  .iw-search__label, .iw-search kbd{display:none}
+  .iw-search .iw-icon{inline-size:20px; block-size:20px}
+  .iw-topbar__end{margin-inline-start:0}
+  .iw-doc-head h1{font-size:var(--iw-fs-xl)}
+  .iw-figure{inline-size:100%; text-align:start; padding-block-start:var(--iw-s-3); border-block-start:1px solid var(--iw-line)}
+  .iw-figure__value{font-size:30px}
+  .iw-next{grid-template-columns:auto minmax(0,1fr); padding:var(--iw-s-4)}
+  .iw-next__act{grid-column:1 / -1}
+  .iw-next__act .iw-btn{flex:1}
+  .iw-next--compact .iw-next__act{grid-column:1 / -1}
+  .iw-col-idx, .iw-col-qty, .iw-col-rate{display:none}
+  .iw-item__calc{display:block}
+  .iw-lead{font-size:18px}
+  .iw-card{padding:var(--iw-s-4)}
+  .iw-metric__value{font-size:30px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition-duration:.01ms!important; animation-duration:.01ms!important}
 }
 @media (forced-colors:active){
-  .rw-status, .rw-next, .rw-card, .rw-sheet{border:1px solid CanvasText}
-  .rw-nav__link[aria-current="page"]{outline:2px solid Highlight}
+  .iw-status, .iw-next, .iw-card, .iw-sheet{border:1px solid CanvasText}
+  .iw-nav__link[aria-current="page"]{outline:2px solid Highlight}
 }
 </style>
 </head>
@@ -587,240 +587,240 @@ kbd{
   <symbol id="st-clock" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M8 4.8V8l2.2 1.6"/></symbol>
   <symbol id="st-open" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/></symbol>
   <symbol id="st-half" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 2.5a5.5 5.5 0 0 1 0 11z" fill="currentColor" stroke="none"/></symbol>
-  <symbol id="st-check" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="currentColor" stroke="none"/><path d="m5.3 8.2 1.8 1.8 3.6-3.8" style="stroke:var(--rw-st-bg,#fff)" stroke-width="1.8"/></symbol>
+  <symbol id="st-check" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="currentColor" stroke="none"/><path d="m5.3 8.2 1.8 1.8 3.6-3.8" style="stroke:var(--iw-st-bg,#fff)" stroke-width="1.8"/></symbol>
   <symbol id="st-dot" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><circle cx="8" cy="8" r="2" fill="currentColor" stroke="none"/></symbol>
 </svg>
-<a class="rw-skip" href="#main">تخطَّ إلى المحتوى</a>
-<div class="rw-app">
-  <div class="rw-review" role="region" aria-label="أدوات مراجعة التصميم">
-    <span class="rw-review__tag">نموذج تصميم ببيانات وهمية، غير متصل بأي نظام.</span>
-    <span class="rw-review__label">أمثلة الحالة المكتملة وعدم توفر البيانات في آخر الصفحة.</span>
+<a class="iw-skip" href="#main">تخطَّ إلى المحتوى</a>
+<div class="iw-app">
+  <div class="iw-review" role="region" aria-label="أدوات مراجعة التصميم">
+    <span class="iw-review__tag">نموذج تصميم ببيانات وهمية، غير متصل بأي نظام.</span>
+    <span class="iw-review__label">أمثلة الحالة المكتملة وعدم توفر البيانات في آخر الصفحة.</span>
   </div>
-  <header class="rw-topbar">
-  <button class="rw-btn rw-btn--ghost rw-btn--icon rw-only-narrow" id="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="فتح القائمة">
-    <svg class="rw-icon" aria-hidden="true"><use href="#i-menu"/></svg>
+  <header class="iw-topbar">
+  <button class="iw-btn iw-btn--ghost iw-btn--icon iw-only-narrow" id="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="فتح القائمة">
+    <svg class="iw-icon" aria-hidden="true"><use href="#i-menu"/></svg>
   </button>
-  <a class="rw-brand" href="morning-brief.html">
-    <svg class="rw-icon" aria-hidden="true"><use href="#i-arch"/></svg><span>رواق</span>
+  <a class="iw-brand" href="morning-brief.html">
+    <svg class="iw-icon" aria-hidden="true"><use href="#i-arch"/></svg><span>إيوان</span>
   </a>
-  <button class="rw-search" id="cmd-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+G">
-    <svg class="rw-icon" aria-hidden="true"><use href="#i-search"/></svg>
-    <span class="rw-search__label">ابحث أو انتقل إلى قائمة أو مستند</span>
-    <span class="rw-vh">، الاختصار</span>
+  <button class="iw-search" id="cmd-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+G">
+    <svg class="iw-icon" aria-hidden="true"><use href="#i-search"/></svg>
+    <span class="iw-search__label">ابحث أو انتقل إلى قائمة أو مستند</span>
+    <span class="iw-vh">، الاختصار</span>
     <kbd><bdi dir="ltr">Ctrl G</bdi></kbd>
   </button>
-  <div class="rw-topbar__end">
-    <button class="rw-avatar" type="button" data-mock="مثال تصميم: قائمة الحساب غير مصممة بعد." aria-label="حسابك: أحمد (مستخدم تجريبي)">أ</button>
+  <div class="iw-topbar__end">
+    <button class="iw-avatar" type="button" data-mock="مثال تصميم: قائمة الحساب غير مصممة بعد." aria-label="حسابك: أحمد (مستخدم تجريبي)">أ</button>
   </div>
 </header>
-  <aside class="rw-sidebar" id="sidebar" aria-label="القائمة الجانبية">
-  <div class="rw-drawer-head">
+  <aside class="iw-sidebar" id="sidebar" aria-label="القائمة الجانبية">
+  <div class="iw-drawer-head">
     <h2>القائمة</h2>
-    <button class="rw-btn rw-btn--ghost rw-btn--icon" id="drawer-close" type="button" aria-label="إغلاق القائمة">
-      <svg class="rw-icon" aria-hidden="true"><use href="#i-x"/></svg>
+    <button class="iw-btn iw-btn--ghost iw-btn--icon" id="drawer-close" type="button" aria-label="إغلاق القائمة">
+      <svg class="iw-icon" aria-hidden="true"><use href="#i-x"/></svg>
     </button>
   </div>
-  <div class="rw-ws">
-    <span class="rw-ws__label">مساحة العمل</span>
-    <span class="rw-ws__name">المبيعات</span>
+  <div class="iw-ws">
+    <span class="iw-ws__label">مساحة العمل</span>
+    <span class="iw-ws__name">المبيعات</span>
   </div>
-  <nav class="rw-nav" aria-label="المبيعات">
+  <nav class="iw-nav" aria-label="المبيعات">
     <div>
-      <h2 class="rw-nav__group" id="nav-today">اليوم</h2>
+      <h2 class="iw-nav__group" id="nav-today">اليوم</h2>
       <ul aria-labelledby="nav-today">
-        <li><a class="rw-nav__link" href="morning-brief.html" aria-current="page"><svg class="rw-icon" aria-hidden="true"><use href="#i-sunrise"/></svg>الموجز الصباحي</a></li>
+        <li><a class="iw-nav__link" href="morning-brief.html" aria-current="page"><svg class="iw-icon" aria-hidden="true"><use href="#i-sunrise"/></svg>الموجز الصباحي</a></li>
       </ul>
     </div>
     <div>
-      <h2 class="rw-nav__group" id="nav-docs">المستندات</h2>
+      <h2 class="iw-nav__group" id="nav-docs">المستندات</h2>
       <ul aria-labelledby="nav-docs">
-        <li><a class="rw-nav__link" href="#" data-mock><svg class="rw-icon" aria-hidden="true"><use href="#i-quote"/></svg>عرض سعر</a></li>
-        <li><a class="rw-nav__link" href="#" data-mock><svg class="rw-icon" aria-hidden="true"><use href="#i-order"/></svg>أمر بيع</a></li>
-        <li><a class="rw-nav__link" href="sales-invoice.html"><svg class="rw-icon" aria-hidden="true"><use href="#i-invoice"/></svg>فاتورة مبيعات</a></li>
-        <li><a class="rw-nav__link" href="#" data-mock><svg class="rw-icon" aria-hidden="true"><use href="#i-truck"/></svg>إذن تسليم</a></li>
-        <li><a class="rw-nav__link" href="#" data-mock><svg class="rw-icon" aria-hidden="true"><use href="#i-pay"/></svg>دفعة</a></li>
-        <li><a class="rw-nav__link" href="#" data-mock><svg class="rw-icon" aria-hidden="true"><use href="#i-user"/></svg>عميل</a></li>
+        <li><a class="iw-nav__link" href="#" data-mock><svg class="iw-icon" aria-hidden="true"><use href="#i-quote"/></svg>عرض سعر</a></li>
+        <li><a class="iw-nav__link" href="#" data-mock><svg class="iw-icon" aria-hidden="true"><use href="#i-order"/></svg>أمر بيع</a></li>
+        <li><a class="iw-nav__link" href="sales-invoice.html"><svg class="iw-icon" aria-hidden="true"><use href="#i-invoice"/></svg>فاتورة مبيعات</a></li>
+        <li><a class="iw-nav__link" href="#" data-mock><svg class="iw-icon" aria-hidden="true"><use href="#i-truck"/></svg>إذن تسليم</a></li>
+        <li><a class="iw-nav__link" href="#" data-mock><svg class="iw-icon" aria-hidden="true"><use href="#i-pay"/></svg>دفعة</a></li>
+        <li><a class="iw-nav__link" href="#" data-mock><svg class="iw-icon" aria-hidden="true"><use href="#i-user"/></svg>عميل</a></li>
       </ul>
     </div>
     <div>
-      <h2 class="rw-nav__group" id="nav-reports">التقارير</h2>
+      <h2 class="iw-nav__group" id="nav-reports">التقارير</h2>
       <ul aria-labelledby="nav-reports">
-        <li><a class="rw-nav__link" href="#" data-mock><svg class="rw-icon" aria-hidden="true"><use href="#i-ledger"/></svg>الذمم المدينة</a></li>
-        <li><a class="rw-nav__link" href="#" data-mock><svg class="rw-icon" aria-hidden="true"><use href="#i-chart"/></svg>تحليل المبيعات</a></li>
+        <li><a class="iw-nav__link" href="#" data-mock><svg class="iw-icon" aria-hidden="true"><use href="#i-ledger"/></svg>الذمم المدينة</a></li>
+        <li><a class="iw-nav__link" href="#" data-mock><svg class="iw-icon" aria-hidden="true"><use href="#i-chart"/></svg>تحليل المبيعات</a></li>
       </ul>
     </div>
   </nav>
-  <section class="rw-appearance" aria-labelledby="appearance-h">
+  <section class="iw-appearance" aria-labelledby="appearance-h">
     <h2 id="appearance-h">المظهر</h2>
-    <fieldset class="rw-field">
+    <fieldset class="iw-field">
       <legend>الوضع</legend>
-      <div class="rw-seg">
-        <label><input type="radio" name="rw-mode" value="light"><span>فاتح</span></label>
-        <label><input type="radio" name="rw-mode" value="dark"><span>غامق</span></label>
-        <label><input type="radio" name="rw-mode" value="automatic"><span>تلقائي</span></label>
+      <div class="iw-seg">
+        <label><input type="radio" name="iw-mode" value="light"><span>فاتح</span></label>
+        <label><input type="radio" name="iw-mode" value="dark"><span>غامق</span></label>
+        <label><input type="radio" name="iw-mode" value="automatic"><span>تلقائي</span></label>
       </div>
     </fieldset>
-    <fieldset class="rw-field">
+    <fieldset class="iw-field">
       <legend>لون التمييز</legend>
-      <div class="rw-swatches">
-        <label class="rw-swatch"><input type="radio" name="rw-accent" value="lapis"><span class="rw-swatch__dot" style="--dot:#22508F;--dot-dark:#8FB1E3" aria-hidden="true"></span>لازوردي</label>
-        <label class="rw-swatch"><input type="radio" name="rw-accent" value="walnut"><span class="rw-swatch__dot" style="--dot:#6B4628;--dot-dark:#D5B391" aria-hidden="true"></span>جوزي</label>
-        <label class="rw-swatch"><input type="radio" name="rw-accent" value="graphite"><span class="rw-swatch__dot" style="--dot:#323A45;--dot-dark:#C8D0DB" aria-hidden="true"></span>رصاصي</label>
-        <label class="rw-swatch"><input type="radio" name="rw-accent" value="custom"><span class="rw-swatch__dot" id="custom-dot" style="--dot:#0B5F96" aria-hidden="true"></span>لون شركتك</label>
+      <div class="iw-swatches">
+        <label class="iw-swatch"><input type="radio" name="iw-accent" value="lapis"><span class="iw-swatch__dot" style="--dot:#22508F;--dot-dark:#8FB1E3" aria-hidden="true"></span>لازوردي</label>
+        <label class="iw-swatch"><input type="radio" name="iw-accent" value="walnut"><span class="iw-swatch__dot" style="--dot:#6B4628;--dot-dark:#D5B391" aria-hidden="true"></span>جوزي</label>
+        <label class="iw-swatch"><input type="radio" name="iw-accent" value="graphite"><span class="iw-swatch__dot" style="--dot:#323A45;--dot-dark:#C8D0DB" aria-hidden="true"></span>رصاصي</label>
+        <label class="iw-swatch"><input type="radio" name="iw-accent" value="custom"><span class="iw-swatch__dot" id="custom-dot" style="--dot:#0B5F96" aria-hidden="true"></span>لون شركتك</label>
       </div>
     </fieldset>
-    <label class="rw-color" for="custom-color">اختيار لون الشركة<input type="color" id="custom-color" value="#0b5f96"></label>
-    <p class="rw-contrast" id="contrast-msg" aria-live="polite"></p>
+    <label class="iw-color" for="custom-color">اختيار لون الشركة<input type="color" id="custom-color" value="#0b5f96"></label>
+    <p class="iw-contrast" id="contrast-msg" aria-live="polite"></p>
   </section>
 </aside>
-<div class="rw-scrim" hidden></div>
-  <main id="main" class="rw-main" tabindex="-1">
-    <div class="rw-page">
-      <header class="rw-brief-head">
+<div class="iw-scrim" hidden></div>
+  <main id="main" class="iw-main" tabindex="-1">
+    <div class="iw-page">
+      <header class="iw-brief-head">
         <h1>الموجز الصباحي</h1>
-        <p class="rw-brief-meta">
+        <p class="iw-brief-meta">
           <span>الإثنين <bdi>14</bdi> ديسمبر <bdi>2026</bdi></span>
           <span>شركة المثال للتجارة</span>
           <span>آخر تحديث <bdi dir="ltr">07:45</bdi> صباحًا</span>
         </p>
-        <p class="rw-lead">يحتاج انتباهك اليوم <strong><bdi>7</bdi> أوامر بيع</strong> مضى موعد تسليمها، و<strong><bdi>12</bdi> فاتورة</strong> بانتظار التحصيل بقيمة <strong><bdi dir="ltr" class="rw-num">186,340.50</bdi> ر.س</strong>.</p>
+        <p class="iw-lead">يحتاج انتباهك اليوم <strong><bdi>7</bdi> أوامر بيع</strong> مضى موعد تسليمها، و<strong><bdi>12</bdi> فاتورة</strong> بانتظار التحصيل بقيمة <strong><bdi dir="ltr" class="iw-num">186,340.50</bdi> ر.س</strong>.</p>
       </header>
 
-      <div class="rw-cards">
+      <div class="iw-cards">
         <!-- أوامر بيع متأخرة التسليم -->
-        <article class="rw-card" aria-labelledby="c-orders">
-          <div class="rw-card__head">
+        <article class="iw-card" aria-labelledby="c-orders">
+          <div class="iw-card__head">
             <div>
-              <h2 class="rw-card__title" id="c-orders">أوامر بيع متأخرة التسليم</h2>
-              <p class="rw-card__def">تاريخ التسليم قبل اليوم، والحالة «للتسليم» أو «للتسليم والفوترة».</p>
+              <h2 class="iw-card__title" id="c-orders">أوامر بيع متأخرة التسليم</h2>
+              <p class="iw-card__def">تاريخ التسليم قبل اليوم، والحالة «للتسليم» أو «للتسليم والفوترة».</p>
             </div>
-            <p class="rw-metric"><span class="rw-metric__value"><bdi>7</bdi></span><span class="rw-metric__unit">أوامر</span></p>
+            <p class="iw-metric"><span class="iw-metric__value"><bdi>7</bdi></span><span class="iw-metric__unit">أوامر</span></p>
           </div>
-          <ul class="rw-rows">
-            <li class="rw-row">
-              <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">SAL-ORD-2026-00287</bdi></a><span class="rw-row__who">شركة الأفق للمقاولات</span></div>
-              <p class="rw-row__meta">موعد التسليم <bdi dir="ltr">01-12-2026</bdi>، مضى عليه <bdi>13</bdi> يومًا</p>
-              <div class="rw-row__end"><span class="rw-status" data-tone="warn" data-erp-status="To Deliver and Bill"><svg class="rw-icon" aria-hidden="true"><use href="#st-dot"/></svg><span class="rw-vh">الحالة: </span>للتسليم والفوترة</span></div>
+          <ul class="iw-rows">
+            <li class="iw-row">
+              <div class="iw-row__start"><a class="iw-row__id" href="#" data-mock><bdi dir="ltr">SAL-ORD-2026-00287</bdi></a><span class="iw-row__who">شركة الأفق للمقاولات</span></div>
+              <p class="iw-row__meta">موعد التسليم <bdi dir="ltr">01-12-2026</bdi>، مضى عليه <bdi>13</bdi> يومًا</p>
+              <div class="iw-row__end"><span class="iw-status" data-tone="warn" data-erp-status="To Deliver and Bill"><svg class="iw-icon" aria-hidden="true"><use href="#st-dot"/></svg><span class="iw-vh">الحالة: </span>للتسليم والفوترة</span></div>
             </li>
-            <li class="rw-row">
-              <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">SAL-ORD-2026-00301</bdi></a><span class="rw-row__who">مؤسسة الندى للتجارة</span></div>
-              <p class="rw-row__meta">موعد التسليم <bdi dir="ltr">05-12-2026</bdi>، مضى عليه <bdi>9</bdi> أيام</p>
-              <div class="rw-row__end"><span class="rw-status" data-tone="warn" data-erp-status="To Deliver"><svg class="rw-icon" aria-hidden="true"><use href="#st-dot"/></svg><span class="rw-vh">الحالة: </span>للتسليم</span></div>
+            <li class="iw-row">
+              <div class="iw-row__start"><a class="iw-row__id" href="#" data-mock><bdi dir="ltr">SAL-ORD-2026-00301</bdi></a><span class="iw-row__who">مؤسسة الندى للتجارة</span></div>
+              <p class="iw-row__meta">موعد التسليم <bdi dir="ltr">05-12-2026</bdi>، مضى عليه <bdi>9</bdi> أيام</p>
+              <div class="iw-row__end"><span class="iw-status" data-tone="warn" data-erp-status="To Deliver"><svg class="iw-icon" aria-hidden="true"><use href="#st-dot"/></svg><span class="iw-vh">الحالة: </span>للتسليم</span></div>
             </li>
-            <li class="rw-row">
-              <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">SAL-ORD-2026-00315</bdi></a><span class="rw-row__who">شركة رمال الخليج</span></div>
-              <p class="rw-row__meta">موعد التسليم <bdi dir="ltr">10-12-2026</bdi>، مضى عليه <bdi>4</bdi> أيام</p>
-              <div class="rw-row__end"><span class="rw-status" data-tone="warn" data-erp-status="To Deliver and Bill"><svg class="rw-icon" aria-hidden="true"><use href="#st-dot"/></svg><span class="rw-vh">الحالة: </span>للتسليم والفوترة</span></div>
+            <li class="iw-row">
+              <div class="iw-row__start"><a class="iw-row__id" href="#" data-mock><bdi dir="ltr">SAL-ORD-2026-00315</bdi></a><span class="iw-row__who">شركة رمال الخليج</span></div>
+              <p class="iw-row__meta">موعد التسليم <bdi dir="ltr">10-12-2026</bdi>، مضى عليه <bdi>4</bdi> أيام</p>
+              <div class="iw-row__end"><span class="iw-status" data-tone="warn" data-erp-status="To Deliver and Bill"><svg class="iw-icon" aria-hidden="true"><use href="#st-dot"/></svg><span class="iw-vh">الحالة: </span>للتسليم والفوترة</span></div>
             </li>
           </ul>
-          <p class="rw-card__more">و<bdi>4</bdi> أوامر أخرى في القائمة.</p>
-          <section class="rw-next rw-next--compact" data-kind="action" aria-labelledby="n-orders">
-            <div class="rw-next__mark"><svg class="rw-icon" aria-hidden="true"><use href="#i-arch"/></svg></div>
-            <div class="rw-next__body">
-              <h3 class="rw-next__label" id="n-orders">الخطوة التالية</h3>
-              <p class="rw-next__text">راجع الأوامر الأقدم مع المستودع</p>
-              <p class="rw-next__why"><bdi>4</bdi> من الأوامر السبعة مضى على موعد تسليمها أكثر من أسبوع.</p>
+          <p class="iw-card__more">و<bdi>4</bdi> أوامر أخرى في القائمة.</p>
+          <section class="iw-next iw-next--compact" data-kind="action" aria-labelledby="n-orders">
+            <div class="iw-next__mark"><svg class="iw-icon" aria-hidden="true"><use href="#i-arch"/></svg></div>
+            <div class="iw-next__body">
+              <h3 class="iw-next__label" id="n-orders">الخطوة التالية</h3>
+              <p class="iw-next__text">راجع الأوامر الأقدم مع المستودع</p>
+              <p class="iw-next__why"><bdi>4</bdi> من الأوامر السبعة مضى على موعد تسليمها أكثر من أسبوع.</p>
             </div>
-            <div class="rw-next__act"><a class="rw-btn rw-btn--primary" href="#" data-mock="مثال تصميم: قائمة أوامر البيع غير مصممة بعد.">عرض الأوامر المتأخرة</a></div>
+            <div class="iw-next__act"><a class="iw-btn iw-btn--primary" href="#" data-mock="مثال تصميم: قائمة أوامر البيع غير مصممة بعد.">عرض الأوامر المتأخرة</a></div>
           </section>
         </article>
 
         <!-- فواتير بانتظار التحصيل -->
-        <article class="rw-card" aria-labelledby="c-invoices">
-          <div class="rw-card__head">
+        <article class="iw-card" aria-labelledby="c-invoices">
+          <div class="iw-card__head">
             <div>
-              <h2 class="rw-card__title" id="c-invoices">فواتير بانتظار التحصيل</h2>
-              <p class="rw-card__def">عليها مبلغ مستحق، والحالة «متأخر» أو «غير مدفوع» أو «مدفوع جزئياً».</p>
+              <h2 class="iw-card__title" id="c-invoices">فواتير بانتظار التحصيل</h2>
+              <p class="iw-card__def">عليها مبلغ مستحق، والحالة «متأخر» أو «غير مدفوع» أو «مدفوع جزئياً».</p>
             </div>
-            <p class="rw-metric"><span class="rw-metric__value"><bdi>12</bdi></span><span class="rw-metric__unit">فاتورة</span></p>
+            <p class="iw-metric"><span class="iw-metric__value"><bdi>12</bdi></span><span class="iw-metric__unit">فاتورة</span></p>
           </div>
-          <p class="rw-card__sum">إجمالي المستحق <strong><bdi dir="ltr">186,340.50</bdi></strong> ر.س</p>
-          <ul class="rw-breakdown" aria-label="التوزيع حسب الحالة">
-            <li><span class="rw-status" data-tone="danger" data-erp-status="Overdue"><svg class="rw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="rw-vh">الحالة: </span>متأخر</span><span class="rw-breakdown__count"><bdi>5</bdi> فواتير</span><span class="rw-breakdown__amount"><bdi dir="ltr">71,906.50</bdi> ر.س</span></li>
-            <li><span class="rw-status" data-tone="warn" data-erp-status="Unpaid"><svg class="rw-icon" aria-hidden="true"><use href="#st-open"/></svg><span class="rw-vh">الحالة: </span>غير مدفوع</span><span class="rw-breakdown__count"><bdi>6</bdi> فواتير</span><span class="rw-breakdown__amount"><bdi dir="ltr">98,434.00</bdi> ر.س</span></li>
-            <li><span class="rw-status" data-tone="warn" data-erp-status="Partly Paid"><svg class="rw-icon" aria-hidden="true"><use href="#st-half"/></svg><span class="rw-vh">الحالة: </span>مدفوع جزئياً</span><span class="rw-breakdown__count">فاتورة واحدة</span><span class="rw-breakdown__amount"><bdi dir="ltr">16,000.00</bdi> ر.س</span></li>
+          <p class="iw-card__sum">إجمالي المستحق <strong><bdi dir="ltr">186,340.50</bdi></strong> ر.س</p>
+          <ul class="iw-breakdown" aria-label="التوزيع حسب الحالة">
+            <li><span class="iw-status" data-tone="danger" data-erp-status="Overdue"><svg class="iw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="iw-vh">الحالة: </span>متأخر</span><span class="iw-breakdown__count"><bdi>5</bdi> فواتير</span><span class="iw-breakdown__amount"><bdi dir="ltr">71,906.50</bdi> ر.س</span></li>
+            <li><span class="iw-status" data-tone="warn" data-erp-status="Unpaid"><svg class="iw-icon" aria-hidden="true"><use href="#st-open"/></svg><span class="iw-vh">الحالة: </span>غير مدفوع</span><span class="iw-breakdown__count"><bdi>6</bdi> فواتير</span><span class="iw-breakdown__amount"><bdi dir="ltr">98,434.00</bdi> ر.س</span></li>
+            <li><span class="iw-status" data-tone="warn" data-erp-status="Partly Paid"><svg class="iw-icon" aria-hidden="true"><use href="#st-half"/></svg><span class="iw-vh">الحالة: </span>مدفوع جزئياً</span><span class="iw-breakdown__count">فاتورة واحدة</span><span class="iw-breakdown__amount"><bdi dir="ltr">16,000.00</bdi> ر.س</span></li>
           </ul>
-          <ul class="rw-rows" aria-label="أقدم الفواتير المتأخرة">
-            <li class="rw-row">
-              <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">ACC-SINV-2026-00037</bdi></a><span class="rw-row__who">شركة الأفق للمقاولات</span></div>
-              <p class="rw-row__meta">الاستحقاق <bdi dir="ltr">28-11-2026</bdi>، مضى عليه <bdi>16</bdi> يومًا</p>
-              <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">24,600.00</bdi> ر.س</span><span class="rw-status" data-tone="danger" data-erp-status="Overdue"><svg class="rw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="rw-vh">الحالة: </span>متأخر</span></div>
+          <ul class="iw-rows" aria-label="أقدم الفواتير المتأخرة">
+            <li class="iw-row">
+              <div class="iw-row__start"><a class="iw-row__id" href="#" data-mock><bdi dir="ltr">ACC-SINV-2026-00037</bdi></a><span class="iw-row__who">شركة الأفق للمقاولات</span></div>
+              <p class="iw-row__meta">الاستحقاق <bdi dir="ltr">28-11-2026</bdi>، مضى عليه <bdi>16</bdi> يومًا</p>
+              <div class="iw-row__end"><span class="iw-row__amount"><bdi dir="ltr">24,600.00</bdi> ر.س</span><span class="iw-status" data-tone="danger" data-erp-status="Overdue"><svg class="iw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="iw-vh">الحالة: </span>متأخر</span></div>
             </li>
-            <li class="rw-row">
-              <div class="rw-row__start"><a class="rw-row__id" href="sales-invoice.html"><bdi dir="ltr">ACC-SINV-2026-00042</bdi></a><span class="rw-row__who">مؤسسة الندى للتجارة</span></div>
-              <p class="rw-row__meta">الاستحقاق <bdi dir="ltr">02-12-2026</bdi>، مضى عليه <bdi>12</bdi> يومًا</p>
-              <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">7,131.50</bdi> ر.س</span><span class="rw-status" data-tone="danger" data-erp-status="Overdue"><svg class="rw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="rw-vh">الحالة: </span>متأخر</span></div>
+            <li class="iw-row">
+              <div class="iw-row__start"><a class="iw-row__id" href="sales-invoice.html"><bdi dir="ltr">ACC-SINV-2026-00042</bdi></a><span class="iw-row__who">مؤسسة الندى للتجارة</span></div>
+              <p class="iw-row__meta">الاستحقاق <bdi dir="ltr">02-12-2026</bdi>، مضى عليه <bdi>12</bdi> يومًا</p>
+              <div class="iw-row__end"><span class="iw-row__amount"><bdi dir="ltr">7,131.50</bdi> ر.س</span><span class="iw-status" data-tone="danger" data-erp-status="Overdue"><svg class="iw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="iw-vh">الحالة: </span>متأخر</span></div>
             </li>
-            <li class="rw-row">
-              <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">ACC-SINV-2026-00051</bdi></a><span class="rw-row__who">مصنع السهم للحديد</span></div>
-              <p class="rw-row__meta">الاستحقاق <bdi dir="ltr">08-12-2026</bdi>، مضى عليه <bdi>6</bdi> أيام</p>
-              <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">18,975.00</bdi> ر.س</span><span class="rw-status" data-tone="danger" data-erp-status="Overdue"><svg class="rw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="rw-vh">الحالة: </span>متأخر</span></div>
+            <li class="iw-row">
+              <div class="iw-row__start"><a class="iw-row__id" href="#" data-mock><bdi dir="ltr">ACC-SINV-2026-00051</bdi></a><span class="iw-row__who">مصنع السهم للحديد</span></div>
+              <p class="iw-row__meta">الاستحقاق <bdi dir="ltr">08-12-2026</bdi>، مضى عليه <bdi>6</bdi> أيام</p>
+              <div class="iw-row__end"><span class="iw-row__amount"><bdi dir="ltr">18,975.00</bdi> ر.س</span><span class="iw-status" data-tone="danger" data-erp-status="Overdue"><svg class="iw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="iw-vh">الحالة: </span>متأخر</span></div>
             </li>
           </ul>
-          <section class="rw-next rw-next--compact" data-kind="action" aria-labelledby="n-invoices">
-            <div class="rw-next__mark"><svg class="rw-icon" aria-hidden="true"><use href="#i-arch"/></svg></div>
-            <div class="rw-next__body">
-              <h3 class="rw-next__label" id="n-invoices">الخطوة التالية</h3>
-              <p class="rw-next__text">ابدأ بالفواتير المتأخرة الخمس</p>
-              <p class="rw-next__why">أقدمها لدى شركة الأفق للمقاولات، مضى <bdi>16</bdi> يومًا على استحقاقها.</p>
+          <section class="iw-next iw-next--compact" data-kind="action" aria-labelledby="n-invoices">
+            <div class="iw-next__mark"><svg class="iw-icon" aria-hidden="true"><use href="#i-arch"/></svg></div>
+            <div class="iw-next__body">
+              <h3 class="iw-next__label" id="n-invoices">الخطوة التالية</h3>
+              <p class="iw-next__text">ابدأ بالفواتير المتأخرة الخمس</p>
+              <p class="iw-next__why">أقدمها لدى شركة الأفق للمقاولات، مضى <bdi>16</bdi> يومًا على استحقاقها.</p>
             </div>
-            <div class="rw-next__act"><a class="rw-btn rw-btn--primary" href="#" data-mock="مثال تصميم: قائمة الفواتير غير مصممة بعد.">عرض الفواتير المتأخرة</a></div>
+            <div class="iw-next__act"><a class="iw-btn iw-btn--primary" href="#" data-mock="مثال تصميم: قائمة الفواتير غير مصممة بعد.">عرض الفواتير المتأخرة</a></div>
           </section>
         </article>
       </div>
 
-      <section class="rw-section" aria-labelledby="ex-h">
-        <div class="rw-section__head">
+      <section class="iw-section" aria-labelledby="ex-h">
+        <div class="iw-section__head">
           <h2 id="ex-h">أمثلة الحالات</h2>
-          <span class="rw-section__meta">البطاقتان نفسهما حين لا يبقى ما يُنجز، وحين تتعذر قراءة البيانات.</span>
+          <span class="iw-section__meta">البطاقتان نفسهما حين لا يبقى ما يُنجز، وحين تتعذر قراءة البيانات.</span>
         </div>
-        <div class="rw-cards">
+        <div class="iw-cards">
           <!-- مكتمل بدون إجراء -->
-          <article class="rw-card" aria-labelledby="c-done">
-            <div class="rw-card__head">
+          <article class="iw-card" aria-labelledby="c-done">
+            <div class="iw-card__head">
               <div>
-                <span class="rw-tag">مثال: مكتمل</span>
-                <h3 class="rw-card__title" id="c-done">أوامر بيع متأخرة التسليم</h3>
-                <p class="rw-card__def">تاريخ التسليم قبل اليوم، والحالة «للتسليم» أو «للتسليم والفوترة».</p>
+                <span class="iw-tag">مثال: مكتمل</span>
+                <h3 class="iw-card__title" id="c-done">أوامر بيع متأخرة التسليم</h3>
+                <p class="iw-card__def">تاريخ التسليم قبل اليوم، والحالة «للتسليم» أو «للتسليم والفوترة».</p>
               </div>
-              <p class="rw-metric"><span class="rw-metric__value"><bdi>0</bdi></span><span class="rw-metric__unit">أوامر</span></p>
+              <p class="iw-metric"><span class="iw-metric__value"><bdi>0</bdi></span><span class="iw-metric__unit">أوامر</span></p>
             </div>
-            <p class="rw-card__empty">لا توجد أوامر مضى موعد تسليمها.</p>
-            <section class="rw-next rw-next--compact" data-kind="done" aria-labelledby="n-done">
-              <div class="rw-next__mark"><svg class="rw-icon" aria-hidden="true"><use href="#i-check"/></svg></div>
-              <div class="rw-next__body">
-                <h4 class="rw-next__label" id="n-done">الخطوة التالية</h4>
-                <p class="rw-next__text">لا يوجد إجراء مطلوب</p>
-                <p class="rw-next__why">كل أوامر البيع المستحقة حتى اليوم سُلِّمت.</p>
+            <p class="iw-card__empty">لا توجد أوامر مضى موعد تسليمها.</p>
+            <section class="iw-next iw-next--compact" data-kind="done" aria-labelledby="n-done">
+              <div class="iw-next__mark"><svg class="iw-icon" aria-hidden="true"><use href="#i-check"/></svg></div>
+              <div class="iw-next__body">
+                <h4 class="iw-next__label" id="n-done">الخطوة التالية</h4>
+                <p class="iw-next__text">لا يوجد إجراء مطلوب</p>
+                <p class="iw-next__why">كل أوامر البيع المستحقة حتى اليوم سُلِّمت.</p>
               </div>
             </section>
           </article>
 
           <!-- البيانات غير متوفرة -->
-          <article class="rw-card" aria-labelledby="c-na">
-            <div class="rw-card__head">
+          <article class="iw-card" aria-labelledby="c-na">
+            <div class="iw-card__head">
               <div>
-                <span class="rw-tag">مثال: البيانات غير متوفرة</span>
-                <h3 class="rw-card__title" id="c-na">فواتير بانتظار التحصيل</h3>
-                <p class="rw-card__def">عليها مبلغ مستحق، والحالة «متأخر» أو «غير مدفوع» أو «مدفوع جزئياً».</p>
+                <span class="iw-tag">مثال: البيانات غير متوفرة</span>
+                <h3 class="iw-card__title" id="c-na">فواتير بانتظار التحصيل</h3>
+                <p class="iw-card__def">عليها مبلغ مستحق، والحالة «متأخر» أو «غير مدفوع» أو «مدفوع جزئياً».</p>
               </div>
-              <p class="rw-metric"><span class="rw-metric__value"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span><span class="rw-metric__unit">غير متوفر</span></p>
+              <p class="iw-metric"><span class="iw-metric__value"><span aria-hidden="true">—</span><span class="iw-vh">غير متوفر</span></span><span class="iw-metric__unit">غير متوفر</span></p>
             </div>
-            <div class="rw-alert">
-              <svg class="rw-icon" aria-hidden="true"><use href="#i-unavailable"/></svg>
-              <div class="rw-alert__body">
-                <p class="rw-alert__title">تعذّرت قراءة الفواتير</p>
-                <p class="rw-alert__text">العدد غير معروف، ولا نعرضه صفرًا حتى لا يُفهم أنه لا توجد فواتير.</p>
+            <div class="iw-alert">
+              <svg class="iw-icon" aria-hidden="true"><use href="#i-unavailable"/></svg>
+              <div class="iw-alert__body">
+                <p class="iw-alert__title">تعذّرت قراءة الفواتير</p>
+                <p class="iw-alert__text">العدد غير معروف، ولا نعرضه صفرًا حتى لا يُفهم أنه لا توجد فواتير.</p>
               </div>
             </div>
-            <section class="rw-next rw-next--compact" data-kind="unavailable" aria-labelledby="n-na">
-              <div class="rw-next__mark"><svg class="rw-icon" aria-hidden="true"><use href="#i-unavailable"/></svg></div>
-              <div class="rw-next__body">
-                <h4 class="rw-next__label" id="n-na">الخطوة التالية</h4>
-                <p class="rw-next__text">لا نقترح خطوة قبل توفر البيانات</p>
-                <p class="rw-next__why">أعد تحميل الصفحة بعد قليل.</p>
+            <section class="iw-next iw-next--compact" data-kind="unavailable" aria-labelledby="n-na">
+              <div class="iw-next__mark"><svg class="iw-icon" aria-hidden="true"><use href="#i-unavailable"/></svg></div>
+              <div class="iw-next__body">
+                <h4 class="iw-next__label" id="n-na">الخطوة التالية</h4>
+                <p class="iw-next__text">لا نقترح خطوة قبل توفر البيانات</p>
+                <p class="iw-next__why">أعد تحميل الصفحة بعد قليل.</p>
               </div>
-              <div class="rw-next__act"><button type="button" class="rw-btn rw-btn--secondary" onclick="location.reload()"><svg class="rw-icon" aria-hidden="true"><use href="#i-refresh"/></svg>إعادة التحميل</button></div>
+              <div class="iw-next__act"><button type="button" class="iw-btn iw-btn--secondary" onclick="location.reload()"><svg class="iw-icon" aria-hidden="true"><use href="#i-refresh"/></svg>إعادة التحميل</button></div>
             </section>
           </article>
         </div>
@@ -828,56 +828,56 @@ kbd{
     </div>
   </main>
 </div>
-<dialog class="rw-cmd" id="cmd" aria-labelledby="cmd-title">
-  <form method="dialog" class="rw-cmd__head" role="search">
-    <h2 class="rw-vh" id="cmd-title">انتقال سريع</h2>
-    <svg class="rw-icon" aria-hidden="true"><use href="#i-search"/></svg>
-    <label class="rw-vh" for="cmd-q">اسم القائمة أو رقم المستند</label>
+<dialog class="iw-cmd" id="cmd" aria-labelledby="cmd-title">
+  <form method="dialog" class="iw-cmd__head" role="search">
+    <h2 class="iw-vh" id="cmd-title">انتقال سريع</h2>
+    <svg class="iw-icon" aria-hidden="true"><use href="#i-search"/></svg>
+    <label class="iw-vh" for="cmd-q">اسم القائمة أو رقم المستند</label>
     <input id="cmd-q" type="text" enterkeyhint="go" autocomplete="off" spellcheck="false" placeholder="اسم القائمة أو رقم المستند، بالعربي أو بالإنجليزي">
-    <button class="rw-btn rw-btn--ghost rw-btn--icon" value="close" aria-label="إغلاق"><svg class="rw-icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <button class="iw-btn iw-btn--ghost iw-btn--icon" value="close" aria-label="إغلاق"><svg class="iw-icon" aria-hidden="true"><use href="#i-x"/></svg></button>
   </form>
-  <div class="rw-cmd__list">
-    <section class="rw-cmd__group" aria-labelledby="cmd-g-recent">
+  <div class="iw-cmd__list">
+    <section class="iw-cmd__group" aria-labelledby="cmd-g-recent">
       <h3 id="cmd-g-recent">فتحتها مؤخرًا</h3>
       <ul>
-        <li><a class="rw-cmd__item" href="sales-invoice.html" data-k="sales invoice sinv"><svg class="rw-icon" aria-hidden="true"><use href="#i-invoice"/></svg><bdi dir="ltr">ACC-SINV-2026-00042</bdi><span class="rw-cmd__sub">مؤسسة الندى للتجارة</span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="sales order"><svg class="rw-icon" aria-hidden="true"><use href="#i-order"/></svg><bdi dir="ltr">SAL-ORD-2026-00287</bdi><span class="rw-cmd__sub">شركة الأفق للمقاولات</span></a></li>
-        <li><a class="rw-cmd__item" href="morning-brief.html" data-k="brief morning"><svg class="rw-icon" aria-hidden="true"><use href="#i-sunrise"/></svg>الموجز الصباحي</a></li>
+        <li><a class="iw-cmd__item" href="sales-invoice.html" data-k="sales invoice sinv"><svg class="iw-icon" aria-hidden="true"><use href="#i-invoice"/></svg><bdi dir="ltr">ACC-SINV-2026-00042</bdi><span class="iw-cmd__sub">مؤسسة الندى للتجارة</span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="sales order"><svg class="iw-icon" aria-hidden="true"><use href="#i-order"/></svg><bdi dir="ltr">SAL-ORD-2026-00287</bdi><span class="iw-cmd__sub">شركة الأفق للمقاولات</span></a></li>
+        <li><a class="iw-cmd__item" href="morning-brief.html" data-k="brief morning"><svg class="iw-icon" aria-hidden="true"><use href="#i-sunrise"/></svg>الموجز الصباحي</a></li>
       </ul>
     </section>
-    <section class="rw-cmd__group" aria-labelledby="cmd-g-lists">
+    <section class="iw-cmd__group" aria-labelledby="cmd-g-lists">
       <h3 id="cmd-g-lists">القوائم</h3>
       <ul>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="sales invoice sinv"><svg class="rw-icon" aria-hidden="true"><use href="#i-invoice"/></svg>فاتورة مبيعات<span class="rw-cmd__en"><bdi dir="ltr">Sales Invoice</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="sales order so"><svg class="rw-icon" aria-hidden="true"><use href="#i-order"/></svg>أمر بيع<span class="rw-cmd__en"><bdi dir="ltr">Sales Order</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="quotation"><svg class="rw-icon" aria-hidden="true"><use href="#i-quote"/></svg>عرض سعر<span class="rw-cmd__en"><bdi dir="ltr">Quotation</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="delivery note dn"><svg class="rw-icon" aria-hidden="true"><use href="#i-truck"/></svg>إذن تسليم<span class="rw-cmd__en"><bdi dir="ltr">Delivery Note</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="payment entry pe"><svg class="rw-icon" aria-hidden="true"><use href="#i-pay"/></svg>دفعة<span class="rw-cmd__en"><bdi dir="ltr">Payment Entry</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="customer"><svg class="rw-icon" aria-hidden="true"><use href="#i-user"/></svg>عميل<span class="rw-cmd__en"><bdi dir="ltr">Customer</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="item"><svg class="rw-icon" aria-hidden="true"><use href="#i-box"/></svg>صنف<span class="rw-cmd__en"><bdi dir="ltr">Item</bdi></span></a></li>
-        <li><a class="rw-cmd__item" href="#" data-mock data-k="accounts receivable ar"><svg class="rw-icon" aria-hidden="true"><use href="#i-ledger"/></svg>الذمم المدينة<span class="rw-cmd__en"><bdi dir="ltr">Accounts Receivable</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="sales invoice sinv"><svg class="iw-icon" aria-hidden="true"><use href="#i-invoice"/></svg>فاتورة مبيعات<span class="iw-cmd__en"><bdi dir="ltr">Sales Invoice</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="sales order so"><svg class="iw-icon" aria-hidden="true"><use href="#i-order"/></svg>أمر بيع<span class="iw-cmd__en"><bdi dir="ltr">Sales Order</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="quotation"><svg class="iw-icon" aria-hidden="true"><use href="#i-quote"/></svg>عرض سعر<span class="iw-cmd__en"><bdi dir="ltr">Quotation</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="delivery note dn"><svg class="iw-icon" aria-hidden="true"><use href="#i-truck"/></svg>إذن تسليم<span class="iw-cmd__en"><bdi dir="ltr">Delivery Note</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="payment entry pe"><svg class="iw-icon" aria-hidden="true"><use href="#i-pay"/></svg>دفعة<span class="iw-cmd__en"><bdi dir="ltr">Payment Entry</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="customer"><svg class="iw-icon" aria-hidden="true"><use href="#i-user"/></svg>عميل<span class="iw-cmd__en"><bdi dir="ltr">Customer</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="item"><svg class="iw-icon" aria-hidden="true"><use href="#i-box"/></svg>صنف<span class="iw-cmd__en"><bdi dir="ltr">Item</bdi></span></a></li>
+        <li><a class="iw-cmd__item" href="#" data-mock data-k="accounts receivable ar"><svg class="iw-icon" aria-hidden="true"><use href="#i-ledger"/></svg>الذمم المدينة<span class="iw-cmd__en"><bdi dir="ltr">Accounts Receivable</bdi></span></a></li>
       </ul>
     </section>
-    <p class="rw-cmd__empty" id="cmd-empty" hidden>لا يوجد ما يطابق بحثك. جرّب الاسم بالإنجليزي أو رقم المستند.</p>
+    <p class="iw-cmd__empty" id="cmd-empty" hidden>لا يوجد ما يطابق بحثك. جرّب الاسم بالإنجليزي أو رقم المستند.</p>
   </div>
-  <div class="rw-cmd__foot" aria-hidden="true">
+  <div class="iw-cmd__foot" aria-hidden="true">
     <span><kbd>↑</kbd><kbd>↓</kbd> للتنقل</span>
     <span><kbd>Enter</kbd> للفتح</span>
     <span><kbd>Esc</kbd> للإغلاق</span>
   </div>
 </dialog>
-<div class="rw-toast" role="status" aria-live="polite"></div>
+<div class="iw-toast" role="status" aria-live="polite"></div>
 <script>
 /* سلوك مشترك: المظهر، القائمة الجانبية على الموبايل، الانتقال السريع، الإشعار. لا يتصل بأي خادم. */
 (function () {
   'use strict';
-  var R = window.Rewaq, d = document.documentElement, state = R.state;
+  var R = window.Iwan, d = document.documentElement, state = R.state;
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $$(sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); }
   function save() { try { localStorage.setItem(R.KEY, JSON.stringify(state)); } catch (e) { /* التخزين ممنوع: الإعداد يفضل للجلسة دي بس */ } }
 
   /* ---------- إشعار: أي عنصر وهمي بيقول بوضوح إنه ما نفّذش حاجة ---------- */
-  var toast = $('.rw-toast'), timer;
+  var toast = $('.iw-toast'), timer;
   function say(msg) {
     if (!toast) return;
     toast.textContent = msg;
@@ -899,8 +899,8 @@ kbd{
   var msg = $('#contrast-msg'), colorIn = $('#custom-color'), dot = $('#custom-dot');
   function sync() {
     var info = R.apply(state);
-    $$('input[name="rw-mode"]').forEach(function (i) { i.checked = i.value === (state.mode || 'light'); });
-    $$('input[name="rw-accent"]').forEach(function (i) { i.checked = i.value === (state.accent || 'lapis'); });
+    $$('input[name="iw-mode"]').forEach(function (i) { i.checked = i.value === (state.mode || 'light'); });
+    $$('input[name="iw-accent"]').forEach(function (i) { i.checked = i.value === (state.accent || 'lapis'); });
     if (state.custom && colorIn) {
       colorIn.value = state.custom;
       dot.style.setProperty('--dot', state.custom);
@@ -918,8 +918,8 @@ kbd{
   }
   document.addEventListener('change', function (e) {
     var t = e.target;
-    if (t.name === 'rw-mode') state.mode = t.value;
-    else if (t.name === 'rw-accent') { state.accent = t.value; if (t.value === 'custom' && !state.custom) state.custom = colorIn.value; }
+    if (t.name === 'iw-mode') state.mode = t.value;
+    else if (t.name === 'iw-accent') { state.accent = t.value; if (t.value === 'custom' && !state.custom) state.custom = colorIn.value; }
     else if (t === colorIn) { state.custom = t.value; state.accent = 'custom'; }
     else return;
     sync(); save();
@@ -931,9 +931,9 @@ kbd{
   sync();
 
   /* ---------- القائمة الجانبية كدرج على الشاشات الصغيرة ---------- */
-  var side = $('#sidebar'), menuBtn = $('#menu-btn'), scrim = $('.rw-scrim'), closeBtn = $('#drawer-close');
+  var side = $('#sidebar'), menuBtn = $('#menu-btn'), scrim = $('.iw-scrim'), closeBtn = $('#drawer-close');
   var narrow = window.matchMedia('(max-width: 1023.98px)');
-  var outside = [$('.rw-topbar'), $('#main'), $('.rw-review')];
+  var outside = [$('.iw-topbar'), $('#main'), $('.iw-review')];
   function setInert(v) { outside.forEach(function (el) { if (el) el.inert = v; }); }
   function openDrawer() {
     side.classList.add('is-open'); scrim.hidden = false; menuBtn.setAttribute('aria-expanded', 'true'); setInert(true);
@@ -953,7 +953,7 @@ kbd{
 
   /* ---------- الانتقال السريع إلى أي DocType أو مستند ---------- */
   var dlg = $('#cmd'), q = $('#cmd-q'), empty = $('#cmd-empty'), opener = $('#cmd-open');
-  var items = dlg ? $$('.rw-cmd__item', dlg) : [];
+  var items = dlg ? $$('.iw-cmd__item', dlg) : [];
   /* بحث عربي متسامح: يتجاهل التشكيل والتطويل، ويوحّد الهمزات والتاء المربوطة والألف المقصورة */
   function norm(s) {
     return (s || '').toLowerCase()
@@ -968,7 +968,7 @@ kbd{
       a.parentElement.hidden = !hit;
       if (hit) n++;
     });
-    $$('.rw-cmd__group', dlg).forEach(function (g) { g.hidden = !g.querySelector('li:not([hidden])'); });
+    $$('.iw-cmd__group', dlg).forEach(function (g) { g.hidden = !g.querySelector('li:not([hidden])'); });
     empty.hidden = n > 0;
   }
   function openCmd() { if (!dlg || dlg.open) return; q.value = ''; filter(); dlg.showModal(); q.focus(); }
@@ -1036,7 +1036,7 @@ kbd{
       var t = w.currentNode, el = t.parentElement;
       if (!t.nodeValue.trim() || !el || seen.has(el)) continue;
       seen.add(el);
-      if (el.closest('.rw-vh, script, style, [hidden], .rw-toast, option')) continue;
+      if (el.closest('.iw-vh, script, style, [hidden], .iw-toast, option')) continue;
       var r = el.getBoundingClientRect();
       if (r.width < 2 || r.height < 2) continue;
       var cs = getComputedStyle(el);
@@ -1049,25 +1049,25 @@ kbd{
       if (ratio < min) min = ratio;
       if (ratio < need) fails.push(ratio.toFixed(2) + ' < ' + need + ' | ' + (el.className || el.tagName) + ' | ' + t.nodeValue.trim().slice(0, 40));
     }
-    var css = getComputedStyle(d), focus = R.rgb(css.getPropertyValue('--rw-focus').trim());
+    var css = getComputedStyle(d), focus = R.rgb(css.getPropertyValue('--iw-focus').trim());
     var ring = {};
-    ['--rw-canvas', '--rw-surface', '--rw-sunken', '--rw-accent-soft', '--rw-overlay'].forEach(function (v) {
+    ['--iw-canvas', '--iw-surface', '--iw-sunken', '--iw-accent-soft', '--iw-overlay'].forEach(function (v) {
       ring[v] = +R.ratio(focus, R.rgb(css.getPropertyValue(v).trim())).toFixed(2);
     });
     var pre = document.createElement('pre');
-    pre.id = 'rw-audit';
+    pre.id = 'iw-audit';
     pre.hidden = true;
     pre.textContent = JSON.stringify({
-      page: document.title, theme: d.getAttribute('data-theme'), accent: d.getAttribute('data-rw-accent'),
+      page: document.title, theme: d.getAttribute('data-theme'), accent: d.getAttribute('data-iw-accent'),
       width: innerWidth, checked: n, minRatio: +min.toFixed(2), failures: fails, focusRing: ring,
       fontLoaded: document.fonts ? document.fonts.check('14px "IBM Plex Sans Arabic"') : null
     });
     document.body.appendChild(pre);
     /* داخل إطار المعاينة (مقاس 390): نبعت النتيجة للصفحة الأم */
-    if (window.parent !== window) window.parent.postMessage({ rwAudit: pre.textContent }, '*');
+    if (window.parent !== window) window.parent.postMessage({ iwAudit: pre.textContent }, '*');
   }
 })();
 </script>
-<script>window.Rewaq.ready();</script>
+<script>window.Iwan.ready();</script>
 </body>
 </html>

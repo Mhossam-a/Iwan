@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إعدادات إيوان | إيوان (نموذج تصميم)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap">
+<!-- @boot -->
+<!-- @css -->
+</head>
+<body>
+<!-- @icons -->
+<a class="iw-skip" href="#main">تخطَّ إلى المحتوى</a>
+<div class="iw-app">
+  <div class="iw-review" role="region" aria-label="أدوات مراجعة التصميم">
+    <span class="iw-review__tag">نموذج تصميم ببيانات وهمية، غير متصل بأي نظام.</span>
+    <nav class="iw-review__ex" aria-label="أمثلة الأمان">
+      <span class="iw-review__label">المثال:</span>
+      <a class="iw-chip" href="iwan-settings.html"><span>كل الأجزاء شغالة</span></a>
+      <a class="iw-chip" href="iwan-settings.html?break=corridor"><span>جزء وقع</span></a>
+      <a class="iw-chip" href="iwan-settings.html?iwan=off"><span>إيوان متوقف</span></a>
+    </nav>
+  </div>
+  <!-- @topbar -->
+  <!-- @sidebar:settings -->
+  <main id="main" class="iw-main" tabindex="-1">
+    <div class="iw-page">
+      <header class="iw-ws-head">
+        <div class="iw-ws-head__title">
+          <span class="iw-ws-head__icon"><svg class="iw-icon" aria-hidden="true"><use href="#i-gear"/></svg></span>
+          <div>
+            <h1>إعدادات إيوان</h1>
+            <p class="iw-ws-head__sub">بتتحفظ على المتصفح ده وبتتطبق على طول. ولا إعداد منهم بيغيّر حاجة في بيانات ERPNext.</p>
+          </div>
+        </div>
+      </header>
+
+      <div class="iw-offnote" role="status">
+        <div>
+          <p class="iw-offnote__title">إيوان متوقف على المتصفح ده</p>
+          <p>الأجزاء التفاعلية مش شغالة، والروابط شغالة عادي. في Desk الشكل كمان بيرجع لـERPNext الأصلي.</p>
+        </div>
+        <button class="iw-btn iw-btn--primary" id="iw-turn-on" type="button">تشغيل إيوان</button>
+      </div>
+
+      <div class="iw-settings">
+        <form class="iw-settings__main" id="iw-settings" aria-label="إعدادات إيوان">
+
+          <section class="iw-set" id="set-look" aria-labelledby="set-look-h">
+            <h2 id="set-look-h">المظهر</h2>
+            <div class="iw-set__item" role="radiogroup" aria-labelledby="s-mode-n" aria-describedby="s-mode-d">
+              <div>
+                <p class="iw-set__name" id="s-mode-n">الوضع</p>
+                <p class="iw-set__desc" id="s-mode-d">«تلقائي» بيمشي ورا إعداد جهازك، فاتح بالنهار وغامق بالليل لو جهازك كدا.</p>
+              </div>
+              <div class="iw-seg">
+                <label><input type="radio" name="iw-mode" value="light"><span>فاتح</span></label>
+                <label><input type="radio" name="iw-mode" value="dark"><span>غامق</span></label>
+                <label><input type="radio" name="iw-mode" value="automatic"><span>تلقائي</span></label>
+              </div>
+            </div>
+            <div class="iw-set__item iw-set__item--wide" role="radiogroup" aria-labelledby="s-acc-n" aria-describedby="s-acc-d">
+              <div>
+                <p class="iw-set__name" id="s-acc-n">لون التمييز</p>
+                <p class="iw-set__desc" id="s-acc-d">لون الأزرار الأساسية والصفحة اللي إنت فيها. لو اخترت لون شركتك، إيوان بيعدّل درجته لحد ما الكتابة عليه تبقى مقروءة.</p>
+              </div>
+              <div class="iw-swatches">
+                <label class="iw-swatch"><input type="radio" name="iw-accent" value="lapis"><span class="iw-swatch__dot" style="--dot:#22508F;--dot-dark:#8FB1E3" aria-hidden="true"></span>لازوردي</label>
+                <label class="iw-swatch"><input type="radio" name="iw-accent" value="walnut"><span class="iw-swatch__dot" style="--dot:#6B4628;--dot-dark:#D5B391" aria-hidden="true"></span>جوزي</label>
+                <label class="iw-swatch"><input type="radio" name="iw-accent" value="graphite"><span class="iw-swatch__dot" style="--dot:#323A45;--dot-dark:#C8D0DB" aria-hidden="true"></span>رصاصي</label>
+                <label class="iw-swatch"><input type="radio" name="iw-accent" value="custom"><span class="iw-swatch__dot" data-iw-dot style="--dot:#0B5F96" aria-hidden="true"></span>لون شركتك</label>
+              </div>
+              <label class="iw-color" for="set-custom-color">اختيار لون الشركة<input type="color" id="set-custom-color" data-iw-color value="#0b5f96"></label>
+              <p class="iw-contrast" data-iw-contrast aria-live="polite"></p>
+            </div>
+          </section>
+
+          <section class="iw-set" id="set-read" aria-labelledby="set-read-h">
+            <h2 id="set-read-h">القراءة</h2>
+            <div class="iw-set__item" role="radiogroup" aria-labelledby="s-text-n" aria-describedby="s-text-d">
+              <div>
+                <p class="iw-set__name" id="s-text-n">حجم الكتابة</p>
+                <p class="iw-set__desc" id="s-text-d">الأساس 14px. «كبير» بيخلي الكتابة العادية 16px في كل الشاشات.</p>
+              </div>
+              <div class="iw-seg">
+                <label><input type="radio" name="iw-text" value="md"><span>عادي</span></label>
+                <label><input type="radio" name="iw-text" value="lg"><span>أكبر</span></label>
+                <label><input type="radio" name="iw-text" value="xl"><span>كبير</span></label>
+              </div>
+            </div>
+          </section>
+
+          <section class="iw-set" id="set-nav" aria-labelledby="set-nav-h">
+            <h2 id="set-nav-h">التنقل</h2>
+            <div class="iw-set__item" role="radiogroup" aria-labelledby="s-dock-n" aria-describedby="s-dock-d">
+              <div>
+                <p class="iw-set__name" id="s-dock-n">شكل الـDock</p>
+                <p class="iw-set__desc" id="s-dock-d">«أيقونات بس» بيوفّر مساحة، واسم الوحدة بيظهر لما تقف على الأيقونة.</p>
+              </div>
+              <div class="iw-seg">
+                <label><input type="radio" name="iw-dock" value="labels"><span>أيقونات وأسماء</span></label>
+                <label><input type="radio" name="iw-dock" value="icons"><span>أيقونات بس</span></label>
+              </div>
+            </div>
+            <div class="iw-set__item">
+              <div>
+                <p class="iw-set__name" id="s-recent-n">«آخر ما فتحته»</p>
+                <p class="iw-set__desc" id="s-recent-d">آخر 3 مستندات فتحتها، تحت قائمة الوحدة.</p>
+              </div>
+              <label class="iw-switch">
+                <input type="checkbox" role="switch" name="iw-recent" aria-labelledby="s-recent-n" aria-describedby="s-recent-d">
+                <span class="iw-switch__track" aria-hidden="true"></span>
+                <span class="iw-switch__state" aria-hidden="true"><span class="iw-on">ظاهر</span><span class="iw-off">مخفي</span></span>
+              </label>
+            </div>
+          </section>
+
+          <section class="iw-set" id="set-motion" aria-labelledby="set-motion-h">
+            <h2 id="set-motion-h">الحركة</h2>
+            <div class="iw-set__item" role="radiogroup" aria-labelledby="s-mot-n" aria-describedby="s-mot-d">
+              <div>
+                <p class="iw-set__name" id="s-mot-n">الحركة في الواجهة</p>
+                <p class="iw-set__desc" id="s-mot-d">حركة بسيطة بترد على اللي بتعمله بس: القايمة وهي بتفتح، والوحدة اللي وصلت لها. لو جهازك طالب تقليل الحركة، إيوان بيوقفها لوحده.</p>
+              </div>
+              <div class="iw-seg">
+                <label><input type="radio" name="iw-motion" value="auto"><span>حسب جهازك</span></label>
+                <label><input type="radio" name="iw-motion" value="none"><span>من غير حركة</span></label>
+              </div>
+            </div>
+          </section>
+
+          <section class="iw-set" id="set-safety" aria-labelledby="set-safety-h">
+            <h2 id="set-safety-h">الأمان</h2>
+            <div class="iw-set__item iw-set__item--wide">
+              <div>
+                <p class="iw-set__name" id="s-parts-n">حالة أجزاء إيوان في الصفحة دي</p>
+                <p class="iw-set__desc">كل جزء شغال لوحده. لو جزء وقف، باقي الصفحة وباقي ERPNext بيكمّلوا عادي.</p>
+              </div>
+              <ul class="iw-parts" id="iw-parts" aria-labelledby="s-parts-n"></ul>
+            </div>
+            <div class="iw-set__item">
+              <div>
+                <p class="iw-set__name">إيقاف إيوان على المتصفح ده</p>
+                <p class="iw-set__desc">Desk بيرجع لشكله الأصلي على المتصفح ده بس، والبيانات مش بتتأثر. ترجّعه من الصفحة دي، أو بإضافة <bdi dir="ltr">?iwan=on</bdi> لآخر أي رابط.</p>
+              </div>
+              <div class="iw-set__actions">
+                <button class="iw-btn iw-btn--secondary" id="iw-turn-off" type="button">إيقاف إيوان</button>
+              </div>
+            </div>
+            <div class="iw-set__item">
+              <div>
+                <p class="iw-set__name">الإعدادات الأصلية</p>
+                <p class="iw-set__desc">فاتح، ولازوردي، وكتابة 14px، والـDock بالأسماء، و«آخر ما فتحته» ظاهر.</p>
+              </div>
+              <div class="iw-set__actions">
+                <button class="iw-btn iw-btn--secondary" id="iw-reset" type="button"><svg class="iw-icon" aria-hidden="true"><use href="#i-refresh"/></svg>رجّع الإعدادات الأصلية</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="iw-set" id="set-site" aria-labelledby="set-site-h">
+            <h2 id="set-site-h">إعدادات الموقع</h2>
+            <div class="iw-set__item iw-set__item--wide">
+              <div>
+                <p class="iw-set__desc">دي بتطبق على كل المستخدمين. معروضة هنا للقراءة بس.</p>
+              </div>
+              <dl class="iw-sitecfg">
+                <div><dt>إيوان للموقع كله</dt><dd>شغال</dd></div>
+                <div><dt>لون التمييز الأساسي لكل المستخدمين</dt><dd>لازوردي</dd></div>
+                <div><dt>المستخدم يقدر يغيّر لون التمييز</dt><dd>مسموح</dd></div>
+              </dl>
+              <p class="iw-next__note"><svg class="iw-icon" aria-hidden="true"><use href="#i-lock"/></svg><span>التعديل مش معروض: لم نتحقق من صلاحيتك لتعديل إعدادات الموقع.</span></p>
+            </div>
+          </section>
+        </form>
+
+        <aside class="iw-settings__side" aria-labelledby="preview-h">
+          <h2 id="preview-h">معاينة</h2>
+          <div class="iw-preview" inert>
+            <div class="iw-preview__head">
+              <span class="iw-dock__tile"><svg class="iw-icon" aria-hidden="true"><use href="#m-selling"/></svg></span>
+              <div>
+                <p class="iw-preview__title"><bdi dir="ltr">ACC-SINV-2026-00042</bdi></p>
+                <p class="iw-preview__sub">مؤسسة الندى للتجارة</p>
+              </div>
+            </div>
+            <div class="iw-preview__row">
+              <span class="iw-status" data-tone="danger" data-erp-status="Overdue"><svg class="iw-icon" aria-hidden="true"><use href="#st-clock"/></svg>متأخر</span>
+              <span class="iw-status" data-tone="warn" data-erp-status="Partly Paid"><svg class="iw-icon" aria-hidden="true"><use href="#st-half"/></svg>مدفوع جزئياً</span>
+              <span class="iw-status" data-tone="done" data-erp-status="Paid"><svg class="iw-icon" aria-hidden="true"><use href="#st-check"/></svg>مدفوع</span>
+            </div>
+            <p class="iw-preview__text">ده شكل الكتابة العادية في الجداول والفورمات.</p>
+            <div class="iw-preview__row">
+              <span class="iw-btn iw-btn--primary">زرار أساسي</span>
+              <span class="iw-btn iw-btn--secondary">زرار عادي</span>
+            </div>
+          </div>
+          <p class="iw-set__desc">كل تغيير بيتطبق على الصفحة كلها، مش على المعاينة بس.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+</div>
+<!-- @cmd -->
+<!-- @company -->
+<!-- @js -->
+<script>window.Iwan.settings(); window.Iwan.ready();</script>
+</body>
+</html>

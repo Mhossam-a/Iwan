@@ -252,21 +252,21 @@ ok   workspace-selling  1440 theme=dark custom=0A0F1F                 text=139 m
 ok   workspace-accounting  1440 theme=dark custom=0A0F1F                 text=174 min= 4.66 ring>= 3.32 font=True
 ok   workspace-selling  1440 theme=light open=cmd                     text= 68 min= 6.04 ring>= 6.42 font=True
 ok   workspace-selling  1440 theme=light open=appearance              text=151 min= 5.33 ring>= 6.42 font=True
-ok   workspace-selling  1440 theme=light q=ÓÚÑ                        text=109 min= 5.33 ring>= 6.42 font=True
+ok   workspace-selling  1440 theme=light q=Ø³Ø¹Ø±                        text=109 min= 5.33 ring>= 6.42 font=True
 ok   workspace-selling   390 theme=light open=menu                    text=135 min= 5.33 ring>= 6.42 font=True
-ok   rewaq-settings  1440 theme=light accent=lapis                 text=102 min= 5.33 ring>= 6.42 font=True
-ok   rewaq-settings   390 theme=light accent=lapis                 text= 77 min= 6.54 ring>= 6.42 font=True
-ok   rewaq-settings  1440 theme=light accent=walnut                text=102 min= 5.33 ring>= 6.62 font=True
-ok   rewaq-settings   390 theme=light accent=walnut                text= 77 min= 6.54 ring>= 6.62 font=True
-ok   rewaq-settings  1440 theme=light accent=graphite              text=102 min= 5.33 ring>=  9.1 font=True
-ok   rewaq-settings   390 theme=light accent=graphite              text= 77 min= 6.54 ring>=  9.1 font=True
-ok   rewaq-settings  1440 theme=light text=xl                      text=102 min= 5.33 ring>= 6.42 font=True
+ok   iwan-settings   1440 theme=light accent=lapis                 text=102 min= 5.33 ring>= 6.42 font=True
+ok   iwan-settings    390 theme=light accent=lapis                 text= 77 min= 6.54 ring>= 6.42 font=True
+ok   iwan-settings   1440 theme=light accent=walnut                text=102 min= 5.33 ring>= 6.62 font=True
+ok   iwan-settings    390 theme=light accent=walnut                text= 77 min= 6.54 ring>= 6.62 font=True
+ok   iwan-settings   1440 theme=light accent=graphite              text=102 min= 5.33 ring>=  9.1 font=True
+ok   iwan-settings    390 theme=light accent=graphite              text= 77 min= 6.54 ring>=  9.1 font=True
+ok   iwan-settings   1440 theme=light text=xl                      text=102 min= 5.33 ring>= 6.42 font=True
 ok   workspace-selling  1440 theme=light text=xl                      text=139 min= 5.33 ring>= 6.42 font=True
-ok   rewaq-settings   390 theme=light text=xl                      text= 77 min= 6.54 ring>= 6.42 font=True
+ok   iwan-settings    390 theme=light text=xl                      text= 77 min= 6.54 ring>= 6.42 font=True
 ok   workspace-selling   390 theme=light text=xl                      text=112 min= 6.54 ring>= 6.42 font=True
 ok   workspace-selling  1440 theme=light dock=icons                   text=133 min= 5.33 ring>= 6.42 font=True
-ok   rewaq-settings  1440 theme=light rewaq=off                    text=105 min= 5.33 ring>= 6.42 font=True
-ok   rewaq-settings  1440 theme=light break=corridor               text=102 min= 5.33 ring>= 6.42 font=True
+ok   iwan-settings   1440 theme=light iwan=off                     text=105 min= 5.33 ring>= 6.42 font=True
+ok   iwan-settings   1440 theme=light break=corridor               text=102 min= 5.33 ring>= 6.42 font=True
 ok   workspace-selling  1440 theme=light open=path                    text=148 min= 4.95 ring>= 6.42 font=True
 ok   sales-invoice   1440 theme=light open=path2                   text=131 min= 4.95 ring>= 6.42 font=True
 ok   workspace-stock   390 theme=light open=path                    text=157 min= 4.95 ring>= 6.42 font=True
@@ -276,21 +276,21 @@ ok   sales-invoice   1440 theme=light co=other                     text=122 min=
 ok   sales-invoice    390 theme=light co=other                     text= 86 min= 5.33 ring>= 6.42 font=True
 ok   workspace-selling  1440 theme=dark open=cmd                      text= 68 min= 6.27 ring>= 6.61 font=True
 ok   workspace-selling  1440 theme=dark open=appearance               text=151 min= 6.27 ring>= 6.61 font=True
-ok   workspace-selling  1440 theme=dark q=ÓÚÑ                         text=109 min=  7.2 ring>= 6.61 font=True
+ok   workspace-selling  1440 theme=dark q=Ø³Ø¹Ø±                         text=109 min=  7.2 ring>= 6.61 font=True
 ok   workspace-selling   390 theme=dark open=menu                     text=135 min=  7.2 ring>= 6.61 font=True
-ok   rewaq-settings  1440 theme=dark accent=lapis                  text=102 min=  7.2 ring>= 6.61 font=True
-ok   rewaq-settings   390 theme=dark accent=lapis                  text= 77 min= 7.98 ring>= 6.61 font=True
-ok   rewaq-settings  1440 theme=dark accent=walnut                 text=102 min=  7.2 ring>= 7.74 font=True
-ok   rewaq-settings   390 theme=dark accent=walnut                 text= 77 min=    8 ring>= 7.74 font=True
-ok   rewaq-settings  1440 theme=dark accent=graphite               text=102 min=  7.2 ring>= 8.94 font=True
-ok   rewaq-settings   390 theme=dark accent=graphite               text= 77 min=    8 ring>= 8.94 font=True
-ok   rewaq-settings  1440 theme=dark text=xl                       text=102 min=  7.2 ring>= 6.61 font=True
+ok   iwan-settings   1440 theme=dark accent=lapis                  text=102 min=  7.2 ring>= 6.61 font=True
+ok   iwan-settings    390 theme=dark accent=lapis                  text= 77 min= 7.98 ring>= 6.61 font=True
+ok   iwan-settings   1440 theme=dark accent=walnut                 text=102 min=  7.2 ring>= 7.74 font=True
+ok   iwan-settings    390 theme=dark accent=walnut                 text= 77 min=    8 ring>= 7.74 font=True
+ok   iwan-settings   1440 theme=dark accent=graphite               text=102 min=  7.2 ring>= 8.94 font=True
+ok   iwan-settings    390 theme=dark accent=graphite               text= 77 min=    8 ring>= 8.94 font=True
+ok   iwan-settings   1440 theme=dark text=xl                       text=102 min=  7.2 ring>= 6.61 font=True
 ok   workspace-selling  1440 theme=dark text=xl                       text=139 min=  7.2 ring>= 6.61 font=True
-ok   rewaq-settings   390 theme=dark text=xl                       text= 77 min= 7.98 ring>= 6.61 font=True
+ok   iwan-settings    390 theme=dark text=xl                       text= 77 min= 7.98 ring>= 6.61 font=True
 ok   workspace-selling   390 theme=dark text=xl                       text=112 min= 7.98 ring>= 6.61 font=True
 ok   workspace-selling  1440 theme=dark dock=icons                    text=133 min=  7.2 ring>= 6.61 font=True
-ok   rewaq-settings  1440 theme=dark rewaq=off                     text=105 min=  7.2 ring>= 6.61 font=True
-ok   rewaq-settings  1440 theme=dark break=corridor                text=102 min=  7.2 ring>= 6.61 font=True
+ok   iwan-settings   1440 theme=dark iwan=off                      text=105 min=  7.2 ring>= 6.61 font=True
+ok   iwan-settings   1440 theme=dark break=corridor                text=102 min=  7.2 ring>= 6.61 font=True
 ok   workspace-selling  1440 theme=dark open=path                     text=148 min= 6.04 ring>= 6.61 font=True
 ok   sales-invoice   1440 theme=dark open=path2                    text=131 min= 6.04 ring>= 6.61 font=True
 ok   workspace-stock   390 theme=dark open=path                     text=157 min= 6.04 ring>= 6.61 font=True

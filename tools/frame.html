@@ -6,8 +6,8 @@ var p = new URLSearchParams(location.search), f = document.createElement('iframe
 f.width = p.get('w'); f.height = p.get('h'); f.src = p.get('src');
 document.body.appendChild(f);
 addEventListener('message', function (e) {
-  if (!e.data || !e.data.rwAudit) return;
-  var pre = document.createElement('pre'); pre.id = 'rw-audit'; pre.hidden = true; pre.textContent = e.data.rwAudit;
+  if (!e.data || !e.data.iwAudit) return;
+  var pre = document.createElement('pre'); pre.id = 'iw-audit'; pre.hidden = true; pre.textContent = e.data.iwAudit;
   document.body.appendChild(pre);
 });
 </script></body></html>

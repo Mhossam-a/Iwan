@@ -1,13 +1,13 @@
 /* سلوك مشترك: المظهر، القائمة الجانبية على الموبايل، الانتقال السريع، الإشعار. لا يتصل بأي خادم. */
 (function () {
   'use strict';
-  var R = window.Rewaq, d = document.documentElement, state = R.state;
+  var R = window.Iwan, d = document.documentElement, state = R.state;
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $$(sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); }
   function save() { try { localStorage.setItem(R.KEY, JSON.stringify(state)); } catch (e) { /* التخزين ممنوع: الإعداد يفضل للجلسة دي بس */ } }
 
   /* ---------- إشعار: أي عنصر وهمي بيقول بوضوح إنه ما نفّذش حاجة ---------- */
-  var toast = $('.rw-toast'), timer;
+  var toast = $('.iw-toast'), timer;
   function say(msg) {
     if (!toast) return;
     toast.textContent = msg;
@@ -27,17 +27,17 @@
     say(m.getAttribute('data-mock') || 'مثال تصميم: هذه الشاشة غير مصممة بعد.');
   });
 
-  /* ---------- المظهر والإعدادات: نافذة «المظهر» وصفحة «إعدادات رواق» بيستخدموا نفس الأسماء ----------
+  /* ---------- المظهر والإعدادات: نافذة «المظهر» وصفحة «إعدادات إيوان» بيستخدموا نفس الأسماء ----------
      كل إعداد بيتحفظ في المتصفح ده بس، وبيتطبق على طول. مفيش ولا إعداد بيكتب في ERPNext. */
-  var colorIns = $$('input[data-rw-color]'), dots = $$('[data-rw-dot]'), msgs = $$('[data-rw-contrast]');
-  var CHOICES = { 'rw-mode': ['mode', 'light'], 'rw-accent': ['accent', 'lapis'], 'rw-text': ['text', 'md'], 'rw-dock': ['dock', 'labels'], 'rw-motion': ['motion', 'auto'] };
+  var colorIns = $$('input[data-iw-color]'), dots = $$('[data-iw-dot]'), msgs = $$('[data-iw-contrast]');
+  var CHOICES = { 'iw-mode': ['mode', 'light'], 'iw-accent': ['accent', 'lapis'], 'iw-text': ['text', 'md'], 'iw-dock': ['dock', 'labels'], 'iw-motion': ['motion', 'auto'] };
   function sync() {
     var info = R.apply(state);
     Object.keys(CHOICES).forEach(function (n) {
       var key = CHOICES[n][0], def = CHOICES[n][1];
       $$('input[name="' + n + '"]').forEach(function (i) { i.checked = i.value === (state[key] || def); });
     });
-    $$('input[name="rw-recent"]').forEach(function (i) { i.checked = state.recent !== 'off'; });
+    $$('input[name="iw-recent"]').forEach(function (i) { i.checked = state.recent !== 'off'; });
     if (state.custom) {
       colorIns.forEach(function (c) { c.value = state.custom; });
       dots.forEach(function (x) { x.style.setProperty('--dot', state.custom); x.style.setProperty('--dot-dark', state.custom); });
@@ -53,16 +53,16 @@
   }
   function calm() { return state.motion === 'none' || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
   document.addEventListener('change', function (e) {
-    var t = e.target, isColor = !!(t.hasAttribute && t.hasAttribute('data-rw-color'));
+    var t = e.target, isColor = !!(t.hasAttribute && t.hasAttribute('data-iw-color'));
     if (CHOICES[t.name]) state[CHOICES[t.name][0]] = t.value;
-    else if (t.name === 'rw-recent') state.recent = t.checked ? 'on' : 'off';
+    else if (t.name === 'iw-recent') state.recent = t.checked ? 'on' : 'off';
     else if (!isColor) return;
-    if (t.name === 'rw-accent' && t.value === 'custom' && !state.custom && colorIns[0]) state.custom = colorIns[0].value;
+    if (t.name === 'iw-accent' && t.value === 'custom' && !state.custom && colorIns[0]) state.custom = colorIns[0].value;
     if (isColor) { state.custom = t.value; state.accent = 'custom'; }
     /* الوضع واللون: مزج واحد للصفحة كلها (View Transitions). الباقي بيتطبق على طول */
-    var smooth = (t.name === 'rw-mode' || t.name === 'rw-accent') && document.startViewTransition && !calm();
-    d.setAttribute('data-rw-switching', '');
-    function done() { setTimeout(function () { d.removeAttribute('data-rw-switching'); }, 60); }
+    var smooth = (t.name === 'iw-mode' || t.name === 'iw-accent') && document.startViewTransition && !calm();
+    d.setAttribute('data-iw-switching', '');
+    function done() { setTimeout(function () { d.removeAttribute('data-iw-switching'); }, 60); }
     setTimeout(done, 600); /* احتياطي: مايفضلش الإيقاف شغال لو المتصفح ماكمّلش المزج */
     if (smooth) document.startViewTransition(sync).finished.then(done, done);
     else { sync(); done(); }
@@ -92,9 +92,9 @@
   }
 
   /* ---------- القائمة الجانبية كدرج على الشاشات الصغيرة ---------- */
-  var side = $('#sidebar'), menuBtn = $('#menu-btn'), scrim = $('.rw-scrim'), closeBtn = $('#drawer-close');
+  var side = $('#sidebar'), menuBtn = $('#menu-btn'), scrim = $('.iw-scrim'), closeBtn = $('#drawer-close');
   var narrow = window.matchMedia('(max-width: 1023.98px)');
-  var outside = [$('.rw-topbar'), $('#main'), $('.rw-review')];
+  var outside = [$('.iw-topbar'), $('#main'), $('.iw-review')];
   function setInert(v) { outside.forEach(function (el) { if (el) el.inert = v; }); }
   function openDrawer() {
     side.classList.add('is-open'); scrim.hidden = false; menuBtn.setAttribute('aria-expanded', 'true'); setInert(true);
@@ -114,7 +114,7 @@
 
   /* ---------- الانتقال السريع إلى أي DocType أو مستند ---------- */
   var dlg = $('#cmd'), q = $('#cmd-q'), empty = $('#cmd-empty'), opener = $('#cmd-open');
-  var items = dlg ? $$('.rw-cmd__item', dlg) : [];
+  var items = dlg ? $$('.iw-cmd__item', dlg) : [];
   /* بحث عربي متسامح: يتجاهل التشكيل والتطويل، ويوحّد الهمزات والتاء المربوطة والألف المقصورة */
   function norm(s) {
     return (s || '').toLowerCase()
@@ -130,7 +130,7 @@
       a.parentElement.hidden = !hit;
       if (hit) n++;
     });
-    $$('.rw-cmd__group', dlg).forEach(function (g) { g.hidden = !g.querySelector('li:not([hidden])'); });
+    $$('.iw-cmd__group', dlg).forEach(function (g) { g.hidden = !g.querySelector('li:not([hidden])'); });
     empty.hidden = n > 0;
   }
   function openCmd() { if (!dlg || dlg.open) return; q.value = ''; filter(); dlg.showModal(); q.focus(); }
@@ -168,10 +168,10 @@
   /* ---------- الأمان: كل جزء في الثيم بيشتغل لوحده ----------
      أي جزء بيفشل بيقف هو بس، وبيكتب تحذير في الكونسول، وباقي الصفحة (وباقي ERPNext) بيكمّل عادي.
      كل جزء بيبني اللي محتاجه الأول، وبعدين يركّبه مرة واحدة، فمفيش حاجة بتفضل نص متركبة لو حصل خطأ.
-     ومفتاح الإيقاف (?rewaq=off أو rewaq-off=1 في التخزين) بيوقّف كل الأجزاء من غير ما حاجة تتكسر. */
-  var OFF = P.get('rewaq') === 'off';
-  try { OFF = OFF || localStorage.getItem('rewaq-off') === '1'; } catch (e) { /* التخزين ممنوع: نكمّل */ }
-  if (OFF) d.setAttribute('data-rw-off', '');
+     ومفتاح الإيقاف (?iwan=off أو iwan-off=1 في التخزين) بيوقّف كل الأجزاء من غير ما حاجة تتكسر. */
+  var OFF = P.get('iwan') === 'off';
+  try { OFF = OFF || localStorage.getItem('iwan-off') === '1'; } catch (e) { /* التخزين ممنوع: نكمّل */ }
+  if (OFF) d.setAttribute('data-iw-off', '');
   R.parts = {};
   R.part = function (name, fn) {
     if (OFF) { R.parts[name] = 'off'; return; }
@@ -181,8 +181,8 @@
     } catch (e) {
       R.parts[name] = 'failed';
       /* علامة على الصفحة: الدعم الفني يعرف أنهي جزء وقف من غير ما يفتح الكونسول */
-      d.setAttribute('data-rw-failed', ((d.getAttribute('data-rw-failed') || '') + ' ' + name).trim());
-      try { console.warn('[rewaq] الجزء «' + name + '» اتوقف، وباقي الصفحة شغالة عادي.', e); } catch (x) { /* مفيش كونسول */ }
+      d.setAttribute('data-iw-failed', ((d.getAttribute('data-iw-failed') || '') + ' ' + name).trim());
+      try { console.warn('[iwan] الجزء «' + name + '» اتوقف، وباقي الصفحة شغالة عادي.', e); } catch (x) { /* مفيش كونسول */ }
     }
   };
 
@@ -196,20 +196,20 @@
     function write() {
       var css = ok.map(function (c) {
         var n = cssStr(c.name);
-        var body = '{--rw-logo:url(' + cssStr(c.company_logo) + ');--rw-logo-bg:#fff;--rw-logo-icon:hidden;' +
-          '--rw-logo-ring:0 0 0 1px var(--rw-line-strong);--rw-logo-pad:3px;--rw-logo-display:block;--rw-logo-ratio:' + (c.ratio || 1) + '}';
-        return ':root[data-rw-company=' + n + '] .rw-brand__mark,' +
-          ':root[data-rw-company=' + n + '] #company-indicator-badge .ci-avatar,' +
-          ':root[data-rw-company=' + n + '] .ci-company-banner:not(.ci-mismatch),' +
+        var body = '{--iw-logo:url(' + cssStr(c.company_logo) + ');--iw-logo-bg:#fff;--iw-logo-icon:hidden;' +
+          '--iw-logo-ring:0 0 0 1px var(--iw-line-strong);--iw-logo-pad:3px;--iw-logo-display:block;--iw-logo-ratio:' + (c.ratio || 1) + '}';
+        return ':root[data-iw-company=' + n + '] .iw-brand__mark,' +
+          ':root[data-iw-company=' + n + '] #company-indicator-badge .ci-avatar,' +
+          ':root[data-iw-company=' + n + '] .ci-company-banner:not(.ci-mismatch),' +
           ':root .ci-company-banner.ci-mismatch[data-key^=' + cssStr(c.name + '|') + ']' + body + '\n' +
           /* :has في قاعدة لوحدها: المتصفح اللي مايعرفوش بيتجاهل القاعدة دي بس */
           ':root .ci-row:has(> .ci-row-name[title=' + n + '])' + body;
       }).join('\n');
-      var st = document.getElementById('rw-co-logos');
-      if (!st) { st = document.createElement('style'); st.id = 'rw-co-logos'; document.head.appendChild(st); }
+      var st = document.getElementById('iw-co-logos');
+      if (!st) { st = document.createElement('style'); st.id = 'iw-co-logos'; document.head.appendChild(st); }
       st.textContent = css;
-      if (ok.length) d.setAttribute('data-rw-logos', ''); else d.removeAttribute('data-rw-logos');
-      try { localStorage.setItem('rewaq-co-logos', JSON.stringify({ css: css, any: ok.length > 0 })); } catch (e) { /* مش مشكلة */ }
+      if (ok.length) d.setAttribute('data-iw-logos', ''); else d.removeAttribute('data-iw-logos');
+      try { localStorage.setItem('iwan-co-logos', JSON.stringify({ css: css, any: ok.length > 0 })); } catch (e) { /* مش مشكلة */ }
     }
     function done() { if (--left <= 0) write(); }
     if (!left) { write(); return; }
@@ -225,7 +225,7 @@
     });
   };
   R.part('logos', function () {
-    var coData = $('#rw-companies');
+    var coData = $('#iw-companies');
     if (!coData) return false;
     R.companyLogos(JSON.parse(coData.textContent));
   });
@@ -233,20 +233,20 @@
 
   /* ---------- «الممر»: قوايم «انتقل إلى» من شريط المسار ----------
      تغيّر الوحدة أو القائمة من أي شاشة بضغطتين، من غير ما ترجع لشاشة التطبيقات.
-     في Desk: البيانات من v16 نفسه (الـDock وقائمة الوحدة)، لازم يتأكد مصدرها. هنا من #rw-modules.
+     في Desk: البيانات من v16 نفسه (الـDock وقائمة الوحدة)، لازم يتأكد مصدرها. هنا من #iw-modules.
      ده تحسين فوق روابط عادية: لو الجزء ده ماشتغلش، المسار والـDock بيفضلوا روابط شغالة. */
   R.part('corridor', function () {
-    if (P.get('nohost') === 'path') { var gone = $('.rw-path'); if (gone) gone.remove(); } /* تجربة: Frappe غيّر شكل الصفحة */
-    var bar = $('.rw-path'), src = $('#rw-modules');
+    if (P.get('nohost') === 'path') { var gone = $('.iw-path'); if (gone) gone.remove(); } /* تجربة: Frappe غيّر شكل الصفحة */
+    var bar = $('.iw-path'), src = $('#iw-modules');
     if (!bar || !src || !('popover' in HTMLElement.prototype)) return false;
     var data = JSON.parse(src.textContent), built = [];
     function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text) x.textContent = text; return x; }
-    function svg(name) { var x = el('span'); x.innerHTML = '<svg class="rw-icon" aria-hidden="true"><use href="#' + name + '"/></svg>'; return x.firstChild; }
+    function svg(name) { var x = el('span'); x.innerHTML = '<svg class="iw-icon" aria-hidden="true"><use href="#' + name + '"/></svg>'; return x.firstChild; }
     $$('[data-menu]', bar).forEach(function (li) {
       var kind = li.getAttribute('data-menu'), list = data[kind];
       if (!list || !list.length) return;
-      var id = 'rw-menu-' + kind, labelId = id + '-h';
-      var btn = el('button', 'rw-path__more');
+      var id = 'iw-menu-' + kind, labelId = id + '-h';
+      var btn = el('button', 'iw-path__more');
       btn.type = 'button';
       btn.setAttribute('popovertarget', id);
       btn.setAttribute('aria-haspopup', 'menu');
@@ -254,30 +254,30 @@
       btn.setAttribute('aria-controls', id);
       btn.setAttribute('aria-label', kind === 'modules' ? 'انتقل إلى وحدة تانية' : 'قوائم تانية في ' + data.current);
       btn.appendChild(svg('i-chevron'));
-      var menu = el('div', 'rw-menu');
+      var menu = el('div', 'iw-menu');
       menu.id = id;
       menu.setAttribute('popover', '');
-      var head = el('p', 'rw-menu__label', kind === 'modules' ? 'انتقل إلى' : 'في ' + data.current);
+      var head = el('p', 'iw-menu__label', kind === 'modules' ? 'انتقل إلى' : 'في ' + data.current);
       head.id = labelId;
       var ul = el('ul');
       ul.setAttribute('role', 'menu');
       ul.setAttribute('aria-labelledby', labelId);
       list.forEach(function (it) {
         var row = el('li'); row.setAttribute('role', 'none');
-        var a = el('a', 'rw-menu__item');
+        var a = el('a', 'iw-menu__item');
         a.setAttribute('role', 'menuitem');
         a.tabIndex = -1;
         if (it.href) a.href = it.href; else { a.href = '#'; a.setAttribute('data-mock', 'مثال تصميم: هذه القائمة غير مصممة بعد.'); }
         if (it.icon) a.appendChild(svg(it.icon));
         a.appendChild(el('span', '', it.label));
-        if (it.current) { a.setAttribute('aria-current', 'true'); a.appendChild(el('span', 'rw-menu__meta', 'أنت هنا')); }
-        else if (it.report) a.appendChild(el('span', 'rw-menu__meta', 'تقرير'));
+        if (it.current) { a.setAttribute('aria-current', 'true'); a.appendChild(el('span', 'iw-menu__meta', 'أنت هنا')); }
+        else if (it.report) a.appendChild(el('span', 'iw-menu__meta', 'تقرير'));
         row.appendChild(a); ul.appendChild(row);
       });
       if (kind === 'modules') {
-        var sep = el('li', 'rw-menu__sep'); sep.setAttribute('role', 'separator'); ul.appendChild(sep);
+        var sep = el('li', 'iw-menu__sep'); sep.setAttribute('role', 'separator'); ul.appendChild(sep);
         var row = el('li'); row.setAttribute('role', 'none');
-        var more = el('a', 'rw-menu__item');
+        var more = el('a', 'iw-menu__item');
         more.setAttribute('role', 'menuitem'); more.tabIndex = -1; more.href = '#';
         more.setAttribute('data-mock', 'مثال تصميم: شاشة التطبيقات (الموارد البشرية، CRM) غير مصممة بعد.');
         more.appendChild(svg('i-apps')); more.appendChild(el('span', '', 'كل التطبيقات'));
@@ -322,7 +322,7 @@
       });
       addEventListener('resize', function () { if (b.menu.matches(':popover-open')) placeMenu(); });
     });
-    if (built.length) d.setAttribute('data-rw-corridor', '');
+    if (built.length) d.setAttribute('data-iw-corridor', '');
     return built.length > 0;
   });
 
@@ -424,7 +424,7 @@
     });
     setDemo(demo);
 
-    var input = $('#ws-q'), count = $('#ws-count'), empty = $('#ws-empty'), dir = $('.rw-dir');
+    var input = $('#ws-q'), count = $('#ws-count'), empty = $('#ws-empty'), dir = $('.iw-dir');
     if (!input) return;
     var items = $$('[data-filter-item]'), groups = $$('[data-filter-group]');
     items.forEach(function (li) { li._label = li.querySelector('[data-label]'); li._text = li._label.textContent; });
@@ -437,11 +437,11 @@
         if (hit) n++;
         var at = raw ? li._text.toLowerCase().indexOf(raw.toLowerCase()) : -1;
         li._label.innerHTML = at > -1
-          ? esc(li._text.slice(0, at)) + '<mark class="rw-hl">' + esc(li._text.slice(at, at + raw.length)) + '</mark>' + esc(li._text.slice(at + raw.length))
+          ? esc(li._text.slice(0, at)) + '<mark class="iw-hl">' + esc(li._text.slice(at, at + raw.length)) + '</mark>' + esc(li._text.slice(at + raw.length))
           : esc(li._text);
       });
       groups.forEach(function (g) { g.hidden = !g.querySelector('[data-filter-item]:not([hidden])'); });
-      if (dir) dir.closest('.rw-ws-section').hidden = !dir.querySelector('[data-filter-item]:not([hidden])');
+      if (dir) dir.closest('.iw-ws-section').hidden = !dir.querySelector('[data-filter-item]:not([hidden])');
       empty.hidden = n > 0;
       count.textContent = raw ? (n ? 'النتائج: ' + n : 'لا توجد نتائج') : '';
     }
@@ -451,53 +451,53 @@
   }
 
 
-  /* ---------- صفحة «إعدادات رواق» ---------- */
+  /* ---------- صفحة «إعدادات إيوان» ---------- */
   R.settings = function () {
     R.part('settings', function () {
-      var form = $('#rw-settings');
+      var form = $('#iw-settings');
       if (!form) return false;
       form.addEventListener('submit', function (e) { e.preventDefault(); });
-      var reset = $('#rw-reset');
+      var reset = $('#iw-reset');
       if (reset) reset.addEventListener('click', function () {
         ['mode', 'accent', 'custom', 'text', 'dock', 'recent', 'motion'].forEach(function (k) { delete state[k]; });
         sync(); save();
         say('رجعت الإعدادات الأصلية: فاتح، ولازوردي، وكتابة 14px، والـDock بالأسماء.');
       });
-      var offBtn = $('#rw-turn-off');
+      var offBtn = $('#iw-turn-off');
       if (offBtn) offBtn.addEventListener('click', function () {
-        try { localStorage.setItem('rewaq-off', '1'); } catch (e) { say('المتصفح مانع الحفظ. استخدم ?rewaq=off في آخر الرابط.'); return; }
+        try { localStorage.setItem('iwan-off', '1'); } catch (e) { say('المتصفح مانع الحفظ. استخدم ?iwan=off في آخر الرابط.'); return; }
         location.reload();
       });
     });
   };
-  /* حالة كل جزء: بتظهر حتى لو رواق متوقف، علشان الدعم الفني يشوفها من غير كونسول */
+  /* حالة كل جزء: بتظهر حتى لو إيوان متوقف، علشان الدعم الفني يشوفها من غير كونسول */
   var PART_NAMES = { logos: 'شعارات الشركات', corridor: 'قوايم «انتقل إلى» في المسار', workspace: 'أمثلة مساحة العمل', settings: 'صفحة الإعدادات' };
   var PART_STATE = { ok: ['done', 'st-check', 'شغال'], failed: ['danger', 'st-ban', 'وقف'], skipped: ['neutral', 'st-draft', 'اتخطّى'], off: ['neutral', 'st-draft', 'متوقف'] };
   function renderParts(list) {
     list.innerHTML = Object.keys(R.parts).map(function (k) {
       var s = PART_STATE[R.parts[k]] || PART_STATE.skipped;
-      return '<li><span>' + (PART_NAMES[k] || k) + '</span><span class="rw-status" data-tone="' + s[0] + '"><svg class="rw-icon" aria-hidden="true"><use href="#' + s[1] + '"/></svg><span class="rw-vh">الحالة: </span>' + s[2] + '</span></li>';
+      return '<li><span>' + (PART_NAMES[k] || k) + '</span><span class="iw-status" data-tone="' + s[0] + '"><svg class="iw-icon" aria-hidden="true"><use href="#' + s[1] + '"/></svg><span class="iw-vh">الحالة: </span>' + s[2] + '</span></li>';
     }).join('');
   }
 
   R.ready = function () {
-    var list = $('#rw-parts');
+    var list = $('#iw-parts');
     if (list) renderParts(list);
-    /* تشغيل رواق تاني: شغال حتى لو كل الأجزاء متوقفة */
-    var on = $('#rw-turn-on');
-    if (on) on.addEventListener('click', function () { location.href = location.pathname + '?rewaq=on'; });
+    /* تشغيل إيوان تاني: شغال حتى لو كل الأجزاء متوقفة */
+    var on = $('#iw-turn-on');
+    if (on) on.addEventListener('click', function () { location.href = location.pathname + '?iwan=on'; });
     /* أمثلة صفحة الإعدادات في شريط المراجعة: روابط، والمختار عليه aria-current */
-    var ex = P.get('break') ? 'break=' + P.get('break') : (OFF ? 'rewaq=off' : '');
-    $$('.rw-review a.rw-chip').forEach(function (a) { if ((a.getAttribute('href').split('?')[1] || '') === ex) a.setAttribute('aria-current', 'page'); });
+    var ex = P.get('break') ? 'break=' + P.get('break') : (OFF ? 'iwan=off' : '');
+    $$('.iw-review a.iw-chip').forEach(function (a) { if ((a.getAttribute('href').split('?')[1] || '') === ex) a.setAttribute('aria-current', 'page'); });
     if (P.get('open') === 'cmd') openCmd();
     if (P.get('open') === 'appearance' && pop && pop.showPopover) pop.showPopover();
     if (P.get('open') === 'company' && R.openCompany) R.openCompany();
     if (P.get('open') === 'menu' && narrow.matches) openDrawer();
-    var pm = { path: '#rw-menu-modules', path2: '#rw-menu-links' }[P.get('open')];
+    var pm = { path: '#iw-menu-modules', path2: '#iw-menu-links' }[P.get('open')];
     if (pm && $(pm)) $(pm).showPopover();
     if (P.get('focus')) { var f = $(P.get('focus')); if (f) f.focus(); }
     /* الفحص بيقيس الألوان النهائية: الانتقالات بتقف الأول، علشان مايقيسش زرار وهو بيتلوّن */
-    if (P.has('audit')) (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { d.setAttribute('data-rw-audit', ''); audit(); });
+    if (P.has('audit')) (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { d.setAttribute('data-iw-audit', ''); audit(); });
   };
 
   function parse(c) {
@@ -527,7 +527,7 @@
       var t = w.currentNode, el = t.parentElement;
       if (!t.nodeValue.trim() || !el || seen.has(el)) continue;
       seen.add(el);
-      if (el.closest('.rw-vh, script, style, [hidden], .rw-toast, option')) continue;
+      if (el.closest('.iw-vh, script, style, [hidden], .iw-toast, option')) continue;
       var r = el.getBoundingClientRect();
       if (r.width < 2 || r.height < 2) continue;
       var cs = getComputedStyle(el);
@@ -540,21 +540,21 @@
       if (ratio < min) min = ratio;
       if (ratio < need) fails.push(ratio.toFixed(2) + ' < ' + need + ' | ' + (el.className || el.tagName) + ' | ' + t.nodeValue.trim().slice(0, 40));
     }
-    var css = getComputedStyle(d), focus = R.rgb(css.getPropertyValue('--rw-focus').trim());
+    var css = getComputedStyle(d), focus = R.rgb(css.getPropertyValue('--iw-focus').trim());
     var ring = {};
-    ['--rw-canvas', '--rw-surface', '--rw-sunken', '--rw-accent-soft', '--rw-overlay'].forEach(function (v) {
+    ['--iw-canvas', '--iw-surface', '--iw-sunken', '--iw-accent-soft', '--iw-overlay'].forEach(function (v) {
       ring[v] = +R.ratio(focus, R.rgb(css.getPropertyValue(v).trim())).toFixed(2);
     });
     var pre = document.createElement('pre');
-    pre.id = 'rw-audit';
+    pre.id = 'iw-audit';
     pre.hidden = true;
     pre.textContent = JSON.stringify({
-      page: document.title, theme: d.getAttribute('data-theme'), accent: d.getAttribute('data-rw-accent'),
+      page: document.title, theme: d.getAttribute('data-theme'), accent: d.getAttribute('data-iw-accent'),
       width: innerWidth, checked: n, minRatio: +min.toFixed(2), failures: fails, focusRing: ring,
       fontLoaded: document.fonts ? document.fonts.check('14px "IBM Plex Sans Arabic"') : null
     });
     document.body.appendChild(pre);
     /* داخل إطار المعاينة (مقاس 390): نبعت النتيجة للصفحة الأم */
-    if (window.parent !== window) window.parent.postMessage({ rwAudit: pre.textContent }, '*');
+    if (window.parent !== window) window.parent.postMessage({ iwAudit: pre.textContent }, '*');
   }
 })();

@@ -16,7 +16,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "screenshots"
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
-PROFILE = Path(tempfile.gettempdir()) / "rewaq-chrome-profile"
+PROFILE = Path(tempfile.gettempdir()) / "iwan-chrome-profile"
 
 
 def url(page, **params):
@@ -94,14 +94,14 @@ SHOTS = [
     ("corridor-1440-light", "workspace-selling", 1440, 900, 1, dict(theme="light", open="path")),
     ("corridor-1440-dark", "sales-invoice", 1440, 900, 1, dict(theme="dark", open="path2")),
     ("corridor-390-light", "workspace-stock", 390, 844, 2, dict(theme="light", open="path")),
-    # إعدادات رواق
-    ("settings-1440-light", "rewaq-settings", 1440, 900, 1, dict(theme="light")),
-    ("settings-1440-dark", "rewaq-settings", 1440, 900, 1, dict(theme="dark")),
-    ("settings-390-light", "rewaq-settings", 390, 844, 2, dict(theme="light")),
-    ("settings-390-dark", "rewaq-settings", 390, 844, 2, dict(theme="dark")),
-    ("settings-390-text-xl", "rewaq-settings", 390, 844, 2, dict(theme="light", text="xl")),
-    ("settings-broken-1440-light", "rewaq-settings", 1440, 900, 1, dict(theme="light", **{"break": "corridor"})),
-    ("settings-off-1440-light", "rewaq-settings", 1440, 900, 1, dict(theme="light", rewaq="off")),
+    # إعدادات إيوان
+    ("settings-1440-light", "iwan-settings", 1440, 900, 1, dict(theme="light")),
+    ("settings-1440-dark", "iwan-settings", 1440, 900, 1, dict(theme="dark")),
+    ("settings-390-light", "iwan-settings", 390, 844, 2, dict(theme="light")),
+    ("settings-390-dark", "iwan-settings", 390, 844, 2, dict(theme="dark")),
+    ("settings-390-text-xl", "iwan-settings", 390, 844, 2, dict(theme="light", text="xl")),
+    ("settings-broken-1440-light", "iwan-settings", 1440, 900, 1, dict(theme="light", **{"break": "corridor"})),
+    ("settings-off-1440-light", "iwan-settings", 1440, 900, 1, dict(theme="light", iwan="off")),
     ("dock-icons-1440-light", "workspace-selling", 1440, 900, 1, dict(theme="light", dock="icons")),
     ("workspace-1440-text-xl", "workspace-selling", 1440, 900, 1, dict(theme="light", text="xl")),
     # مساحة المشاريع
@@ -142,7 +142,7 @@ SHOTS = [
     ("workspace-1440-light-walnut", "workspace-selling", 1440, 2000, 1, dict(theme="light", accent="walnut")),
     ("workspace-1440-dark-graphite", "workspace-selling", 1440, 2000, 1, dict(theme="dark", accent="graphite")),
     ("invoice-1440-light-custom-pale", "sales-invoice", 1440, 2000, 1, dict(theme="light", custom="7FC4F0")),
-    # شارة ومبدّل Company Indicator بشكل رواق
+    # شارة ومبدّل Company Indicator بشكل إيوان
     ("company-1440-light", "workspace-accounting", 1440, 900, 1, dict(theme="light", open="company")),
     ("company-1440-dark", "workspace-accounting", 1440, 900, 1, dict(theme="dark", open="company")),
     ("company-390-light", "workspace-accounting", 390, 844, 2, dict(theme="light", open="company")),
@@ -170,13 +170,13 @@ for theme in ("light", "dark"):
     AUDITS.append(("workspace-selling", 390, dict(theme=theme, open="menu", audit=1)))
     for accent in ("lapis", "walnut", "graphite"):
         for width in (1440, 390):
-            AUDITS.append(("rewaq-settings", width, dict(theme=theme, accent=accent, audit=1)))
+            AUDITS.append(("iwan-settings", width, dict(theme=theme, accent=accent, audit=1)))
     for width in (1440, 390):
-        AUDITS.append(("rewaq-settings", width, dict(theme=theme, text="xl", audit=1)))
+        AUDITS.append(("iwan-settings", width, dict(theme=theme, text="xl", audit=1)))
         AUDITS.append(("workspace-selling", width, dict(theme=theme, text="xl", audit=1)))
     AUDITS.append(("workspace-selling", 1440, dict(theme=theme, dock="icons", audit=1)))
-    AUDITS.append(("rewaq-settings", 1440, dict(theme=theme, rewaq="off", audit=1)))
-    AUDITS.append(("rewaq-settings", 1440, dict(theme=theme, audit=1, **{"break": "corridor"})))
+    AUDITS.append(("iwan-settings", 1440, dict(theme=theme, iwan="off", audit=1)))
+    AUDITS.append(("iwan-settings", 1440, dict(theme=theme, audit=1, **{"break": "corridor"})))
     AUDITS.append(("workspace-selling", 1440, dict(theme=theme, open="path", audit=1)))
     AUDITS.append(("sales-invoice", 1440, dict(theme=theme, open="path2", audit=1)))
     AUDITS.append(("workspace-stock", 390, dict(theme=theme, open="path", audit=1)))
@@ -191,7 +191,7 @@ def audit():
     for page, width, params in AUDITS:
         win, u = target(page, width, 1000, **params)
         r = chrome(f"--window-size={win},1000", "--dump-dom", u)
-        m = re.search(r'<pre id="rw-audit" hidden="">(.*?)</pre>', r.stdout, re.S)
+        m = re.search(r'<pre id="iw-audit" hidden="">(.*?)</pre>', r.stdout, re.S)
         if not m:
             print("NO AUDIT", page, width, params)
             continue
