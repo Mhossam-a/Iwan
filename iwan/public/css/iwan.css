@@ -1,0 +1,18 @@
+/* Iwan 0.0.1: first safe step on a real Desk.
+   It only changes CSS variables that Desk already uses; it does not restyle
+   Desk elements, so it cannot hide or move anything.
+
+   Off switch: ?iwan=off in any Desk URL (remembered in this browser),
+   ?iwan=on to turn it back. iwan.js sets data-iwan-off on <html>, and every
+   rule below is written under html:not([data-iwan-off]).
+
+   Dark mode is left as Desk draws it on purpose: --primary in v16 dark has a
+   known bug (frappe/frappe#48467), so changing it before we inspect a v16
+   test site could make text unreadable. */
+
+html:not([data-iwan-off]):not([data-theme="dark"]) {
+	/* Lapis accent instead of near-black: white on #22508F is 8.0:1. */
+	--primary: #22508f;
+	--primary-color: #22508f;
+	--btn-primary: #22508f;
+}

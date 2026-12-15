@@ -1,70 +1,30 @@
 # إيوان | Iwan
 
-ثيم مقترح لواجهة ERPNext Desk v16: عربي من اليمين للشمال، فاتح وغامق، وألوان بتتغير.
+ثيم هادي للعين لواجهة ERPNext Desk v16، عربي من الأول.
 
-> **نموذج تصميم ببيانات وهمية.** مش تطبيق Frappe لسه، ومش متوصل بأي نظام. تطبيق الثيم الحقيقي هيتبني بعد ما نفحص Desk v16 على بيئة اختبار.
+A calm, Arabic-first Desk theme for ERPNext v16.
 
-![مساحة «المبيعات» وقايمة «انتقل إلى» مفتوحة](screenshots/corridor-1440-light.png)
+## الحالة دلوقتي / Status
 
-## إزاي تشوفه
+**النسخة 0.0.1: أول خطوة آمنة على موقع حقيقي.** بتغيّر لون التمييز في الوضع الفاتح بس (لازوردي بدل الأسود)، عن طريق متغيرات CSS اللي Desk بيستخدمها أصلًا. مفيش DocTypes، ولا أحداث على المستندات، ولا مهام مجدولة، فمش بتقرا ولا بتكتب أي بيانات.
 
-GitHub مش بيعرض صفحات HTML. نزّل المشروع (Code ← Download ZIP) وافتح أي ملف من دول في المتصفح. كل ملف شغال لوحده:
+التصميم الكامل (الـDock بأسماء، وقايمة «انتقل إلى»، والإعدادات، والحالات) لسه نموذج في [`design/`](design/README.md). هيدخل التطبيق خطوة خطوة بعد ما نفحص شكل صفحات Desk على موقع اختبار v16.
 
-| الملف | الشاشة |
-|---|---|
-| `sales-invoice.html` | فاتورة مبيعات: الحالة، و«الخطوة التالية»، و4 أمثلة (متأخرة، صلاحية غير معروفة، مكتملة، بيانات غير متوفرة) |
-| `workspace-selling.html` | مساحة عمل المبيعات |
-| `workspace-accounting.html` | مساحة عمل الحسابات |
-| `workspace-buying.html` | مساحة عمل المشتريات |
-| `workspace-stock.html` | مساحة عمل المخزون |
-| `workspace-assets.html` | مساحة عمل الأصول |
-| `workspace-projects.html` | مساحة عمل المشاريع |
-| `iwan-settings.html` | إعدادات إيوان: الوضع، واللون، وحجم الكتابة، وشكل الـDock، والحركة، وحالة أجزاء إيوان وزرار إيقافه |
+Version 0.0.1 only recolours the light-mode accent through Desk's own CSS variables. The full design is a static mock in [`design/`](design/README.md).
 
-الشريط الغامق فوق في كل صفحة بيبدّل بين أمثلة البيانات. وزرار «المظهر» بيغيّر الوضع ولون التمييز.
+## التثبيت / Install
 
-## اللي فيه
+**على موقع اختبار الأول، مش على موقع الشغل.**
 
-- **إعدادات إيوان:** كل إعداد بيتطبق على طول وبيتحفظ في المتصفح، ومفيش ولا إعداد بيكتب في ERPNext.
-- **أيقونات الوحدات:** طقم واحد، وبلاطة بشكل القوس للوحدة اللي إنت فيها.
-- **حركة بسيطة:** بترد على اللي بتعمله بس (فتح قايمة، الوحدة اللي وصلت لها)، وتتقفل من الإعدادات.
-- **«الممر»:** الوحدات بأساميها في الـDock، وقائمة الوحدة، و«آخر ما فتحته»، وشريط مسار في كل صفحة جنب كل جزء فيه قايمة «انتقل إلى».
-- **حالات المستندات بالاسم والشكل، مش باللون بس.**
-- **أكتر من شركة:** شعار لكل شركة، وجلد لتطبيق [Company Indicator](https://github.com/Mhossam-a/Company-indicator).
-- **طبقة أمان:** كل جزء JS شغال لوحده، ولو وقع بيقف هو بس. ومفتاح إيقاف `?iwan=off`.
-- **مراجعة:** تباين النص 4.5:1 على الأقل في الفاتح والغامق (300 تشغيلة، صفر أخطاء)، والتركيز بالكيبورد، ومقاسات 390 و1440.
+Frappe Cloud: Bench Group ‹ Apps ‹ Add App ‹ GitHub ‹ `Mhossam-a/Iwan`، الفرع `main` ‹ Deploy، وبعدين Site ‹ Apps ‹ Install App ‹ Iwan.
 
-التفاصيل كلها، والاختلافات وأسبابها، وقايمة التجربة على بيئة الاختبار في [DESIGN-NOTES.md](DESIGN-NOTES.md).
-
-## صور
-
-| فاتح | غامق |
-|---|---|
-| ![فاتورة مبيعات، فاتح](screenshots/invoice-1440-light.png) | ![فاتورة مبيعات، غامق](screenshots/invoice-1440-dark.png) |
-| ![المخزون، فاتح](screenshots/stock-1440-light.png) | ![قايمة القوائم في الفاتورة، غامق](screenshots/corridor-1440-dark.png) |
-| ![إعدادات إيوان، فاتح](screenshots/settings-1440-light.png) | ![إعدادات إيوان، غامق](screenshots/settings-1440-dark.png) |
-
-على الموبايل:
-
-![قايمة «انتقل إلى» على الموبايل](screenshots/corridor-390-light.png)
-
-كل الصور في [`screenshots/`](screenshots/)، والمقارنات فاتح وغامق جنب بعض في [`screenshots/compare/`](screenshots/compare/).
-
-## الملفات
-
-| | |
-|---|---|
-| `src/` | المصدر: التوكنز والمكونات (`iwan.css`)، والسلوك (`iwan.js`)، وسكربت ما قبل الرسم (`boot.js`)، والصفحات |
-| `tools/build.py` | بيبني الصفحات من `src/` في ملفات مستقلة |
-| `tools/shots.py` | بيصوّر الصفحات وبيفحص التباين في Chrome |
-| `iwan-tokens.css` | التوكنز والمكونات في ملف واحد |
-| `iwan-company-indicator.css` | جلد Company Indicator |
-| `iwan-frappe-fixes.css` | إصلاحات لمشاكل معروفة في Frappe v16، **متوقفة لحد ما تتجرب** |
-| `later/` | الموجز الصباحي، متأجل |
-
-إعادة البناء والفحص (Python 3 وGoogle Chrome):
-
-```powershell
-python tools/build.py
-python tools/shots.py audit
+```bash
+bench get-app https://github.com/Mhossam-a/Iwan --branch main
+bench --site <site> install-app iwan
+bench build --app iwan
 ```
+
+## الإيقاف / Turning it off
+
+- على المتصفح ده بس: زوّد `?iwan=off` في آخر أي رابط في Desk. علشان يرجع: `?iwan=on`.
+- على الموقع كله: Uninstall App. مفيش بيانات تتمسح، لأن التطبيق مش بيحفظ حاجة.
