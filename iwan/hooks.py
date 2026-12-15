@@ -20,5 +20,7 @@ add_to_apps_screen = [
 # no scheduler jobs and no fixtures, so it never writes ERPNext data. The page only counts documents
 # the user can already see (frappe.db.count), the same as a list view does.
 # The two files below load in Desk only (not in print, portal or Web Forms).
-app_include_css = ["/assets/iwan/css/iwan.css"]
+app_include_css = ["/assets/iwan/css/iwan.css", "/assets/iwan/css/riyal.css"]
+# The riyal sign font also serves print previews and web pages.
+web_include_css = ["/assets/iwan/css/riyal.css"]
 app_include_js = ["/assets/iwan/js/iwan.js"]
