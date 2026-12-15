@@ -1,0 +1,275 @@
+ok   sales-invoice   1440 theme=light accent=lapis state=overdue   text=121 min= 4.95 ring>= 6.42 font=True
+ok   sales-invoice   1440 theme=light accent=lapis state=unknown   text=119 min= 4.95 ring>= 6.42 font=True
+ok   sales-invoice   1440 theme=light accent=lapis state=paid      text=115 min= 4.95 ring>= 6.42 font=True
+ok   sales-invoice   1440 theme=light accent=lapis state=unavailable text= 69 min= 4.95 ring>= 6.42 font=True
+ok   sales-invoice    390 theme=light accent=lapis state=overdue   text= 86 min= 5.33 ring>= 6.42 font=True
+ok   sales-invoice    390 theme=light accent=lapis state=unknown   text= 84 min= 5.33 ring>= 6.42 font=True
+ok   sales-invoice    390 theme=light accent=lapis state=paid      text= 80 min= 5.33 ring>= 6.42 font=True
+ok   sales-invoice    390 theme=light accent=lapis state=unavailable text= 38 min= 5.33 ring>= 6.42 font=True
+ok   sales-invoice   1440 theme=light accent=walnut state=overdue  text=121 min= 4.95 ring>= 6.62 font=True
+ok   sales-invoice   1440 theme=light accent=walnut state=unknown  text=119 min= 4.95 ring>= 6.62 font=True
+ok   sales-invoice   1440 theme=light accent=walnut state=paid     text=115 min= 4.95 ring>= 6.62 font=True
+ok   sales-invoice   1440 theme=light accent=walnut state=unavailable text= 69 min= 4.95 ring>= 6.62 font=True
+ok   sales-invoice    390 theme=light accent=walnut state=overdue  text= 86 min= 5.33 ring>= 6.62 font=True
+ok   sales-invoice    390 theme=light accent=walnut state=unknown  text= 84 min= 5.33 ring>= 6.62 font=True
+ok   sales-invoice    390 theme=light accent=walnut state=paid     text= 80 min= 5.33 ring>= 6.62 font=True
+ok   sales-invoice    390 theme=light accent=walnut state=unavailable text= 38 min= 5.33 ring>= 6.62 font=True
+ok   sales-invoice   1440 theme=light accent=graphite state=overdue text=121 min= 4.95 ring>=  9.1 font=True
+ok   sales-invoice   1440 theme=light accent=graphite state=unknown text=119 min= 4.95 ring>=  9.1 font=True
+ok   sales-invoice   1440 theme=light accent=graphite state=paid   text=115 min= 4.95 ring>=  9.1 font=True
+ok   sales-invoice   1440 theme=light accent=graphite state=unavailable text= 69 min= 4.95 ring>=  9.1 font=True
+ok   sales-invoice    390 theme=light accent=graphite state=overdue text= 86 min= 5.33 ring>=  9.1 font=True
+ok   sales-invoice    390 theme=light accent=graphite state=unknown text= 84 min= 5.33 ring>=  9.1 font=True
+ok   sales-invoice    390 theme=light accent=graphite state=paid   text= 80 min= 5.33 ring>=  9.1 font=True
+ok   sales-invoice    390 theme=light accent=graphite state=unavailable text= 38 min= 5.33 ring>=  9.1 font=True
+ok   sales-invoice   1440 theme=dark accent=lapis state=overdue    text=121 min= 6.04 ring>= 6.61 font=True
+ok   sales-invoice   1440 theme=dark accent=lapis state=unknown    text=119 min= 6.04 ring>= 6.61 font=True
+ok   sales-invoice   1440 theme=dark accent=lapis state=paid       text=115 min= 6.04 ring>= 6.61 font=True
+ok   sales-invoice   1440 theme=dark accent=lapis state=unavailable text= 69 min= 6.04 ring>= 6.61 font=True
+ok   sales-invoice    390 theme=dark accent=lapis state=overdue    text= 86 min= 6.64 ring>= 6.61 font=True
+ok   sales-invoice    390 theme=dark accent=lapis state=unknown    text= 84 min= 6.64 ring>= 6.61 font=True
+ok   sales-invoice    390 theme=dark accent=lapis state=paid       text= 80 min= 6.64 ring>= 6.61 font=True
+ok   sales-invoice    390 theme=dark accent=lapis state=unavailable text= 38 min=  7.2 ring>= 6.61 font=True
+ok   sales-invoice   1440 theme=dark accent=walnut state=overdue   text=121 min= 6.04 ring>= 7.74 font=True
+ok   sales-invoice   1440 theme=dark accent=walnut state=unknown   text=119 min= 6.04 ring>= 7.74 font=True
+ok   sales-invoice   1440 theme=dark accent=walnut state=paid      text=115 min= 6.04 ring>= 7.74 font=True
+ok   sales-invoice   1440 theme=dark accent=walnut state=unavailable text= 69 min= 6.04 ring>= 7.74 font=True
+ok   sales-invoice    390 theme=dark accent=walnut state=overdue   text= 86 min= 6.64 ring>= 7.74 font=True
+ok   sales-invoice    390 theme=dark accent=walnut state=unknown   text= 84 min= 6.64 ring>= 7.74 font=True
+ok   sales-invoice    390 theme=dark accent=walnut state=paid      text= 80 min= 6.64 ring>= 7.74 font=True
+ok   sales-invoice    390 theme=dark accent=walnut state=unavailable text= 38 min=  7.2 ring>= 7.74 font=True
+ok   sales-invoice   1440 theme=dark accent=graphite state=overdue text=121 min= 6.04 ring>= 8.94 font=True
+ok   sales-invoice   1440 theme=dark accent=graphite state=unknown text=119 min= 6.04 ring>= 8.94 font=True
+ok   sales-invoice   1440 theme=dark accent=graphite state=paid    text=115 min= 6.04 ring>= 8.94 font=True
+ok   sales-invoice   1440 theme=dark accent=graphite state=unavailable text= 69 min= 6.04 ring>= 8.94 font=True
+ok   sales-invoice    390 theme=dark accent=graphite state=overdue text= 86 min= 6.64 ring>= 8.94 font=True
+ok   sales-invoice    390 theme=dark accent=graphite state=unknown text= 84 min= 6.64 ring>= 8.94 font=True
+ok   sales-invoice    390 theme=dark accent=graphite state=paid    text= 80 min= 6.64 ring>= 8.94 font=True
+ok   sales-invoice    390 theme=dark accent=graphite state=unavailable text= 38 min=  7.2 ring>= 8.94 font=True
+ok   workspace-selling  1440 theme=light accent=lapis state=ok        text=138 min= 5.33 ring>= 6.42 font=True
+ok   workspace-selling  1440 theme=light accent=lapis state=unavailable text= 93 min= 5.33 ring>= 6.42 font=True
+ok   workspace-selling   390 theme=light accent=lapis state=ok        text=112 min= 6.54 ring>= 6.42 font=True
+ok   workspace-selling   390 theme=light accent=lapis state=unavailable text= 67 min= 7.04 ring>= 6.42 font=True
+ok   workspace-selling  1440 theme=light accent=walnut state=ok       text=138 min= 5.33 ring>= 6.62 font=True
+ok   workspace-selling  1440 theme=light accent=walnut state=unavailable text= 93 min= 5.33 ring>= 6.62 font=True
+ok   workspace-selling   390 theme=light accent=walnut state=ok       text=112 min= 6.54 ring>= 6.62 font=True
+ok   workspace-selling   390 theme=light accent=walnut state=unavailable text= 67 min= 7.04 ring>= 6.62 font=True
+ok   workspace-selling  1440 theme=light accent=graphite state=ok     text=138 min= 5.33 ring>=  9.1 font=True
+ok   workspace-selling  1440 theme=light accent=graphite state=unavailable text= 93 min= 5.33 ring>=  9.1 font=True
+ok   workspace-selling   390 theme=light accent=graphite state=ok     text=112 min= 6.54 ring>=  9.1 font=True
+ok   workspace-selling   390 theme=light accent=graphite state=unavailable text= 67 min= 7.04 ring>=  9.1 font=True
+ok   workspace-selling  1440 theme=dark accent=lapis state=ok         text=138 min=  7.2 ring>= 6.61 font=True
+ok   workspace-selling  1440 theme=dark accent=lapis state=unavailable text= 93 min=  7.2 ring>= 6.61 font=True
+ok   workspace-selling   390 theme=dark accent=lapis state=ok         text=112 min= 7.98 ring>= 6.61 font=True
+ok   workspace-selling   390 theme=dark accent=lapis state=unavailable text= 67 min= 7.98 ring>= 6.61 font=True
+ok   workspace-selling  1440 theme=dark accent=walnut state=ok        text=138 min=  7.2 ring>= 7.74 font=True
+ok   workspace-selling  1440 theme=dark accent=walnut state=unavailable text= 93 min=  7.2 ring>= 7.74 font=True
+ok   workspace-selling   390 theme=dark accent=walnut state=ok        text=112 min=    8 ring>= 7.74 font=True
+ok   workspace-selling   390 theme=dark accent=walnut state=unavailable text= 67 min= 8.64 ring>= 7.74 font=True
+ok   workspace-selling  1440 theme=dark accent=graphite state=ok      text=138 min=  7.2 ring>= 8.94 font=True
+ok   workspace-selling  1440 theme=dark accent=graphite state=unavailable text= 93 min=  7.2 ring>= 8.94 font=True
+ok   workspace-selling   390 theme=dark accent=graphite state=ok      text=112 min=    8 ring>= 8.94 font=True
+ok   workspace-selling   390 theme=dark accent=graphite state=unavailable text= 67 min= 8.82 ring>= 8.94 font=True
+ok   workspace-accounting  1440 theme=light accent=lapis state=ok        text=173 min= 5.33 ring>= 6.42 font=True
+ok   workspace-accounting  1440 theme=light accent=lapis state=unavailable text=110 min= 5.33 ring>= 6.42 font=True
+ok   workspace-accounting   390 theme=light accent=lapis state=ok        text=145 min= 6.57 ring>= 6.42 font=True
+ok   workspace-accounting   390 theme=light accent=lapis state=unavailable text= 82 min= 7.04 ring>= 6.42 font=True
+ok   workspace-accounting  1440 theme=light accent=walnut state=ok       text=173 min= 5.33 ring>= 6.62 font=True
+ok   workspace-accounting  1440 theme=light accent=walnut state=unavailable text=110 min= 5.33 ring>= 6.62 font=True
+ok   workspace-accounting   390 theme=light accent=walnut state=ok       text=145 min= 6.57 ring>= 6.62 font=True
+ok   workspace-accounting   390 theme=light accent=walnut state=unavailable text= 82 min= 7.04 ring>= 6.62 font=True
+ok   workspace-accounting  1440 theme=light accent=graphite state=ok     text=173 min= 5.33 ring>=  9.1 font=True
+ok   workspace-accounting  1440 theme=light accent=graphite state=unavailable text=110 min= 5.33 ring>=  9.1 font=True
+ok   workspace-accounting   390 theme=light accent=graphite state=ok     text=145 min= 6.57 ring>=  9.1 font=True
+ok   workspace-accounting   390 theme=light accent=graphite state=unavailable text= 82 min= 7.04 ring>=  9.1 font=True
+ok   workspace-accounting  1440 theme=dark accent=lapis state=ok         text=173 min=  7.2 ring>= 6.61 font=True
+ok   workspace-accounting  1440 theme=dark accent=lapis state=unavailable text=110 min=  7.2 ring>= 6.61 font=True
+ok   workspace-accounting   390 theme=dark accent=lapis state=ok         text=145 min= 7.98 ring>= 6.61 font=True
+ok   workspace-accounting   390 theme=dark accent=lapis state=unavailable text= 82 min= 7.98 ring>= 6.61 font=True
+ok   workspace-accounting  1440 theme=dark accent=walnut state=ok        text=173 min=  7.2 ring>= 7.74 font=True
+ok   workspace-accounting  1440 theme=dark accent=walnut state=unavailable text=110 min=  7.2 ring>= 7.74 font=True
+ok   workspace-accounting   390 theme=dark accent=walnut state=ok        text=145 min=    8 ring>= 7.74 font=True
+ok   workspace-accounting   390 theme=dark accent=walnut state=unavailable text= 82 min= 8.64 ring>= 7.74 font=True
+ok   workspace-accounting  1440 theme=dark accent=graphite state=ok      text=173 min=  7.2 ring>= 8.94 font=True
+ok   workspace-accounting  1440 theme=dark accent=graphite state=unavailable text=110 min=  7.2 ring>= 8.94 font=True
+ok   workspace-accounting   390 theme=dark accent=graphite state=ok      text=145 min=    8 ring>= 8.94 font=True
+ok   workspace-accounting   390 theme=dark accent=graphite state=unavailable text= 82 min= 8.82 ring>= 8.94 font=True
+ok   workspace-stock  1440 theme=light accent=lapis state=ok        text=175 min= 5.33 ring>= 6.42 font=True
+ok   workspace-stock  1440 theme=light accent=lapis state=clear     text=141 min= 5.33 ring>= 6.42 font=True
+ok   workspace-stock  1440 theme=light accent=lapis state=unavailable text=100 min= 5.33 ring>= 6.42 font=True
+ok   workspace-stock   390 theme=light accent=lapis state=ok        text=148 min= 6.54 ring>= 6.42 font=True
+ok   workspace-stock   390 theme=light accent=lapis state=clear     text=114 min= 6.54 ring>= 6.42 font=True
+ok   workspace-stock   390 theme=light accent=lapis state=unavailable text= 73 min= 7.04 ring>= 6.42 font=True
+ok   workspace-stock  1440 theme=light accent=walnut state=ok       text=175 min= 5.33 ring>= 6.62 font=True
+ok   workspace-stock  1440 theme=light accent=walnut state=clear    text=141 min= 5.33 ring>= 6.62 font=True
+ok   workspace-stock  1440 theme=light accent=walnut state=unavailable text=100 min= 5.33 ring>= 6.62 font=True
+ok   workspace-stock   390 theme=light accent=walnut state=ok       text=148 min= 6.54 ring>= 6.62 font=True
+ok   workspace-stock   390 theme=light accent=walnut state=clear    text=114 min= 6.54 ring>= 6.62 font=True
+ok   workspace-stock   390 theme=light accent=walnut state=unavailable text= 73 min= 7.04 ring>= 6.62 font=True
+ok   workspace-stock  1440 theme=light accent=graphite state=ok     text=175 min= 5.33 ring>=  9.1 font=True
+ok   workspace-stock  1440 theme=light accent=graphite state=clear  text=141 min= 5.33 ring>=  9.1 font=True
+ok   workspace-stock  1440 theme=light accent=graphite state=unavailable text=100 min= 5.33 ring>=  9.1 font=True
+ok   workspace-stock   390 theme=light accent=graphite state=ok     text=148 min= 6.54 ring>=  9.1 font=True
+ok   workspace-stock   390 theme=light accent=graphite state=clear  text=114 min= 6.54 ring>=  9.1 font=True
+ok   workspace-stock   390 theme=light accent=graphite state=unavailable text= 73 min= 7.04 ring>=  9.1 font=True
+ok   workspace-stock  1440 theme=dark accent=lapis state=ok         text=175 min=  7.2 ring>= 6.61 font=True
+ok   workspace-stock  1440 theme=dark accent=lapis state=clear      text=141 min=  7.2 ring>= 6.61 font=True
+ok   workspace-stock  1440 theme=dark accent=lapis state=unavailable text=100 min=  7.2 ring>= 6.61 font=True
+ok   workspace-stock   390 theme=dark accent=lapis state=ok         text=148 min= 7.98 ring>= 6.61 font=True
+ok   workspace-stock   390 theme=dark accent=lapis state=clear      text=114 min= 7.98 ring>= 6.61 font=True
+ok   workspace-stock   390 theme=dark accent=lapis state=unavailable text= 73 min= 7.98 ring>= 6.61 font=True
+ok   workspace-stock  1440 theme=dark accent=walnut state=ok        text=175 min=  7.2 ring>= 7.74 font=True
+ok   workspace-stock  1440 theme=dark accent=walnut state=clear     text=141 min=  7.2 ring>= 7.74 font=True
+ok   workspace-stock  1440 theme=dark accent=walnut state=unavailable text=100 min=  7.2 ring>= 7.74 font=True
+ok   workspace-stock   390 theme=dark accent=walnut state=ok        text=148 min= 8.64 ring>= 7.74 font=True
+ok   workspace-stock   390 theme=dark accent=walnut state=clear     text=114 min= 8.64 ring>= 7.74 font=True
+ok   workspace-stock   390 theme=dark accent=walnut state=unavailable text= 73 min= 8.64 ring>= 7.74 font=True
+ok   workspace-stock  1440 theme=dark accent=graphite state=ok      text=175 min=  7.2 ring>= 8.94 font=True
+ok   workspace-stock  1440 theme=dark accent=graphite state=clear   text=141 min=  7.2 ring>= 8.94 font=True
+ok   workspace-stock  1440 theme=dark accent=graphite state=unavailable text=100 min=  7.2 ring>= 8.94 font=True
+ok   workspace-stock   390 theme=dark accent=graphite state=ok      text=148 min= 8.74 ring>= 8.94 font=True
+ok   workspace-stock   390 theme=dark accent=graphite state=clear   text=114 min= 8.74 ring>= 8.94 font=True
+ok   workspace-stock   390 theme=dark accent=graphite state=unavailable text= 73 min= 8.82 ring>= 8.94 font=True
+ok   workspace-buying  1440 theme=light accent=lapis state=ok        text=162 min= 5.33 ring>= 6.42 font=True
+ok   workspace-buying  1440 theme=light accent=lapis state=clear     text=135 min= 5.33 ring>= 6.42 font=True
+ok   workspace-buying  1440 theme=light accent=lapis state=unavailable text=100 min= 5.33 ring>= 6.42 font=True
+ok   workspace-buying   390 theme=light accent=lapis state=ok        text=136 min= 6.54 ring>= 6.42 font=True
+ok   workspace-buying   390 theme=light accent=lapis state=clear     text=109 min= 6.54 ring>= 6.42 font=True
+ok   workspace-buying   390 theme=light accent=lapis state=unavailable text= 74 min= 7.04 ring>= 6.42 font=True
+ok   workspace-buying  1440 theme=light accent=walnut state=ok       text=162 min= 5.33 ring>= 6.62 font=True
+ok   workspace-buying  1440 theme=light accent=walnut state=clear    text=135 min= 5.33 ring>= 6.62 font=True
+ok   workspace-buying  1440 theme=light accent=walnut state=unavailable text=100 min= 5.33 ring>= 6.62 font=True
+ok   workspace-buying   390 theme=light accent=walnut state=ok       text=136 min= 6.54 ring>= 6.62 font=True
+ok   workspace-buying   390 theme=light accent=walnut state=clear    text=109 min= 6.54 ring>= 6.62 font=True
+ok   workspace-buying   390 theme=light accent=walnut state=unavailable text= 74 min= 7.04 ring>= 6.62 font=True
+ok   workspace-buying  1440 theme=light accent=graphite state=ok     text=162 min= 5.33 ring>=  9.1 font=True
+ok   workspace-buying  1440 theme=light accent=graphite state=clear  text=135 min= 5.33 ring>=  9.1 font=True
+ok   workspace-buying  1440 theme=light accent=graphite state=unavailable text=100 min= 5.33 ring>=  9.1 font=True
+ok   workspace-buying   390 theme=light accent=graphite state=ok     text=136 min= 6.54 ring>=  9.1 font=True
+ok   workspace-buying   390 theme=light accent=graphite state=clear  text=109 min= 6.54 ring>=  9.1 font=True
+ok   workspace-buying   390 theme=light accent=graphite state=unavailable text= 74 min= 7.04 ring>=  9.1 font=True
+ok   workspace-buying  1440 theme=dark accent=lapis state=ok         text=162 min=  7.2 ring>= 6.61 font=True
+ok   workspace-buying  1440 theme=dark accent=lapis state=clear      text=135 min=  7.2 ring>= 6.61 font=True
+ok   workspace-buying  1440 theme=dark accent=lapis state=unavailable text=100 min=  7.2 ring>= 6.61 font=True
+ok   workspace-buying   390 theme=dark accent=lapis state=ok         text=136 min= 7.98 ring>= 6.61 font=True
+ok   workspace-buying   390 theme=dark accent=lapis state=clear      text=109 min= 7.98 ring>= 6.61 font=True
+ok   workspace-buying   390 theme=dark accent=lapis state=unavailable text= 74 min= 7.98 ring>= 6.61 font=True
+ok   workspace-buying  1440 theme=dark accent=walnut state=ok        text=162 min=  7.2 ring>= 7.74 font=True
+ok   workspace-buying  1440 theme=dark accent=walnut state=clear     text=135 min=  7.2 ring>= 7.74 font=True
+ok   workspace-buying  1440 theme=dark accent=walnut state=unavailable text=100 min=  7.2 ring>= 7.74 font=True
+ok   workspace-buying   390 theme=dark accent=walnut state=ok        text=136 min=    8 ring>= 7.74 font=True
+ok   workspace-buying   390 theme=dark accent=walnut state=clear     text=109 min=    8 ring>= 7.74 font=True
+ok   workspace-buying   390 theme=dark accent=walnut state=unavailable text= 74 min= 8.64 ring>= 7.74 font=True
+ok   workspace-buying  1440 theme=dark accent=graphite state=ok      text=162 min=  7.2 ring>= 8.94 font=True
+ok   workspace-buying  1440 theme=dark accent=graphite state=clear   text=135 min=  7.2 ring>= 8.94 font=True
+ok   workspace-buying  1440 theme=dark accent=graphite state=unavailable text=100 min=  7.2 ring>= 8.94 font=True
+ok   workspace-buying   390 theme=dark accent=graphite state=ok      text=136 min=    8 ring>= 8.94 font=True
+ok   workspace-buying   390 theme=dark accent=graphite state=clear   text=109 min=    8 ring>= 8.94 font=True
+ok   workspace-buying   390 theme=dark accent=graphite state=unavailable text= 74 min= 8.82 ring>= 8.94 font=True
+ok   workspace-assets  1440 theme=light accent=lapis state=ok        text=156 min= 5.33 ring>= 6.42 font=True
+ok   workspace-assets  1440 theme=light accent=lapis state=clear     text=130 min= 5.33 ring>= 6.42 font=True
+ok   workspace-assets  1440 theme=light accent=lapis state=unavailable text= 92 min= 5.33 ring>= 6.42 font=True
+ok   workspace-assets   390 theme=light accent=lapis state=ok        text=131 min= 6.54 ring>= 6.42 font=True
+ok   workspace-assets   390 theme=light accent=lapis state=clear     text=105 min= 6.54 ring>= 6.42 font=True
+ok   workspace-assets   390 theme=light accent=lapis state=unavailable text= 67 min= 7.04 ring>= 6.42 font=True
+ok   workspace-assets  1440 theme=light accent=walnut state=ok       text=156 min= 5.33 ring>= 6.62 font=True
+ok   workspace-assets  1440 theme=light accent=walnut state=clear    text=130 min= 5.33 ring>= 6.62 font=True
+ok   workspace-assets  1440 theme=light accent=walnut state=unavailable text= 92 min= 5.33 ring>= 6.62 font=True
+ok   workspace-assets   390 theme=light accent=walnut state=ok       text=131 min= 6.54 ring>= 6.62 font=True
+ok   workspace-assets   390 theme=light accent=walnut state=clear    text=105 min= 6.54 ring>= 6.62 font=True
+ok   workspace-assets   390 theme=light accent=walnut state=unavailable text= 67 min= 7.04 ring>= 6.62 font=True
+ok   workspace-assets  1440 theme=light accent=graphite state=ok     text=156 min= 5.33 ring>=  9.1 font=True
+ok   workspace-assets  1440 theme=light accent=graphite state=clear  text=130 min= 5.33 ring>=  9.1 font=True
+ok   workspace-assets  1440 theme=light accent=graphite state=unavailable text= 92 min= 5.33 ring>=  9.1 font=True
+ok   workspace-assets   390 theme=light accent=graphite state=ok     text=131 min= 6.54 ring>=  9.1 font=True
+ok   workspace-assets   390 theme=light accent=graphite state=clear  text=105 min= 6.54 ring>=  9.1 font=True
+ok   workspace-assets   390 theme=light accent=graphite state=unavailable text= 67 min= 7.04 ring>=  9.1 font=True
+ok   workspace-assets  1440 theme=dark accent=lapis state=ok         text=156 min=  7.2 ring>= 6.61 font=True
+ok   workspace-assets  1440 theme=dark accent=lapis state=clear      text=130 min=  7.2 ring>= 6.61 font=True
+ok   workspace-assets  1440 theme=dark accent=lapis state=unavailable text= 92 min=  7.2 ring>= 6.61 font=True
+ok   workspace-assets   390 theme=dark accent=lapis state=ok         text=131 min= 7.98 ring>= 6.61 font=True
+ok   workspace-assets   390 theme=dark accent=lapis state=clear      text=105 min= 7.98 ring>= 6.61 font=True
+ok   workspace-assets   390 theme=dark accent=lapis state=unavailable text= 67 min= 7.98 ring>= 6.61 font=True
+ok   workspace-assets  1440 theme=dark accent=walnut state=ok        text=156 min=  7.2 ring>= 7.74 font=True
+ok   workspace-assets  1440 theme=dark accent=walnut state=clear     text=130 min=  7.2 ring>= 7.74 font=True
+ok   workspace-assets  1440 theme=dark accent=walnut state=unavailable text= 92 min=  7.2 ring>= 7.74 font=True
+ok   workspace-assets   390 theme=dark accent=walnut state=ok        text=131 min=    8 ring>= 7.74 font=True
+ok   workspace-assets   390 theme=dark accent=walnut state=clear     text=105 min=    8 ring>= 7.74 font=True
+ok   workspace-assets   390 theme=dark accent=walnut state=unavailable text= 67 min= 8.64 ring>= 7.74 font=True
+ok   workspace-assets  1440 theme=dark accent=graphite state=ok      text=156 min=  7.2 ring>= 8.94 font=True
+ok   workspace-assets  1440 theme=dark accent=graphite state=clear   text=130 min=  7.2 ring>= 8.94 font=True
+ok   workspace-assets  1440 theme=dark accent=graphite state=unavailable text= 92 min=  7.2 ring>= 8.94 font=True
+ok   workspace-assets   390 theme=dark accent=graphite state=ok      text=131 min=    8 ring>= 8.94 font=True
+ok   workspace-assets   390 theme=dark accent=graphite state=clear   text=105 min=    8 ring>= 8.94 font=True
+ok   workspace-assets   390 theme=dark accent=graphite state=unavailable text= 67 min= 8.82 ring>= 8.94 font=True
+ok   workspace-projects  1440 theme=light accent=lapis state=ok        text=163 min= 5.33 ring>= 6.42 font=True
+ok   workspace-projects  1440 theme=light accent=lapis state=clear     text=127 min= 5.33 ring>= 6.42 font=True
+ok   workspace-projects  1440 theme=light accent=lapis state=unavailable text= 90 min= 5.33 ring>= 6.42 font=True
+ok   workspace-projects   390 theme=light accent=lapis state=ok        text=139 min= 6.54 ring>= 6.42 font=True
+ok   workspace-projects   390 theme=light accent=lapis state=clear     text=103 min= 6.54 ring>= 6.42 font=True
+ok   workspace-projects   390 theme=light accent=lapis state=unavailable text= 66 min= 7.04 ring>= 6.42 font=True
+ok   workspace-projects  1440 theme=light accent=walnut state=ok       text=163 min= 5.33 ring>= 6.62 font=True
+ok   workspace-projects  1440 theme=light accent=walnut state=clear    text=127 min= 5.33 ring>= 6.62 font=True
+ok   workspace-projects  1440 theme=light accent=walnut state=unavailable text= 90 min= 5.33 ring>= 6.62 font=True
+ok   workspace-projects   390 theme=light accent=walnut state=ok       text=139 min= 6.54 ring>= 6.62 font=True
+ok   workspace-projects   390 theme=light accent=walnut state=clear    text=103 min= 6.54 ring>= 6.62 font=True
+ok   workspace-projects   390 theme=light accent=walnut state=unavailable text= 66 min= 7.04 ring>= 6.62 font=True
+ok   workspace-projects  1440 theme=light accent=graphite state=ok     text=163 min= 5.33 ring>=  9.1 font=True
+ok   workspace-projects  1440 theme=light accent=graphite state=clear  text=127 min= 5.33 ring>=  9.1 font=True
+ok   workspace-projects  1440 theme=light accent=graphite state=unavailable text= 90 min= 5.33 ring>=  9.1 font=True
+ok   workspace-projects   390 theme=light accent=graphite state=ok     text=139 min= 6.54 ring>=  9.1 font=True
+ok   workspace-projects   390 theme=light accent=graphite state=clear  text=103 min= 6.54 ring>=  9.1 font=True
+ok   workspace-projects   390 theme=light accent=graphite state=unavailable text= 66 min= 7.04 ring>=  9.1 font=True
+ok   workspace-projects  1440 theme=dark accent=lapis state=ok         text=163 min=  7.2 ring>= 6.61 font=True
+ok   workspace-projects  1440 theme=dark accent=lapis state=clear      text=127 min=  7.2 ring>= 6.61 font=True
+ok   workspace-projects  1440 theme=dark accent=lapis state=unavailable text= 90 min=  7.2 ring>= 6.61 font=True
+ok   workspace-projects   390 theme=dark accent=lapis state=ok         text=139 min= 7.98 ring>= 6.61 font=True
+ok   workspace-projects   390 theme=dark accent=lapis state=clear      text=103 min= 7.98 ring>= 6.61 font=True
+ok   workspace-projects   390 theme=dark accent=lapis state=unavailable text= 66 min= 7.98 ring>= 6.61 font=True
+ok   workspace-projects  1440 theme=dark accent=walnut state=ok        text=163 min=  7.2 ring>= 7.74 font=True
+ok   workspace-projects  1440 theme=dark accent=walnut state=clear     text=127 min=  7.2 ring>= 7.74 font=True
+ok   workspace-projects  1440 theme=dark accent=walnut state=unavailable text= 90 min=  7.2 ring>= 7.74 font=True
+ok   workspace-projects   390 theme=dark accent=walnut state=ok        text=139 min=    8 ring>= 7.74 font=True
+ok   workspace-projects   390 theme=dark accent=walnut state=clear     text=103 min= 8.03 ring>= 7.74 font=True
+ok   workspace-projects   390 theme=dark accent=walnut state=unavailable text= 66 min= 8.64 ring>= 7.74 font=True
+ok   workspace-projects  1440 theme=dark accent=graphite state=ok      text=163 min=  7.2 ring>= 8.94 font=True
+ok   workspace-projects  1440 theme=dark accent=graphite state=clear   text=127 min=  7.2 ring>= 8.94 font=True
+ok   workspace-projects  1440 theme=dark accent=graphite state=unavailable text= 90 min=  7.2 ring>= 8.94 font=True
+ok   workspace-projects   390 theme=dark accent=graphite state=ok      text=139 min=    8 ring>= 8.94 font=True
+ok   workspace-projects   390 theme=dark accent=graphite state=clear   text=103 min= 8.03 ring>= 8.94 font=True
+ok   workspace-projects   390 theme=dark accent=graphite state=unavailable text= 66 min= 8.82 ring>= 8.94 font=True
+ok   workspace-selling  1440 theme=light custom=7FC4F0                text=138 min=  4.7 ring>= 3.75 font=True
+ok   workspace-accounting  1440 theme=light custom=7FC4F0                text=173 min=  4.7 ring>= 3.75 font=True
+ok   workspace-selling  1440 theme=dark custom=7FC4F0                 text=138 min= 6.86 ring>= 5.98 font=True
+ok   workspace-accounting  1440 theme=dark custom=7FC4F0                 text=173 min= 6.86 ring>= 5.98 font=True
+ok   workspace-selling  1440 theme=light custom=F2D600                text=138 min= 4.92 ring>= 3.93 font=True
+ok   workspace-accounting  1440 theme=light custom=F2D600                text=173 min= 4.92 ring>= 3.93 font=True
+ok   workspace-selling  1440 theme=dark custom=F2D600                 text=138 min=  7.2 ring>= 7.39 font=True
+ok   workspace-accounting  1440 theme=dark custom=F2D600                 text=173 min=  7.2 ring>= 7.39 font=True
+ok   workspace-selling  1440 theme=light custom=0A0F1F                text=138 min= 5.33 ring>=14.15 font=True
+ok   workspace-accounting  1440 theme=light custom=0A0F1F                text=173 min= 5.33 ring>=14.15 font=True
+ok   workspace-selling  1440 theme=dark custom=0A0F1F                 text=138 min= 4.66 ring>= 3.32 font=True
+ok   workspace-accounting  1440 theme=dark custom=0A0F1F                 text=173 min= 4.66 ring>= 3.32 font=True
+ok   workspace-selling  1440 theme=light open=cmd                     text= 66 min= 6.04 ring>= 6.42 font=True
+ok   workspace-selling  1440 theme=light open=appearance              text=149 min= 5.33 ring>= 6.42 font=True
+ok   workspace-selling  1440 theme=light q=ÓÚÑ                        text=108 min= 5.33 ring>= 6.42 font=True
+ok   workspace-selling   390 theme=light open=menu                    text=135 min= 5.33 ring>= 6.42 font=True
+ok   workspace-selling  1440 theme=light open=path                    text=147 min= 4.95 ring>= 6.42 font=True
+ok   sales-invoice   1440 theme=light open=path2                   text=130 min= 4.95 ring>= 6.42 font=True
+ok   workspace-stock   390 theme=light open=path                    text=157 min= 4.95 ring>= 6.42 font=True
+ok   workspace-accounting  1440 theme=light open=company                 text=187 min= 5.33 ring>= 6.42 font=True
+ok   workspace-accounting   390 theme=light open=company                 text=159 min= 6.57 ring>= 6.42 font=True
+ok   sales-invoice   1440 theme=light co=other                     text=121 min= 4.95 ring>= 6.42 font=True
+ok   sales-invoice    390 theme=light co=other                     text= 86 min= 5.33 ring>= 6.42 font=True
+ok   workspace-selling  1440 theme=dark open=cmd                      text= 66 min= 6.27 ring>= 6.61 font=True
+ok   workspace-selling  1440 theme=dark open=appearance               text=149 min= 6.27 ring>= 6.61 font=True
+ok   workspace-selling  1440 theme=dark q=ÓÚÑ                         text=108 min=  7.2 ring>= 6.61 font=True
+ok   workspace-selling   390 theme=dark open=menu                     text=135 min=  7.2 ring>= 6.61 font=True
+ok   workspace-selling  1440 theme=dark open=path                     text=147 min= 6.04 ring>= 6.61 font=True
+ok   sales-invoice   1440 theme=dark open=path2                    text=130 min= 6.04 ring>= 6.61 font=True
+ok   workspace-stock   390 theme=dark open=path                     text=157 min= 6.04 ring>= 6.61 font=True
+ok   workspace-accounting  1440 theme=dark open=company                  text=187 min=  7.2 ring>= 6.61 font=True
+ok   workspace-accounting   390 theme=dark open=company                  text=159 min= 7.65 ring>= 6.61 font=True
+ok   sales-invoice   1440 theme=dark co=other                      text=121 min= 6.04 ring>= 6.61 font=True
+ok   sales-invoice    390 theme=dark co=other                      text= 86 min= 6.64 ring>= 6.61 font=True
+runs 274 worst text ratio 4.66

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الحسابات | رواق (نموذج تصميم)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap">
+<!-- @boot -->
+<!-- @css -->
+</head>
+<body>
+<!-- @icons -->
+<a class="rw-skip" href="#main">تخطَّ إلى المحتوى</a>
+<div class="rw-app">
+  <div class="rw-review" role="region" aria-label="أدوات مراجعة التصميم">
+    <span class="rw-review__tag">نموذج تصميم ببيانات وهمية، غير متصل بأي نظام.</span>
+    <fieldset>
+      <legend class="rw-vh">حالة المثال المعروض</legend>
+      <span class="rw-review__label" aria-hidden="true">المثال:</span>
+      <label class="rw-chip"><input type="radio" name="demo" value="ok"><span>الأرقام متوفرة</span></label>
+      <label class="rw-chip"><input type="radio" name="demo" value="unavailable"><span>الأرقام غير متوفرة</span></label>
+    </fieldset>
+  </div>
+  <!-- @topbar -->
+  <!-- @sidebar:accounting -->
+  <main id="main" class="rw-main" tabindex="-1">
+    <div class="rw-page">
+
+      <header class="rw-ws-head">
+        <div class="rw-ws-head__title">
+          <span class="rw-ws-head__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-ledger"/></svg></span>
+          <div>
+            <h1>الحسابات</h1>
+            <p class="rw-ws-head__sub rw-ok">السنة المالية <bdi dir="ltr">2026</bdi>، والأرقام محدّثة حتى <bdi dir="ltr">07:45</bdi> صباحًا</p>
+            <p class="rw-ws-head__sub rw-na">السنة المالية <bdi dir="ltr">2026</bdi>، والأرقام غير متوفرة الآن</p>
+          </div>
+        </div>
+        <div class="rw-ws-head__tools">
+          <!-- @badge -->
+          <div class="rw-ws-filter" role="search">
+            <svg class="rw-icon" aria-hidden="true"><use href="#i-filter"/></svg>
+            <label class="rw-vh" for="ws-q">تصفية اختصارات وروابط الحسابات</label>
+            <input id="ws-q" type="text" autocomplete="off" spellcheck="false" placeholder="تصفية الاختصارات والروابط" aria-describedby="ws-count">
+            <p class="rw-vh" id="ws-count" aria-live="polite"></p>
+          </div>
+        </div>
+      </header>
+
+      <!-- Number Card -->
+      <section aria-label="أرقام الحسابات">
+        <ul class="rw-numbers">
+          <li><a class="rw-ncard" href="#" data-mock="مثال تصميم: تقرير الذمم المدينة غير مصمم بعد.">
+            <span class="rw-ncard__label">المستحق على العملاء</span>
+            <span class="rw-ncard__value rw-ok"><bdi dir="ltr">186,340.50</bdi><span class="rw-ncard__cur">ر.س</span></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok"><bdi>12</bdi> فاتورة مبيعات</span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+          <li><a class="rw-ncard" data-tone="danger" href="#" data-mock="مثال تصميم: تقرير الذمم الدائنة غير مصمم بعد.">
+            <span class="rw-ncard__label">المستحق للموردين</span>
+            <span class="rw-ncard__value rw-ok"><bdi dir="ltr">94,210.00</bdi><span class="rw-ncard__cur">ر.س</span></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok"><bdi>3</bdi> فواتير مشتريات<span class="rw-status" data-tone="danger" data-erp-status="Overdue"><svg class="rw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="rw-vh">الحالة: </span>متأخر</span></span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+          <li><a class="rw-ncard" href="#cash">
+            <span class="rw-ncard__label">النقدية والبنوك</span>
+            <span class="rw-ncard__value rw-ok"><bdi dir="ltr">528,415.75</bdi><span class="rw-ncard__cur">ر.س</span></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok">في <bdi>4</bdi> حسابات</span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+          <li><a class="rw-ncard" href="#" data-mock="مثال تصميم: قائمة قيود اليومية غير مصممة بعد.">
+            <span class="rw-ncard__label">قيود يومية مسودة</span>
+            <span class="rw-ncard__value rw-ok"><bdi>7</bdi></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok"><span class="rw-status" data-tone="neutral" data-erp-status="Draft"><svg class="rw-icon" aria-hidden="true"><use href="#st-draft"/></svg><span class="rw-vh">الحالة: </span>مسودة</span>لم تُعتمد بعد</span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+        </ul>
+      </section>
+
+      <!-- Shortcut -->
+      <section class="rw-ws-section" aria-labelledby="sc-h" data-filter-group>
+        <h2 id="sc-h">اختصاراتك</h2>
+        <ul class="rw-shortcuts">
+          <li data-filter-item data-k="journal entry jv"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: قائمة قيود اليومية غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-journal"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>قيد يومية</span><span class="rw-shortcut__count rw-ok"><bdi>7</bdi> مسودة</span></span>
+          </a></li>
+          <li data-filter-item data-k="payment entry pe"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: قائمة الدفعات غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-pay"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>دفعة</span></span>
+          </a></li>
+          <li data-filter-item data-k="purchase invoice pinv"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: قائمة فواتير المشتريات غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-invoice"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>فاتورة مشتريات</span><span class="rw-shortcut__count rw-ok"><bdi>3</bdi> متأخرة</span></span>
+          </a></li>
+          <li data-filter-item data-k="chart of accounts account tree"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: شجرة الحسابات غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-tree"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>شجرة الحسابات</span></span>
+          </a></li>
+          <li data-filter-item data-k="general ledger gl report"><a class="rw-shortcut" href="#" data-kind="report" data-mock="مثال تصميم: تقرير دفتر الأستاذ العام غير مصمم بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-book"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>دفتر الأستاذ العام</span><span class="rw-shortcut__count">تقرير</span></span>
+          </a></li>
+          <li data-filter-item data-k="trial balance tb report"><a class="rw-shortcut" href="#" data-kind="report" data-mock="مثال تصميم: تقرير ميزان المراجعة غير مصمم بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-scale"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>ميزان المراجعة</span><span class="rw-shortcut__count">تقرير</span></span>
+          </a></li>
+        </ul>
+      </section>
+
+      <div class="rw-ws-grid">
+        <div class="rw-ws-col">
+          <!-- Quick List: آخر القيود -->
+          <section class="rw-card rw-quick" aria-labelledby="je-h">
+            <div class="rw-ws-section__head">
+              <h2 id="je-h">آخر قيود اليومية</h2>
+              <a href="#" data-mock="مثال تصميم: قائمة قيود اليومية غير مصممة بعد.">عرض الكل</a>
+            </div>
+            <ul class="rw-rows rw-ok">
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">ACC-JV-2026-00131</bdi></a><span class="rw-row__who">استحقاق إيجار المستودع لشهر ديسمبر</span></div>
+                <p class="rw-row__meta"><span data-erp-voucher="Journal Entry">قيد يومية</span>، <bdi dir="ltr">14-12-2026</bdi></p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">12,500.00</bdi> ر.س</span><span class="rw-status" data-tone="neutral" data-erp-status="Draft"><svg class="rw-icon" aria-hidden="true"><use href="#st-draft"/></svg><span class="rw-vh">الحالة: </span>مسودة</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">ACC-JV-2026-00130</bdi></a><span class="rw-row__who">تحويل من بنك الواحة إلى بنك المدينة</span></div>
+                <p class="rw-row__meta"><span data-erp-voucher="Contra Entry">قيد تحويل</span>، <bdi dir="ltr">13-12-2026</bdi></p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">40,000.00</bdi> ر.س</span><span class="rw-status" data-tone="neutral" data-erp-status="Draft"><svg class="rw-icon" aria-hidden="true"><use href="#st-draft"/></svg><span class="rw-vh">الحالة: </span>مسودة</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">ACC-JV-2026-00129</bdi></a><span class="rw-row__who">مصروفات نثرية لفرع جدة</span></div>
+                <p class="rw-row__meta"><span data-erp-voucher="Cash Entry">قيد نقدي</span>، <bdi dir="ltr">12-12-2026</bdi></p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">2,350.00</bdi> ر.س</span><span class="rw-status" data-tone="done" data-erp-status="Submitted"><svg class="rw-icon" aria-hidden="true"><use href="#st-solid"/></svg><span class="rw-vh">الحالة: </span>معتمد</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">ACC-JV-2026-00128</bdi></a><span class="rw-row__who">رسوم بنكية لشهر ديسمبر</span></div>
+                <p class="rw-row__meta"><span data-erp-voucher="Bank Entry">قيد بنكي</span>، <bdi dir="ltr">11-12-2026</bdi></p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">185.00</bdi> ر.س</span><span class="rw-status" data-tone="done" data-erp-status="Submitted"><svg class="rw-icon" aria-hidden="true"><use href="#st-solid"/></svg><span class="rw-vh">الحالة: </span>معتمد</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">ACC-JV-2026-00127</bdi></a><span class="rw-row__who">إهلاك الأصول لشهر نوفمبر</span></div>
+                <p class="rw-row__meta"><span data-erp-voucher="Depreciation Entry">قيد إهلاك</span>، <bdi dir="ltr">30-11-2026</bdi></p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">6,820.00</bdi> ر.س</span><span class="rw-status" data-tone="done" data-erp-status="Submitted"><svg class="rw-icon" aria-hidden="true"><use href="#st-solid"/></svg><span class="rw-vh">الحالة: </span>معتمد</span></div>
+              </li>
+            </ul>
+            <div class="rw-alert rw-na">
+              <svg class="rw-icon" aria-hidden="true"><use href="#i-unavailable"/></svg>
+              <div class="rw-alert__body">
+                <p class="rw-alert__title">تعذّر تحميل آخر القيود</p>
+                <p class="rw-alert__text">باقي محتوى المساحة متاح. أعد التحميل بعد قليل.</p>
+              </div>
+              <button type="button" class="rw-btn rw-btn--secondary" onclick="location.reload()"><svg class="rw-icon" aria-hidden="true"><use href="#i-refresh"/></svg>إعادة التحميل</button>
+            </div>
+          </section>
+
+          <!-- أرصدة النقدية والبنوك: كشف صغير بإجمالي تحته خطين -->
+          <section class="rw-card rw-quick" aria-labelledby="cash-h" id="cash" tabindex="-1">
+            <div class="rw-ws-section__head">
+              <h2 id="cash-h">أرصدة النقدية والبنوك</h2>
+              <a href="#" data-mock="مثال تصميم: تقرير دفتر الأستاذ العام غير مصمم بعد.">دفتر الأستاذ</a>
+            </div>
+            <table class="rw-ledger rw-ok">
+              <caption class="rw-vh">رصيد كل حساب نقدية أو بنك، والإجمالي</caption>
+              <thead class="rw-vh"><tr><th scope="col">الحساب</th><th scope="col">الرصيد</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><a href="#" data-mock>بنك الواحة - الحساب الجاري</a><span class="rw-ledger__code"><bdi dir="ltr">1121</bdi></span></th><td><bdi dir="ltr">412,675.75</bdi></td></tr>
+                <tr><th scope="row"><a href="#" data-mock>بنك المدينة - الحساب الجاري</a><span class="rw-ledger__code"><bdi dir="ltr">1122</bdi></span></th><td><bdi dir="ltr">94,000.00</bdi></td></tr>
+                <tr><th scope="row"><a href="#" data-mock>الصندوق الرئيسي</a><span class="rw-ledger__code"><bdi dir="ltr">1110</bdi></span></th><td><bdi dir="ltr">18,240.00</bdi></td></tr>
+                <tr><th scope="row"><a href="#" data-mock>العهدة النقدية</a><span class="rw-ledger__code"><bdi dir="ltr">1115</bdi></span></th><td><bdi dir="ltr">3,500.00</bdi></td></tr>
+              </tbody>
+              <tfoot>
+                <tr><th scope="row">الإجمالي</th><td><bdi dir="ltr">528,415.75</bdi> <span class="rw-ledger__cur">ر.س</span></td></tr>
+              </tfoot>
+            </table>
+            <div class="rw-alert rw-na">
+              <svg class="rw-icon" aria-hidden="true"><use href="#i-unavailable"/></svg>
+              <div class="rw-alert__body">
+                <p class="rw-alert__title">الأرصدة غير متوفرة الآن</p>
+                <p class="rw-alert__text">لن نعرض صفرًا مكان الرصيد. افتح دفتر الأستاذ أو أعد التحميل لاحقًا.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Card: دليل الروابط -->
+        <section class="rw-ws-section" aria-labelledby="dir-h">
+          <h2 id="dir-h">التقارير والبيانات الأساسية</h2>
+          <div class="rw-sheet rw-dir">
+            <section class="rw-dir__group" aria-labelledby="g-tx" data-filter-group>
+              <h3 id="g-tx"><svg class="rw-icon" aria-hidden="true"><use href="#i-journal"/></svg>المعاملات</h3>
+              <ul>
+                <li data-filter-item data-k="journal entry jv قيود"><a class="rw-dlink" href="#" data-mock><span data-label>قيد يومية</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="payment entry pe"><a class="rw-dlink" href="#" data-mock><span data-label>دفعة</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="sales invoice sinv"><a class="rw-dlink" href="#" data-mock><span data-label>فاتورة مبيعات</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="purchase invoice pinv"><a class="rw-dlink" href="#" data-mock><span data-label>فاتورة مشتريات</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="payment request"><a class="rw-dlink" href="#" data-mock><span data-label>طلب دفع</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-fs" data-filter-group>
+              <h3 id="g-fs"><svg class="rw-icon" aria-hidden="true"><use href="#i-chart"/></svg>القوائم المالية</h3>
+              <ul>
+                <li data-filter-item data-k="general ledger gl report"><a class="rw-dlink" href="#" data-mock><span data-label>دفتر الأستاذ العام</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="trial balance tb report"><a class="rw-dlink" href="#" data-mock><span data-label>ميزان المراجعة</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="balance sheet report"><a class="rw-dlink" href="#" data-mock><span data-label>الميزانية العمومية</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="profit and loss statement income report"><a class="rw-dlink" href="#" data-mock><span data-label>قائمة الدخل</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="cash flow report"><a class="rw-dlink" href="#" data-mock><span data-label>التدفقات النقدية</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-ar" data-filter-group>
+              <h3 id="g-ar"><svg class="rw-icon" aria-hidden="true"><use href="#i-users"/></svg>الذمم</h3>
+              <ul>
+                <li data-filter-item data-k="accounts receivable ar report عملاء مدينون"><a class="rw-dlink" href="#" data-mock><span data-label>الذمم المدينة</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="accounts payable ap report موردين دائنون"><a class="rw-dlink" href="#" data-mock><span data-label>الذمم الدائنة</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="customer"><a class="rw-dlink" href="#" data-mock><span data-label>عميل</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="supplier"><a class="rw-dlink" href="#" data-mock><span data-label>مورد</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-bk" data-filter-group>
+              <h3 id="g-bk"><svg class="rw-icon" aria-hidden="true"><use href="#i-bank"/></svg>البنوك</h3>
+              <ul>
+                <li data-filter-item data-k="bank account بنوك"><a class="rw-dlink" href="#" data-mock><span data-label>حساب بنكي</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="bank transaction"><a class="rw-dlink" href="#" data-mock><span data-label>معاملة بنكية</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="bank reconciliation tool"><a class="rw-dlink" href="#" data-mock><span data-label>أداة التسوية البنكية</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="mode of payment"><a class="rw-dlink" href="#" data-mock><span data-label>طريقة الدفع</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-ms" data-filter-group>
+              <h3 id="g-ms"><svg class="rw-icon" aria-hidden="true"><use href="#i-tree"/></svg>الإعداد المحاسبي</h3>
+              <ul>
+                <li data-filter-item data-k="chart of accounts account tree"><a class="rw-dlink" href="#" data-mock><span data-label>شجرة الحسابات</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="cost center tree"><a class="rw-dlink" href="#" data-mock><span data-label>مركز التكلفة</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="fiscal year"><a class="rw-dlink" href="#" data-mock><span data-label>السنة المالية</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="company"><a class="rw-dlink" href="#" data-mock><span data-label>الشركة</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-tx2" data-filter-group>
+              <h3 id="g-tx2"><svg class="rw-icon" aria-hidden="true"><use href="#i-gear"/></svg>الضرائب والإعدادات</h3>
+              <ul>
+                <li data-filter-item data-k="sales taxes and charges template vat ضريبة القيمة المضافة"><a class="rw-dlink" href="#" data-mock><span data-label>قالب ضرائب المبيعات</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="purchase taxes and charges template vat ضريبة القيمة المضافة"><a class="rw-dlink" href="#" data-mock><span data-label>قالب ضرائب المشتريات</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="accounts settings"><a class="rw-dlink" href="#" data-mock><span data-label>إعدادات الحسابات</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+          </div>
+        </section>
+      </div>
+
+      <p class="rw-ws-empty" id="ws-empty" hidden>لا يوجد اختصار أو رابط بهذا الاسم في الحسابات. جرّب <kbd><bdi dir="ltr">Ctrl G</bdi></kbd> للبحث في كل النظام.</p>
+    </div>
+  </main>
+</div>
+<!-- @cmd -->
+<!-- @company -->
+<!-- @js -->
+<script>window.Rewaq.workspace(); window.Rewaq.ready();</script>
+</body>
+</html>

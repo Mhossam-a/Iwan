@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الأصول | رواق (نموذج تصميم)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap">
+<!-- @boot -->
+<!-- @css -->
+</head>
+<body>
+<!-- @icons -->
+<a class="rw-skip" href="#main">تخطَّ إلى المحتوى</a>
+<div class="rw-app">
+  <div class="rw-review" role="region" aria-label="أدوات مراجعة التصميم">
+    <span class="rw-review__tag">نموذج تصميم ببيانات وهمية، غير متصل بأي نظام.</span>
+    <fieldset>
+      <legend class="rw-vh">حالة المثال المعروض</legend>
+      <span class="rw-review__label" aria-hidden="true">المثال:</span>
+      <label class="rw-chip"><input type="radio" name="demo" value="ok"><span>فيه صيانة متأخرة</span></label>
+      <label class="rw-chip"><input type="radio" name="demo" value="clear"><span>كل الصيانة في موعدها</span></label>
+      <label class="rw-chip"><input type="radio" name="demo" value="unavailable"><span>الأرقام غير متوفرة</span></label>
+    </fieldset>
+  </div>
+  <!-- @topbar -->
+  <!-- @sidebar:assets -->
+  <main id="main" class="rw-main" tabindex="-1">
+    <div class="rw-page">
+
+      <header class="rw-ws-head">
+        <div class="rw-ws-head__title">
+          <span class="rw-ws-head__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-building"/></svg></span>
+          <div>
+            <h1>الأصول</h1>
+            <p class="rw-ws-head__sub rw-ok">الأرقام محدّثة حتى <bdi dir="ltr">07:45</bdi> صباحًا</p>
+            <p class="rw-ws-head__sub rw-na">الأرقام غير متوفرة الآن</p>
+          </div>
+        </div>
+        <div class="rw-ws-head__tools">
+          <!-- @badge -->
+          <div class="rw-ws-filter" role="search">
+            <svg class="rw-icon" aria-hidden="true"><use href="#i-filter"/></svg>
+            <label class="rw-vh" for="ws-q">تصفية اختصارات وروابط الأصول</label>
+            <input id="ws-q" type="text" autocomplete="off" spellcheck="false" placeholder="تصفية الاختصارات والروابط" aria-describedby="ws-count">
+            <p class="rw-vh" id="ws-count" aria-live="polite"></p>
+          </div>
+        </div>
+      </header>
+
+      <!-- Number Card -->
+      <section aria-label="أرقام الأصول">
+        <ul class="rw-numbers">
+          <li><a class="rw-ncard" href="#" data-mock="مثال تصميم: تقرير سجل الأصول الثابتة غير مصمم بعد.">
+            <span class="rw-ncard__label">صافي القيمة الدفترية</span>
+            <span class="rw-ncard__value rw-ok"><bdi dir="ltr">2,846,300.00</bdi><span class="rw-ncard__cur">ر.س</span></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok">لـ <bdi>64</bdi> أصلًا</span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+          <li><a class="rw-ncard" data-tone="danger" data-clears href="#maint">
+            <span class="rw-ncard__label">صيانة متأخرة</span>
+            <span class="rw-ncard__value rw-ok rw-issue"><bdi>4</bdi></span>
+            <span class="rw-ncard__value rw-clear"><bdi>0</bdi></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok rw-issue">سجل صيانة<span class="rw-status" data-tone="danger" data-erp-status="Overdue"><svg class="rw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="rw-vh">الحالة: </span>متأخر</span></span>
+            <span class="rw-ncard__meta rw-clear">كل الصيانة في موعدها</span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+          <li><a class="rw-ncard" href="#" data-mock="مثال تصميم: قائمة الأصول غير مصممة بعد.">
+            <span class="rw-ncard__label">أصول تحت الصيانة</span>
+            <span class="rw-ncard__value rw-ok"><bdi>2</bdi></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok">أصل<span class="rw-status" data-tone="warn" data-erp-status="In Maintenance"><svg class="rw-icon" aria-hidden="true"><use href="#st-dot"/></svg><span class="rw-vh">الحالة: </span>تحت الصيانة</span></span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+          <li><a class="rw-ncard" href="#" data-mock="مثال تصميم: تقرير دفتر إهلاك الأصول غير مصمم بعد.">
+            <span class="rw-ncard__label">إهلاك ديسمبر</span>
+            <span class="rw-ncard__value rw-ok"><bdi dir="ltr">38,420.00</bdi><span class="rw-ncard__cur">ر.س</span></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok">منه <span class="rw-nowrap"><bdi dir="ltr">7,220.00</bdi> ر.س</span> لم يُرحَّل بعد</span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+        </ul>
+      </section>
+
+      <!-- Shortcut -->
+      <section class="rw-ws-section" aria-labelledby="sc-h" data-filter-group>
+        <h2 id="sc-h">اختصاراتك</h2>
+        <ul class="rw-shortcuts">
+          <li data-filter-item data-k="asset أصول ثابتة"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: قائمة الأصول غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-building"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>أصل</span><span class="rw-shortcut__count rw-ok"><bdi>64</bdi> أصلًا</span></span>
+          </a></li>
+          <li data-filter-item data-k="asset maintenance log صيانة"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: قائمة سجلات الصيانة غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-wrench"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>سجل صيانة الأصل</span><span class="rw-shortcut__count rw-ok rw-issue"><bdi>4</bdi> متأخرة</span></span>
+          </a></li>
+          <li data-filter-item data-k="asset movement نقل"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: قائمة حركات الأصول غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-swap"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>حركة أصل</span></span>
+          </a></li>
+          <li data-filter-item data-k="asset repair عطل"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: قائمة إصلاحات الأصول غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-gear"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>إصلاح أصل</span></span>
+          </a></li>
+          <li data-filter-item data-k="fixed asset register report"><a class="rw-shortcut" href="#" data-kind="report" data-mock="مثال تصميم: تقرير سجل الأصول الثابتة غير مصمم بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-book"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>سجل الأصول الثابتة</span><span class="rw-shortcut__count">تقرير</span></span>
+          </a></li>
+          <li data-filter-item data-k="asset depreciations and balances report استهلاك"><a class="rw-shortcut" href="#" data-kind="report" data-mock="مثال تصميم: تقرير إهلاك الأصول وأرصدتها غير مصمم بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-chart"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>إهلاك الأصول وأرصدتها</span><span class="rw-shortcut__count">تقرير</span></span>
+          </a></li>
+        </ul>
+      </section>
+
+      <div class="rw-ws-grid">
+        <div class="rw-ws-col">
+          <!-- صيانة متأخرة: سجلات صيانة حالتها Overdue -->
+          <section class="rw-card rw-quick" aria-labelledby="maint-h" id="maint" tabindex="-1">
+            <div class="rw-ws-section__head">
+              <h2 id="maint-h">صيانة متأخرة</h2>
+              <a class="rw-ok rw-issue" href="#" data-mock="مثال تصميم: قائمة سجلات الصيانة غير مصممة بعد.">كل سجلات الصيانة</a>
+            </div>
+            <ul class="rw-rows rw-ok rw-issue">
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock>مكبس هيدروليكي HP-01</a><span class="rw-ledger__code"><bdi dir="ltr">ACC-ASS-2025-00031</bdi></span></div>
+                <p class="rw-row__meta">«تغيير زيت الهيدروليك ومعايرة الضغط»</p>
+                <p class="rw-row__meta">كانت مستحقة في <bdi dir="ltr">05-12-2026</bdi>، تأخرت 9 أيام، فريق صيانة المصنع</p>
+                <div class="rw-row__end"><span class="rw-status" data-tone="danger" data-erp-status="Overdue"><svg class="rw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="rw-vh">الحالة: </span>متأخر</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock>رافعة شوكية FL-01</a><span class="rw-ledger__code"><bdi dir="ltr">ACC-ASS-2025-00018</bdi></span></div>
+                <p class="rw-row__meta">«فحص الفرامل والإطارات»</p>
+                <p class="rw-row__meta">كانت مستحقة في <bdi dir="ltr">09-12-2026</bdi>، تأخرت 5 أيام، فريق صيانة المستودعات</p>
+                <div class="rw-row__end"><span class="rw-status" data-tone="danger" data-erp-status="Overdue"><svg class="rw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="rw-vh">الحالة: </span>متأخر</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock>مولد كهرباء 150 ك.ف.أ</a><span class="rw-ledger__code"><bdi dir="ltr">ACC-ASS-2024-00022</bdi></span></div>
+                <p class="rw-row__meta">«صيانة دورية كل 500 ساعة تشغيل»</p>
+                <p class="rw-row__meta">كانت مستحقة في <bdi dir="ltr">11-12-2026</bdi>، تأخرت 3 أيام، فريق صيانة المصنع</p>
+                <div class="rw-row__end"><span class="rw-status" data-tone="danger" data-erp-status="Overdue"><svg class="rw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="rw-vh">الحالة: </span>متأخر</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock>شاحنة نقل TRK-04</a><span class="rw-ledger__code"><bdi dir="ltr">ACC-ASS-2026-00042</bdi></span></div>
+                <p class="rw-row__meta">«تغيير الزيت والفلاتر»</p>
+                <p class="rw-row__meta">كانت مستحقة في <bdi dir="ltr">12-12-2026</bdi>، تأخرت يومين، فريق الحركة</p>
+                <div class="rw-row__end"><span class="rw-status" data-tone="danger" data-erp-status="Overdue"><svg class="rw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="rw-vh">الحالة: </span>متأخر</span></div>
+              </li>
+            </ul>
+            <p class="rw-next__note rw-ok rw-issue"><svg class="rw-icon" aria-hidden="true"><use href="#i-lock"/></svg><span>زر «تسجيل إتمام الصيانة» غير معروض: لم نتحقق من صلاحيتك لتعديل سجلات الصيانة.</span></p>
+            <div class="rw-allclear rw-clear">
+              <svg class="rw-icon" aria-hidden="true"><use href="#i-check"/></svg>
+              <div>
+                <p class="rw-allclear__title">كل الصيانة في موعدها</p>
+                <p class="rw-allclear__text">لا يوجد سجل صيانة متأخر حتى <bdi dir="ltr">07:45</bdi> صباحًا. لا يوجد إجراء مطلوب.</p>
+              </div>
+            </div>
+            <div class="rw-alert rw-na">
+              <svg class="rw-icon" aria-hidden="true"><use href="#i-unavailable"/></svg>
+              <div class="rw-alert__body">
+                <p class="rw-alert__title">لا يمكن تحديد الصيانة المتأخرة الآن</p>
+                <p class="rw-alert__text">لن نقول إن كل الصيانة في موعدها ونحن لا نعرف. أعد التحميل بعد قليل.</p>
+              </div>
+              <button type="button" class="rw-btn rw-btn--secondary" onclick="location.reload()"><svg class="rw-icon" aria-hidden="true"><use href="#i-refresh"/></svg>إعادة التحميل</button>
+            </div>
+          </section>
+
+          <!-- Quick List: حالة الأصول -->
+          <section class="rw-card rw-quick" aria-labelledby="as-h">
+            <div class="rw-ws-section__head">
+              <h2 id="as-h">آخر الأصول</h2>
+              <a href="#" data-mock="مثال تصميم: قائمة الأصول غير مصممة بعد.">عرض الكل</a>
+            </div>
+            <p class="rw-quick__note rw-ok">المبلغ هو صافي القيمة الدفترية لكل أصل.</p>
+            <ul class="rw-rows rw-ok">
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock>لابتوب قسم الحسابات</a><span class="rw-ledger__code"><bdi dir="ltr">ACC-ASS-2026-00064</bdi></span></div>
+                <p class="rw-row__meta">أجهزة حاسب، المكتب الرئيسي</p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">6,800.00</bdi> ر.س</span><span class="rw-status" data-tone="neutral" data-erp-status="Draft"><svg class="rw-icon" aria-hidden="true"><use href="#st-draft"/></svg><span class="rw-vh">الحالة: </span>مسودة</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock>ماكينة قص الألمنيوم CNC-02</a><span class="rw-ledger__code"><bdi dir="ltr">ACC-ASS-2026-00061</bdi></span></div>
+                <p class="rw-row__meta">آلات ومعدات، مصنع الخرج</p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">412,000.00</bdi> ر.س</span><span class="rw-status" data-tone="warn" data-erp-status="In Maintenance"><svg class="rw-icon" aria-hidden="true"><use href="#st-dot"/></svg><span class="rw-vh">الحالة: </span>تحت الصيانة</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock>ضاغط هواء صناعي</a><span class="rw-ledger__code"><bdi dir="ltr">ACC-ASS-2025-00057</bdi></span></div>
+                <p class="rw-row__meta">آلات ومعدات، مصنع الخرج</p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">38,500.00</bdi> ر.س</span><span class="rw-status" data-tone="danger" data-erp-status="Out of Order"><svg class="rw-icon" aria-hidden="true"><use href="#st-ban"/></svg><span class="rw-vh">الحالة: </span>خارج الخدمة</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock>شاحنة نقل TRK-04</a><span class="rw-ledger__code"><bdi dir="ltr">ACC-ASS-2026-00042</bdi></span></div>
+                <p class="rw-row__meta">مركبات، مخزن جدة</p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">186,750.00</bdi> ر.س</span><span class="rw-status" data-tone="done" data-erp-status="Partially Depreciated"><svg class="rw-icon" aria-hidden="true"><use href="#st-half"/></svg><span class="rw-vh">الحالة: </span>مُهلك جزئيًا</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock>أجهزة حاسب المكتب الرئيسي</a><span class="rw-ledger__code"><bdi dir="ltr">ACC-ASS-2022-00009</bdi></span></div>
+                <p class="rw-row__meta">أجهزة حاسب، المكتب الرئيسي</p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">1,200.00</bdi> ر.س</span><span class="rw-status" data-tone="done" data-erp-status="Fully Depreciated"><svg class="rw-icon" aria-hidden="true"><use href="#st-check"/></svg><span class="rw-vh">الحالة: </span>مُهلك بالكامل</span></div>
+              </li>
+            </ul>
+            <div class="rw-alert rw-na">
+              <svg class="rw-icon" aria-hidden="true"><use href="#i-unavailable"/></svg>
+              <div class="rw-alert__body">
+                <p class="rw-alert__title">تعذّر تحميل آخر الأصول</p>
+                <p class="rw-alert__text">باقي محتوى المساحة متاح. أعد التحميل بعد قليل.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Card: دليل الروابط -->
+        <section class="rw-ws-section" aria-labelledby="dir-h">
+          <h2 id="dir-h">التقارير والبيانات الأساسية</h2>
+          <div class="rw-sheet rw-dir">
+            <section class="rw-dir__group" aria-labelledby="g-as" data-filter-group>
+              <h3 id="g-as"><svg class="rw-icon" aria-hidden="true"><use href="#i-building"/></svg>الأصول</h3>
+              <ul>
+                <li data-filter-item data-k="asset أصول ثابتة"><a class="rw-dlink" href="#" data-mock><span data-label>أصل</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="asset category تصنيف"><a class="rw-dlink" href="#" data-mock><span data-label>فئة الأصل</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="location مكان"><a class="rw-dlink" href="#" data-mock><span data-label>الموقع</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="asset movement نقل"><a class="rw-dlink" href="#" data-mock><span data-label>حركة أصل</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="asset capitalization"><a class="rw-dlink" href="#" data-mock><span data-label>رسملة أصل</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-mt" data-filter-group>
+              <h3 id="g-mt"><svg class="rw-icon" aria-hidden="true"><use href="#i-wrench"/></svg>الصيانة والإصلاح</h3>
+              <ul>
+                <li data-filter-item data-k="asset maintenance"><a class="rw-dlink" href="#" data-mock><span data-label>صيانة الأصل</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="asset maintenance team"><a class="rw-dlink" href="#" data-mock><span data-label>فريق صيانة الأصل</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="asset maintenance log"><a class="rw-dlink" href="#" data-mock><span data-label>سجل صيانة الأصل</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="asset repair عطل"><a class="rw-dlink" href="#" data-mock><span data-label>إصلاح أصل</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-dp" data-filter-group>
+              <h3 id="g-dp"><svg class="rw-icon" aria-hidden="true"><use href="#i-trend-down"/></svg>الإهلاك والقيمة</h3>
+              <ul>
+                <li data-filter-item data-k="asset depreciation schedule استهلاك"><a class="rw-dlink" href="#" data-mock><span data-label>جدول إهلاك الأصل</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="asset value adjustment"><a class="rw-dlink" href="#" data-mock><span data-label>تعديل قيمة الأصل</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="finance book"><a class="rw-dlink" href="#" data-mock><span data-label>دفتر مالي</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-rp" data-filter-group>
+              <h3 id="g-rp"><svg class="rw-icon" aria-hidden="true"><use href="#i-chart"/></svg>التقارير الرئيسية</h3>
+              <ul>
+                <li data-filter-item data-k="fixed asset register report"><a class="rw-dlink" href="#" data-mock><span data-label>سجل الأصول الثابتة</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="asset depreciations and balances report استهلاك"><a class="rw-dlink" href="#" data-mock><span data-label>إهلاك الأصول وأرصدتها</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="asset depreciation ledger report استهلاك"><a class="rw-dlink" href="#" data-mock><span data-label>دفتر إهلاك الأصول</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-st" data-filter-group>
+              <h3 id="g-st"><svg class="rw-icon" aria-hidden="true"><use href="#i-gear"/></svg>الإعدادات</h3>
+              <ul>
+                <li data-filter-item data-k="accounts settings إهلاك تلقائي depreciation"><a class="rw-dlink" href="#" data-mock><span data-label>إعدادات الحسابات</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+          </div>
+        </section>
+      </div>
+
+      <p class="rw-ws-empty" id="ws-empty" hidden>لا يوجد اختصار أو رابط بهذا الاسم في الأصول. جرّب <kbd><bdi dir="ltr">Ctrl G</bdi></kbd> للبحث في كل النظام.</p>
+    </div>
+  </main>
+</div>
+<!-- @cmd -->
+<!-- @company -->
+<!-- @js -->
+<script>window.Rewaq.workspace(); window.Rewaq.ready();</script>
+</body>
+</html>

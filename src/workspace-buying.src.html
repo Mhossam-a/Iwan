@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المشتريات | رواق (نموذج تصميم)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap">
+<!-- @boot -->
+<!-- @css -->
+</head>
+<body>
+<!-- @icons -->
+<a class="rw-skip" href="#main">تخطَّ إلى المحتوى</a>
+<div class="rw-app">
+  <div class="rw-review" role="region" aria-label="أدوات مراجعة التصميم">
+    <span class="rw-review__tag">نموذج تصميم ببيانات وهمية، غير متصل بأي نظام.</span>
+    <fieldset>
+      <legend class="rw-vh">حالة المثال المعروض</legend>
+      <span class="rw-review__label" aria-hidden="true">المثال:</span>
+      <label class="rw-chip"><input type="radio" name="demo" value="ok"><span>فيه أوامر متأخرة</span></label>
+      <label class="rw-chip"><input type="radio" name="demo" value="clear"><span>كل الأوامر في موعدها</span></label>
+      <label class="rw-chip"><input type="radio" name="demo" value="unavailable"><span>الأرقام غير متوفرة</span></label>
+    </fieldset>
+  </div>
+  <!-- @topbar -->
+  <!-- @sidebar:buying -->
+  <main id="main" class="rw-main" tabindex="-1">
+    <div class="rw-page">
+
+      <header class="rw-ws-head">
+        <div class="rw-ws-head__title">
+          <span class="rw-ws-head__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-cart"/></svg></span>
+          <div>
+            <h1>المشتريات</h1>
+            <p class="rw-ws-head__sub rw-ok">الأرقام محدّثة حتى <bdi dir="ltr">07:45</bdi> صباحًا</p>
+            <p class="rw-ws-head__sub rw-na">الأرقام غير متوفرة الآن</p>
+          </div>
+        </div>
+        <div class="rw-ws-head__tools">
+          <!-- @badge -->
+          <div class="rw-ws-filter" role="search">
+            <svg class="rw-icon" aria-hidden="true"><use href="#i-filter"/></svg>
+            <label class="rw-vh" for="ws-q">تصفية اختصارات وروابط المشتريات</label>
+            <input id="ws-q" type="text" autocomplete="off" spellcheck="false" placeholder="تصفية الاختصارات والروابط" aria-describedby="ws-count">
+            <p class="rw-vh" id="ws-count" aria-live="polite"></p>
+          </div>
+        </div>
+      </header>
+
+      <!-- Number Card -->
+      <section aria-label="أرقام المشتريات">
+        <ul class="rw-numbers">
+          <li><a class="rw-ncard" href="#" data-mock="مثال تصميم: قائمة طلبات المواد غير مصممة بعد.">
+            <span class="rw-ncard__label">طلبات مواد للشراء</span>
+            <span class="rw-ncard__value rw-ok"><bdi>4</bdi></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok">طلب مواد<span class="rw-status" data-tone="warn" data-erp-status="Pending"><svg class="rw-icon" aria-hidden="true"><use href="#st-open"/></svg><span class="rw-vh">الحالة: </span>قيد الانتظار</span></span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+          <li><a class="rw-ncard" data-tone="warn" data-clears href="#late">
+            <span class="rw-ncard__label">أوامر شراء متأخرة الاستلام</span>
+            <span class="rw-ncard__value rw-ok rw-issue"><bdi>3</bdi></span>
+            <span class="rw-ncard__value rw-clear"><bdi>0</bdi></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok rw-issue">من <bdi>9</bdi> أوامر لم تُستلم بالكامل</span>
+            <span class="rw-ncard__meta rw-clear">كل الأوامر المفتوحة في موعدها</span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+          <li><a class="rw-ncard" data-tone="danger" href="#" data-mock="مثال تصميم: قائمة فواتير المشتريات غير مصممة بعد.">
+            <span class="rw-ncard__label">فواتير مشتريات متأخرة</span>
+            <span class="rw-ncard__value rw-ok"><bdi>3</bdi></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok">فاتورة مشتريات<span class="rw-status" data-tone="danger" data-erp-status="Overdue"><svg class="rw-icon" aria-hidden="true"><use href="#st-clock"/></svg><span class="rw-vh">الحالة: </span>متأخر</span></span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+          <li><a class="rw-ncard" href="#" data-mock="مثال تصميم: تقرير تحليلات المشتريات غير مصمم بعد.">
+            <span class="rw-ncard__label">مشتريات ديسمبر</span>
+            <span class="rw-ncard__value rw-ok"><bdi dir="ltr">263,450.00</bdi><span class="rw-ncard__cur">ر.س</span></span>
+            <span class="rw-ncard__value rw-na"><span aria-hidden="true">—</span><span class="rw-vh">غير متوفر</span></span>
+            <span class="rw-ncard__meta rw-ok"><bdi dir="ltr">4.1%</bdi> أقل من نوفمبر</span>
+            <span class="rw-ncard__meta rw-na">الرقم غير متوفر الآن</span>
+            <svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg>
+          </a></li>
+        </ul>
+      </section>
+
+      <!-- Shortcut -->
+      <section class="rw-ws-section" aria-labelledby="sc-h" data-filter-group>
+        <h2 id="sc-h">اختصاراتك</h2>
+        <ul class="rw-shortcuts">
+          <li data-filter-item data-k="purchase order po"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: قائمة أوامر الشراء غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-order"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>أمر شراء</span><span class="rw-shortcut__count rw-ok"><bdi>9</bdi> للاستلام</span></span>
+          </a></li>
+          <li data-filter-item data-k="purchase invoice pinv"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: قائمة فواتير المشتريات غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-invoice"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>فاتورة مشتريات</span><span class="rw-shortcut__count rw-ok"><bdi>3</bdi> متأخرة</span></span>
+          </a></li>
+          <li data-filter-item data-k="request for quotation rfq"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: قائمة طلبات عروض الأسعار غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-quote"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>طلب عرض سعر</span></span>
+          </a></li>
+          <li data-filter-item data-k="supplier موردين"><a class="rw-shortcut" href="#" data-mock="مثال تصميم: قائمة الموردين غير مصممة بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-users"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>مورد</span></span>
+          </a></li>
+          <li data-filter-item data-k="purchase analytics report"><a class="rw-shortcut" href="#" data-kind="report" data-mock="مثال تصميم: تقرير تحليلات المشتريات غير مصمم بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-chart"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>تحليلات المشتريات</span><span class="rw-shortcut__count">تقرير</span></span>
+          </a></li>
+          <li data-filter-item data-k="purchase register report"><a class="rw-shortcut" href="#" data-kind="report" data-mock="مثال تصميم: تقرير سجل المشتريات غير مصمم بعد.">
+            <span class="rw-shortcut__icon"><svg class="rw-icon" aria-hidden="true"><use href="#i-book"/></svg></span>
+            <span class="rw-shortcut__text"><span class="rw-shortcut__name" data-label>سجل المشتريات</span><span class="rw-shortcut__count">تقرير</span></span>
+          </a></li>
+        </ul>
+      </section>
+
+      <div class="rw-ws-grid">
+        <div class="rw-ws-col">
+          <!-- أوامر شراء متأخرة الاستلام: التأخير معلومة محسوبة من «مطلوب في»، مش حالة مستند -->
+          <section class="rw-card rw-quick" aria-labelledby="late-h" id="late" tabindex="-1">
+            <div class="rw-ws-section__head">
+              <h2 id="late-h">أوامر شراء متأخرة الاستلام</h2>
+              <a class="rw-ok rw-issue" href="#" data-mock="مثال تصميم: تقرير تحليل أوامر الشراء غير مصمم بعد.">تحليل أوامر الشراء</a>
+            </div>
+            <ul class="rw-rows rw-ok rw-issue">
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">PUR-ORD-2026-00318</bdi></a><span class="rw-row__who">مؤسسة الأفق للألمنيوم</span></div>
+                <p class="rw-row__meta">مطلوب في <bdi dir="ltr">08-12-2026</bdi>، تأخر 6 أيام</p>
+                <p class="rw-row__meta rw-row__progress"><span class="rw-meter" data-kind="progress" aria-hidden="true"><span style="--v:40%"></span></span>استُلم <bdi dir="ltr">40%</bdi> من الكمية</p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">64,200.00</bdi> ر.س</span><span class="rw-status" data-tone="warn" data-erp-status="To Receive and Bill"><svg class="rw-icon" aria-hidden="true"><use href="#st-open"/></svg><span class="rw-vh">الحالة: </span>للاستلام والفوترة</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">PUR-ORD-2026-00321</bdi></a><span class="rw-row__who">شركة الزجاج الحديث</span></div>
+                <p class="rw-row__meta">مطلوب في <bdi dir="ltr">10-12-2026</bdi>، تأخر 4 أيام</p>
+                <p class="rw-row__meta rw-row__progress"><span class="rw-meter" data-kind="progress" aria-hidden="true"><span style="--v:0%"></span></span>استُلم <bdi dir="ltr">0%</bdi> من الكمية</p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">18,900.00</bdi> ر.س</span><span class="rw-status" data-tone="warn" data-erp-status="To Receive and Bill"><svg class="rw-icon" aria-hidden="true"><use href="#st-open"/></svg><span class="rw-vh">الحالة: </span>للاستلام والفوترة</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">PUR-ORD-2026-00324</bdi></a><span class="rw-row__who">مصنع النخبة للمعادن</span></div>
+                <p class="rw-row__meta">مطلوب في <bdi dir="ltr">12-12-2026</bdi>، تأخر يومين</p>
+                <p class="rw-row__meta rw-row__progress"><span class="rw-meter" data-kind="progress" aria-hidden="true"><span style="--v:75%"></span></span>استُلم <bdi dir="ltr">75%</bdi> من الكمية</p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">41,350.00</bdi> ر.س</span><span class="rw-status" data-tone="warn" data-erp-status="To Receive and Bill"><svg class="rw-icon" aria-hidden="true"><use href="#st-open"/></svg><span class="rw-vh">الحالة: </span>للاستلام والفوترة</span></div>
+              </li>
+            </ul>
+            <p class="rw-next__note rw-ok rw-issue"><svg class="rw-icon" aria-hidden="true"><use href="#i-lock"/></svg><span>زر «إنشاء إيصال استلام» غير معروض: لم نتحقق من صلاحيتك لإنشاء إيصالات الاستلام.</span></p>
+            <div class="rw-allclear rw-clear">
+              <svg class="rw-icon" aria-hidden="true"><use href="#i-check"/></svg>
+              <div>
+                <p class="rw-allclear__title">كل أوامر الشراء المفتوحة في موعدها</p>
+                <p class="rw-allclear__text">لا يوجد أمر تجاوز تاريخ «مطلوب في» حتى <bdi dir="ltr">07:45</bdi> صباحًا. لا يوجد إجراء مطلوب.</p>
+              </div>
+            </div>
+            <div class="rw-alert rw-na">
+              <svg class="rw-icon" aria-hidden="true"><use href="#i-unavailable"/></svg>
+              <div class="rw-alert__body">
+                <p class="rw-alert__title">لا يمكن تحديد الأوامر المتأخرة الآن</p>
+                <p class="rw-alert__text">لن نقول إن كل الأوامر في موعدها ونحن لا نعرف. أعد التحميل بعد قليل.</p>
+              </div>
+              <button type="button" class="rw-btn rw-btn--secondary" onclick="location.reload()"><svg class="rw-icon" aria-hidden="true"><use href="#i-refresh"/></svg>إعادة التحميل</button>
+            </div>
+          </section>
+
+          <!-- Quick List: آخر أوامر الشراء -->
+          <section class="rw-card rw-quick" aria-labelledby="po-h">
+            <div class="rw-ws-section__head">
+              <h2 id="po-h">آخر أوامر الشراء</h2>
+              <a href="#" data-mock="مثال تصميم: قائمة أوامر الشراء غير مصممة بعد.">عرض الكل</a>
+            </div>
+            <ul class="rw-rows rw-ok">
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">PUR-ORD-2026-00327</bdi></a><span class="rw-row__who">شركة الزجاج الحديث</span></div>
+                <p class="rw-row__meta">أمر شراء، <bdi dir="ltr">14-12-2026</bdi></p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">12,480.00</bdi> ر.س</span><span class="rw-status" data-tone="neutral" data-erp-status="Draft"><svg class="rw-icon" aria-hidden="true"><use href="#st-draft"/></svg><span class="rw-vh">الحالة: </span>مسودة</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">PUR-ORD-2026-00326</bdi></a><span class="rw-row__who">مصنع النخبة للمعادن</span></div>
+                <p class="rw-row__meta">أمر شراء، <bdi dir="ltr">13-12-2026</bdi></p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">27,300.00</bdi> ر.س</span><span class="rw-status" data-tone="warn" data-erp-status="To Receive and Bill"><svg class="rw-icon" aria-hidden="true"><use href="#st-open"/></svg><span class="rw-vh">الحالة: </span>للاستلام والفوترة</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">PUR-ORD-2026-00325</bdi></a><span class="rw-row__who">مؤسسة الأفق للألمنيوم</span></div>
+                <p class="rw-row__meta">أمر شراء، <bdi dir="ltr">12-12-2026</bdi></p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">9,750.00</bdi> ر.س</span><span class="rw-status" data-tone="warn" data-erp-status="To Bill"><svg class="rw-icon" aria-hidden="true"><use href="#st-dot"/></svg><span class="rw-vh">الحالة: </span>للفوترة</span></div>
+              </li>
+              <li class="rw-row">
+                <div class="rw-row__start"><a class="rw-row__id" href="#" data-mock><bdi dir="ltr">PUR-ORD-2026-00323</bdi></a><span class="rw-row__who">مؤسسة البناء المتكامل</span></div>
+                <p class="rw-row__meta">أمر شراء، <bdi dir="ltr">11-12-2026</bdi></p>
+                <div class="rw-row__end"><span class="rw-row__amount"><bdi dir="ltr">15,600.00</bdi> ر.س</span><span class="rw-status" data-tone="done" data-erp-status="Completed"><svg class="rw-icon" aria-hidden="true"><use href="#st-check"/></svg><span class="rw-vh">الحالة: </span>مكتمل</span></div>
+              </li>
+            </ul>
+            <div class="rw-alert rw-na">
+              <svg class="rw-icon" aria-hidden="true"><use href="#i-unavailable"/></svg>
+              <div class="rw-alert__body">
+                <p class="rw-alert__title">تعذّر تحميل آخر أوامر الشراء</p>
+                <p class="rw-alert__text">باقي محتوى المساحة متاح. أعد التحميل بعد قليل.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Card: دليل الروابط -->
+        <section class="rw-ws-section" aria-labelledby="dir-h">
+          <h2 id="dir-h">التقارير والبيانات الأساسية</h2>
+          <div class="rw-sheet rw-dir">
+            <section class="rw-dir__group" aria-labelledby="g-tx" data-filter-group>
+              <h3 id="g-tx"><svg class="rw-icon" aria-hidden="true"><use href="#i-order"/></svg>المعاملات</h3>
+              <ul>
+                <li data-filter-item data-k="material request mr"><a class="rw-dlink" href="#" data-mock><span data-label>طلب مواد</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="request for quotation rfq"><a class="rw-dlink" href="#" data-mock><span data-label>طلب عرض سعر</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="supplier quotation sq"><a class="rw-dlink" href="#" data-mock><span data-label>عرض سعر مورد</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="purchase order po"><a class="rw-dlink" href="#" data-mock><span data-label>أمر شراء</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="purchase receipt pr استلام"><a class="rw-dlink" href="#" data-mock><span data-label>إيصال استلام</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="purchase invoice pinv"><a class="rw-dlink" href="#" data-mock><span data-label>فاتورة مشتريات</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-sp" data-filter-group>
+              <h3 id="g-sp"><svg class="rw-icon" aria-hidden="true"><use href="#i-users"/></svg>الموردون</h3>
+              <ul>
+                <li data-filter-item data-k="supplier موردين"><a class="rw-dlink" href="#" data-mock><span data-label>مورد</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="supplier group"><a class="rw-dlink" href="#" data-mock><span data-label>مجموعة الموردين</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="contact"><a class="rw-dlink" href="#" data-mock><span data-label>جهة اتصال</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="address"><a class="rw-dlink" href="#" data-mock><span data-label>عنوان</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="supplier scorecard تقييم"><a class="rw-dlink" href="#" data-mock><span data-label>بطاقة تقييم المورد</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-pr" data-filter-group>
+              <h3 id="g-pr"><svg class="rw-icon" aria-hidden="true"><use href="#i-tag"/></svg>الأصناف والأسعار</h3>
+              <ul>
+                <li data-filter-item data-k="item"><a class="rw-dlink" href="#" data-mock><span data-label>صنف</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="price list"><a class="rw-dlink" href="#" data-mock><span data-label>قائمة الأسعار</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="item price"><a class="rw-dlink" href="#" data-mock><span data-label>سعر الصنف</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="pricing rule خصم"><a class="rw-dlink" href="#" data-mock><span data-label>قاعدة التسعير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-rp" data-filter-group>
+              <h3 id="g-rp"><svg class="rw-icon" aria-hidden="true"><use href="#i-chart"/></svg>التقارير الرئيسية</h3>
+              <ul>
+                <li data-filter-item data-k="purchase analytics report"><a class="rw-dlink" href="#" data-mock><span data-label>تحليلات المشتريات</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="purchase order analysis report"><a class="rw-dlink" href="#" data-mock><span data-label>تحليل أوامر الشراء</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="purchase register report"><a class="rw-dlink" href="#" data-mock><span data-label>سجل المشتريات</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="item-wise purchase register report"><a class="rw-dlink" href="#" data-mock><span data-label>سجل المشتريات حسب الصنف</span><span class="rw-dlink__tag">تقرير</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+            <section class="rw-dir__group" aria-labelledby="g-st" data-filter-group>
+              <h3 id="g-st"><svg class="rw-icon" aria-hidden="true"><use href="#i-gear"/></svg>الضرائب والإعدادات</h3>
+              <ul>
+                <li data-filter-item data-k="buying settings"><a class="rw-dlink" href="#" data-mock><span data-label>إعدادات الشراء</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="purchase taxes and charges template ضريبة القيمة المضافة vat ضرائب"><a class="rw-dlink" href="#" data-mock><span data-label>قالب ضرائب المشتريات</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+                <li data-filter-item data-k="terms and conditions"><a class="rw-dlink" href="#" data-mock><span data-label>الشروط والأحكام</span><svg class="rw-icon rw-go" aria-hidden="true"><use href="#i-go"/></svg></a></li>
+              </ul>
+            </section>
+          </div>
+        </section>
+      </div>
+
+      <p class="rw-ws-empty" id="ws-empty" hidden>لا يوجد اختصار أو رابط بهذا الاسم في المشتريات. جرّب <kbd><bdi dir="ltr">Ctrl G</bdi></kbd> للبحث في كل النظام.</p>
+    </div>
+  </main>
+</div>
+<!-- @cmd -->
+<!-- @company -->
+<!-- @js -->
+<script>window.Rewaq.workspace(); window.Rewaq.ready();</script>
+</body>
+</html>

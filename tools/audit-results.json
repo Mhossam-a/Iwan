@@ -1,0 +1,6270 @@
+[
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 121,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 119,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 115,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 69,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 86,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 84,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 80,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 38,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 121,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 119,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 115,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 69,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 86,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 84,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 80,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 38,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 121,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 119,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 115,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 69,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 86,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 84,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 80,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 38,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 121,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 119,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 115,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 69,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 86,
+  "minRatio": 6.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 84,
+  "minRatio": 6.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 80,
+  "minRatio": 6.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 38,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 121,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 119,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 115,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 69,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 86,
+  "minRatio": 6.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 84,
+  "minRatio": 6.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 80,
+  "minRatio": 6.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 38,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 121,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 119,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 115,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 69,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 86,
+  "minRatio": 6.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "overdue",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 84,
+  "minRatio": 6.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unknown",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 80,
+  "minRatio": 6.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "paid",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 38,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 93,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 112,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 93,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 112,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 93,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 112,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 93,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 112,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 93,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 112,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 8.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 93,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 112,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 8.82,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 110,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 145,
+  "minRatio": 6.57,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 82,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 110,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 145,
+  "minRatio": 6.57,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 82,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 110,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 145,
+  "minRatio": 6.57,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 82,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 110,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 145,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 82,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 110,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 145,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 82,
+  "minRatio": 8.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 110,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 145,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 82,
+  "minRatio": 8.82,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 175,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 141,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 148,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 114,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 73,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 175,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 141,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 148,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 114,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 73,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 175,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 141,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 148,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 114,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 73,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 175,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 141,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 148,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 114,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 73,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 175,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 141,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 148,
+  "minRatio": 8.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 114,
+  "minRatio": 8.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 73,
+  "minRatio": 8.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 175,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 141,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 148,
+  "minRatio": 8.74,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 114,
+  "minRatio": 8.74,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 73,
+  "minRatio": 8.82,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 162,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 135,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 136,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 109,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 74,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 162,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 135,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 136,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 109,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 74,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 162,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 135,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 136,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 109,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 74,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 162,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 135,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 136,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 109,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 74,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 162,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 135,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 136,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 109,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 74,
+  "minRatio": 8.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 162,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 135,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 100,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 136,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 109,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشتريات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 74,
+  "minRatio": 8.82,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 156,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 130,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 92,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 131,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 105,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 156,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 130,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 92,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 131,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 105,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 156,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 130,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 92,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 131,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 105,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 156,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 130,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 92,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 131,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 105,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 156,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 130,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 92,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 131,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 105,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 8.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 156,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 130,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 92,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 131,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 105,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الأصول | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 67,
+  "minRatio": 8.82,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 163,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 127,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 90,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 139,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 103,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 66,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 163,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 127,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 90,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 139,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 103,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 66,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 7.14,
+   "--rw-surface": 7.94,
+   "--rw-sunken": 6.62,
+   "--rw-accent-soft": 6.78,
+   "--rw-overlay": 8.09
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 163,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 127,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 90,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 139,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 103,
+  "minRatio": 6.54,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 66,
+  "minRatio": 7.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.89,
+   "--rw-surface": 11,
+   "--rw-sunken": 9.18,
+   "--rw-accent-soft": 9.1,
+   "--rw-overlay": 11.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 163,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 127,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 90,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 139,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 103,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 66,
+  "minRatio": 7.98,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "lapis",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 163,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 127,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 1424,
+  "checked": 90,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 139,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 103,
+  "minRatio": 8.03,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "walnut",
+  "width": 390,
+  "checked": 66,
+  "minRatio": 8.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.24,
+   "--rw-surface": 8.52,
+   "--rw-sunken": 7.75,
+   "--rw-accent-soft": 7.74,
+   "--rw-overlay": 8.05
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "walnut",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 163,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 127,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 1424,
+  "checked": 90,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 139,
+  "minRatio": 8,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "ok",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 103,
+  "minRatio": 8.03,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "clear",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المشاريع | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "graphite",
+  "width": 390,
+  "checked": 66,
+  "minRatio": 8.82,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 11.68,
+   "--rw-surface": 10.77,
+   "--rw-sunken": 9.8,
+   "--rw-accent-soft": 8.94,
+   "--rw-overlay": 10.17
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "accent": "graphite",
+   "state": "unavailable",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 4.7,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 4.04,
+   "--rw-surface": 4.5,
+   "--rw-sunken": 3.75,
+   "--rw-accent-soft": 3.87,
+   "--rw-overlay": 4.58
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "custom": "7FC4F0",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 4.7,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 4.04,
+   "--rw-surface": 4.5,
+   "--rw-sunken": 3.75,
+   "--rw-accent-soft": 3.87,
+   "--rw-overlay": 4.58
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "custom": "7FC4F0",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 6.86,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.56,
+   "--rw-surface": 8.82,
+   "--rw-sunken": 8.02,
+   "--rw-accent-soft": 5.98,
+   "--rw-overlay": 8.33
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "custom": "7FC4F0",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 6.86,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 9.56,
+   "--rw-surface": 8.82,
+   "--rw-sunken": 8.02,
+   "--rw-accent-soft": 5.98,
+   "--rw-overlay": 8.33
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "custom": "7FC4F0",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 4.92,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 4.24,
+   "--rw-surface": 4.71,
+   "--rw-sunken": 3.93,
+   "--rw-accent-soft": 4.06,
+   "--rw-overlay": 4.8
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "custom": "F2D600",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 4.92,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 4.24,
+   "--rw-surface": 4.71,
+   "--rw-sunken": 3.93,
+   "--rw-accent-soft": 4.06,
+   "--rw-overlay": 4.8
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "custom": "F2D600",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 12.45,
+   "--rw-surface": 11.48,
+   "--rw-sunken": 10.44,
+   "--rw-accent-soft": 7.39,
+   "--rw-overlay": 10.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "custom": "F2D600",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 12.45,
+   "--rw-surface": 11.48,
+   "--rw-sunken": 10.44,
+   "--rw-accent-soft": 7.39,
+   "--rw-overlay": 10.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "custom": "F2D600",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 16.41,
+   "--rw-surface": 18.25,
+   "--rw-sunken": 15.23,
+   "--rw-accent-soft": 14.15,
+   "--rw-overlay": 18.6
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "custom": "0A0F1F",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 16.41,
+   "--rw-surface": 18.25,
+   "--rw-sunken": 15.23,
+   "--rw-accent-soft": 14.15,
+   "--rw-overlay": 18.6
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "custom": "0A0F1F",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 138,
+  "minRatio": 4.66,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 4.51,
+   "--rw-surface": 4.16,
+   "--rw-sunken": 3.78,
+   "--rw-accent-soft": 3.32,
+   "--rw-overlay": 3.93
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "custom": "0A0F1F",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "custom",
+  "width": 1424,
+  "checked": 173,
+  "minRatio": 4.66,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 4.51,
+   "--rw-surface": 4.16,
+   "--rw-sunken": 3.78,
+   "--rw-accent-soft": 3.32,
+   "--rw-overlay": 3.93
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "custom": "0A0F1F",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 66,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "open": "cmd",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 149,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "open": "appearance",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 108,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "q": "سعر",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 135,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "open": "menu",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 147,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "open": "path",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 130,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "open": "path2",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 157,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "open": "path",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 187,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "open": "company",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 159,
+  "minRatio": 6.57,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "open": "company",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 121,
+  "minRatio": 4.95,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "co": "other",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "light",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 86,
+  "minRatio": 5.33,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 6.92,
+   "--rw-surface": 7.69,
+   "--rw-sunken": 6.42,
+   "--rw-accent-soft": 6.58,
+   "--rw-overlay": 7.84
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "light",
+   "co": "other",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 66,
+  "minRatio": 6.27,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "open": "cmd",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 149,
+  "minRatio": 6.27,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "open": "appearance",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 108,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "q": "سعر",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 135,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "open": "menu",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المبيعات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 147,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "open": "path",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 130,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "open": "path2",
+   "audit": 1
+  }
+ },
+ {
+  "page": "المخزون | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 157,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "open": "path",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 187,
+  "minRatio": 7.2,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "open": "company",
+   "audit": 1
+  }
+ },
+ {
+  "page": "الحسابات | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 159,
+  "minRatio": 7.65,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "open": "company",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 1424,
+  "checked": 121,
+  "minRatio": 6.04,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "co": "other",
+   "audit": 1
+  }
+ },
+ {
+  "page": "فاتورة مبيعات ACC-SINV-2026-00042 | رواق (نموذج تصميم)",
+  "theme": "dark",
+  "accent": "lapis",
+  "width": 390,
+  "checked": 86,
+  "minRatio": 6.64,
+  "failures": [],
+  "focusRing": {
+   "--rw-canvas": 8.27,
+   "--rw-surface": 7.63,
+   "--rw-sunken": 6.94,
+   "--rw-accent-soft": 6.61,
+   "--rw-overlay": 7.21
+  },
+  "fontLoaded": true,
+  "params": {
+   "theme": "dark",
+   "co": "other",
+   "audit": 1
+  }
+ }
+]
