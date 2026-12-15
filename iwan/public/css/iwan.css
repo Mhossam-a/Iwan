@@ -1,30 +1,200 @@
-/* Iwan 0.1.0: first safe step on a real Desk.
-   It only changes CSS variables that Desk already uses; it does not restyle
-   Desk elements, so it cannot hide or move anything.
+/* Iwan 0.2.0: the calm look for all of Desk.
 
-   Off switch: ?iwan=off in any Desk URL (remembered in this browser),
-   ?iwan=on to turn it back. iwan.js sets data-iwan-off on <html>, and every
-   rule below is written under html:not([data-iwan-off]).
+   How it stays safe:
+   - It changes only colour variables that Desk v16 already uses (Espresso
+     tokens in frappe/public/css/espresso/colors.css). No Desk element is
+     restyled, so nothing can move, hide or stop working.
+   - The grey scale is tinted towards a cool stone, but every step keeps the
+     brightness of Frappe's own grey (measured), so every text/background
+     contrast in Desk stays what Frappe designed.
+   - Off switch: ?iwan=off in any Desk URL (remembered in this browser),
+     ?iwan=on to turn it back. Everything below sits under
+     html:not([data-iwan-off]).
+*/
 
-   Dark mode is left as Desk draws it on purpose: --primary in v16 dark has a
-   known bug (frappe/frappe#48467), so changing it before we inspect a v16
-   test site could make text unreadable. */
-
-/* Older Bootstrap buttons (.btn.btn-primary uses var(--btn-primary)),
-   checkboxes (--checkbox-gradient uses var(--primary)) and links.
-   Lapis instead of near-black: white on #22508F is 8.0:1. */
+/* ---- Light ---------------------------------------------------------- */
 html:not([data-iwan-off]):not([data-theme="dark"]):not(.dark) {
+	--gray-50: #f8f8fa;
+	--gray-100: #f2f3f6;
+	--gray-200: #ebedf1;
+	--gray-300: #dfe2e8;
+	--gray-400: #c0c7d1;
+	--gray-500: #919aa5;
+	--gray-600: #727e8c;
+	--gray-700: #4b525c;
+	--gray-800: #34393f;
+	--gray-900: #15171a;
+	--gray-950: #0e1011;
+	/* Pure white glares; a cool off-white page instead. Cards stay white. */
+	--surface-base: #fafbfc;
+	--surface-elevation-1: #ffffff;
+	--surface-elevation-2: #ffffff;
+	--surface-elevation-3: #ffffff;
+
+	/* Lapis accent instead of near-black: white on #22508F is 8.0:1. */
 	--primary: #22508f;
 	--primary-color: #22508f;
 	--btn-primary: #22508f;
-}
 
-/* v16 header buttons are Espresso buttons (.es-button). Their solid variant
-   reads local variables set on .es-button itself (button.css), so the
-   override has to sit on the button. Red (danger) buttons are left alone.
-   Text stays --ink-base (white in light mode): 8.0:1, 10.5:1, 12.6:1. */
+	--iw-accent: #22508f; --iw-accent-soft: #e2e9f3; --iw-accent-line: #a9bedb; --iw-accent-ink: #1e4882;
+	--iw-warn-fg: #774700; --iw-warn-bg: #f5ead1; --iw-warn-line: #e0c893;
+}
 html:not([data-iwan-off]):not([data-theme="dark"]):not(.dark) .es-button:not([data-theme="red"]) {
 	--bt-solid-bg: #22508f;
 	--bt-solid-bg-hover: #1a3f72;
 	--bt-solid-bg-active: #15335d;
 }
+
+/* ---- Dark ----------------------------------------------------------- */
+html:not([data-iwan-off])[data-theme="dark"], html:not([data-iwan-off]) .dark {
+	--gray-50: #f7f8f9;
+	--gray-100: #d6d9de;
+	--gray-200: #a9afb8;
+	--gray-300: #919aa5;
+	--gray-400: #717b8a;
+	--gray-450: #4c5869;
+	--gray-500: #39424f;
+	--gray-600: #303943;
+	--gray-700: #242a31;
+	--gray-800: #1f242b;
+	--gray-900: #1b1f25;
+	--gray-950: #14171c;
+	/* Old Bootstrap primary buttons: light lapis, text stays Desk's dark ink. */
+	--btn-primary: #8fb1e3;
+	--iw-accent: #8fb1e3; --iw-accent-soft: #1d2a3b; --iw-accent-line: #36506f; --iw-accent-ink: #a6c2eb;
+	--iw-warn-fg: #eac47c; --iw-warn-bg: #33280f; --iw-warn-line: #5a4720;
+}
+/* Solid buttons in dark: light lapis with Desk's own dark text (8.6:1).
+   --primary is not touched in dark: see frappe/frappe#48467. */
+html:not([data-iwan-off])[data-theme="dark"] .es-button:not([data-theme="red"]),
+html:not([data-iwan-off]) .dark .es-button:not([data-theme="red"]) {
+	--bt-solid-bg: #8fb1e3;
+	--bt-solid-bg-hover: #a9c3ea;
+	--bt-solid-bg-active: #c2d5f0;
+}
+
+/* ---- Shared aliases (used by the Company Indicator skin below) ------ */
+html:not([data-iwan-off]) {
+	--iw-s-2: 8px; --iw-s-3: 12px; --iw-s-4: 16px;
+	--iw-r-sm: 6px; --iw-r-md: 10px; --iw-r-pill: 999px; --iw-ctl-h: 36px;
+	--iw-fs-xs: 12px; --iw-fs-sm: 13px;
+	--iw-surface: var(--surface-elevation-1, #fff);
+	--iw-sunken: var(--surface-gray-2);
+	--iw-line: var(--outline-gray-1);
+	--iw-line-strong: var(--outline-gray-3);
+	--iw-ink: var(--ink-gray-8);
+	--iw-ink-2: var(--ink-gray-6);
+	--iw-ink-3: var(--ink-gray-5);
+	--iw-focus: var(--iw-accent, #22508f);
+}
+
+/* ---- Company Indicator (Mhossam-a/Company-indicator) ----------------
+   Only its own ci-* classes are styled, after its CSS. If that app is not
+   installed, none of these selectors match anything.
+   Company colour sits in the dot only; names stay in text colour, so
+   contrast never depends on a company's colour. */
+/* @ci-skin:start ---------------------------------------------------------
+   دمج تطبيق Company Indicator: نفس عناصره وأسماء كلاساته (ci-*)، بتوكنز إيوان.
+   الملف ده بيتطلع لوحده في iwan-company-indicator.css للمرحلة الجاية.
+   كل محدد بيبدأ بـ :root:not([data-iwan-off]) علشان يغلب CSS التطبيق اللي بيتحقن وقت التشغيل، مهما كان ترتيب التحميل.
+   ------------------------------------------------------------------------ */
+:root:not([data-iwan-off]) #company-indicator-badge{display:inline-flex; align-items:center; gap:var(--iw-s-2)}
+:root:not([data-iwan-off]) .ci-pill{
+  display:inline-flex; align-items:center; gap:var(--iw-s-2); min-block-size:var(--iw-ctl-h); padding-block:4px; padding-inline:5px 10px;
+  border:1px solid var(--iw-line-strong); border-radius:var(--iw-r-pill); background:var(--iw-surface); color:var(--iw-ink);
+  font:inherit; text-align:start; cursor:pointer;
+}
+:root:not([data-iwan-off]) .ci-pill:hover{background:var(--iw-sunken)}
+:root:not([data-iwan-off]) .ci-pill:focus-visible, :root:not([data-iwan-off]) .ci-lang:focus-visible{outline:2px solid var(--iw-focus); outline-offset:2px}
+/* لون الشركة في الدائرة بس، والاسم بلون النص: التباين مايعتمدش على لون الشركة */
+:root:not([data-iwan-off]) .ci-avatar{flex:none; display:grid; place-items:center; inline-size:30px; block-size:30px; border-radius:50%; --iw-mark-bg:hsl(var(--ci-h) var(--ci-s, 48%) 36%); color:#fff}
+:root:not([data-iwan-off])[data-theme="dark"] .ci-avatar{--iw-mark-bg:hsl(var(--ci-h) var(--ci-s, 48%) 72%); color:#12161B}
+:root:not([data-iwan-off]) .ci-avatar svg{inline-size:16px; block-size:16px}
+:root:not([data-iwan-off]) .ci-text{display:flex; flex-direction:column; min-inline-size:0; line-height:1.35}
+:root:not([data-iwan-off]) .ci-pill .company-name{font-size:var(--iw-fs-sm); font-weight:600}
+:root:not([data-iwan-off]) .ci-branch{display:inline-flex; align-items:center; gap:3px; font-size:var(--iw-fs-xs); color:var(--iw-ink-2)}
+:root:not([data-iwan-off]) .ci-branch svg{inline-size:12px; block-size:12px}
+:root:not([data-iwan-off]) .ci-chevron, :root:not([data-iwan-off]) .ci-chevron svg{inline-size:16px; block-size:16px; color:var(--iw-ink-2)}
+:root:not([data-iwan-off]) .ci-lang{
+  min-block-size:var(--iw-ctl-h); padding-inline:10px; border:1px solid transparent; border-radius:var(--iw-r-sm);
+  background:transparent; color:var(--iw-ink-2); font:inherit; font-weight:600; cursor:pointer;
+}
+:root:not([data-iwan-off]) .ci-lang:hover{background:var(--iw-sunken); color:var(--iw-ink)}
+
+:root:not([data-iwan-off]) .ci-switcher .ci-search{
+  inline-size:100%; block-size:var(--iw-ctl-h); padding-inline:12px; margin-block-end:var(--iw-s-2);
+  border:1px solid var(--iw-line-strong); border-radius:var(--iw-r-sm); background:var(--iw-surface); color:var(--iw-ink); font:inherit;
+}
+:root:not([data-iwan-off]) .ci-switcher .ci-search::placeholder{color:var(--iw-ink-3); opacity:1}
+:root:not([data-iwan-off]) .ci-switcher .ci-search:focus-visible{outline:2px solid var(--iw-focus); outline-offset:1px}
+:root:not([data-iwan-off]) .ci-switcher .ci-list{max-block-size:320px; overflow-y:auto; margin-inline:-4px; padding:4px}
+:root:not([data-iwan-off]) .ci-switcher .ci-row{
+  display:flex; align-items:center; gap:9px; min-block-size:40px; padding-block:8px; padding-inline:calc(10px + var(--ci-depth, 0) * 20px) 10px;
+  border:1px solid transparent; border-radius:var(--iw-r-sm); color:var(--iw-ink); cursor:pointer;
+}
+:root:not([data-iwan-off]) .ci-switcher .ci-row:hover{background:var(--iw-sunken)}
+/* الاختيار: خلفية + إطار + علامة صح (مش باللون بس). التطبيق نفسه مش محتاج يتغير عشان دي */
+:root:not([data-iwan-off]) .ci-switcher .ci-row.active{background:var(--iw-accent-soft); border-color:var(--iw-accent-line)}
+:root:not([data-iwan-off]) .ci-switcher .ci-row.active::after{
+  content:""; flex:none; inline-size:18px; block-size:18px; background:var(--iw-accent-ink);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat; mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+:root:not([data-iwan-off]) .ci-switcher .ci-row:focus-visible{outline:2px solid var(--iw-focus); outline-offset:1px}
+:root:not([data-iwan-off]) .ci-switcher .ci-row.is-group .ci-row-name{font-weight:700}
+:root:not([data-iwan-off]) .ci-switcher .ci-dot{flex:none; position:relative; inline-size:10px; block-size:10px; border-radius:50%; --iw-mark-bg:hsl(var(--ci-h) var(--ci-s, 48%) 42%)}
+:root:not([data-iwan-off])[data-theme="dark"] .ci-switcher .ci-dot{--iw-mark-bg:hsl(var(--ci-h) var(--ci-s, 48%) 68%)}
+:root:not([data-iwan-off]) .ci-switcher .ci-row-name{flex:1; min-inline-size:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+:root:not([data-iwan-off]) .ci-switcher .ci-tag{flex:none; padding-inline:5px; border:1px solid var(--iw-line-strong); border-radius:4px; font-size:var(--iw-fs-xs); line-height:18px; color:var(--iw-ink-2)}
+:root:not([data-iwan-off]) .ci-switcher .ci-empty{padding-block:14px; padding-inline:6px; text-align:center; color:var(--iw-ink-2)}
+:root:not([data-iwan-off]) .ci-switcher .ci-list.is-flat .ci-row{padding-inline-start:10px}
+:root:not([data-iwan-off]) .ci-switcher .ci-branch-row{margin-block-start:var(--iw-s-4)}
+:root:not([data-iwan-off]) .ci-switcher .ci-branch-row .control-label{display:block; margin-block-end:4px; font-size:var(--iw-fs-sm); font-weight:600; color:var(--iw-ink-2)}
+:root:not([data-iwan-off]) .ci-switcher .ci-branch-select{
+  inline-size:100%; block-size:var(--iw-ctl-h); padding-inline:10px; border:1px solid var(--iw-line-strong);
+  border-radius:var(--iw-r-sm); background:var(--iw-surface); color:var(--iw-ink); font:inherit;
+}
+:root:not([data-iwan-off]) .ci-switcher .ci-branch-select:focus-visible{outline:2px solid var(--iw-focus); outline-offset:1px}
+:root:not([data-iwan-off]) .ci-switcher .ci-all{display:inline-block; margin-block-start:var(--iw-s-3); font-size:var(--iw-fs-sm)}
+@media (forced-colors:active){
+  :root:not([data-iwan-off]) .ci-switcher .ci-row.active{outline:2px solid Highlight}
+  :root:not([data-iwan-off]) .ci-switcher .ci-row.active::after{background:CanvasText}
+}
+/* شعار الشركة: الثيم بيحطه بمتغيرات (--iw-logo وأخواتها) من iwan.js، من غير ما يغيّر عناصر التطبيق.
+   الشعار على أرضية بيضا في الوضعين لأن الشعارات متصممة للأبيض، وحواليه إطار رفيع يفصله عن الغامق.
+   لو الشركة مالهاش شعار أو ملفه مااتحمّلش، المتغيرات مش موجودة فبيفضل الشكل البديل (لون الشركة + أيقونة) */
+:root:not([data-iwan-off]) #company-indicator-badge .ci-avatar, :root:not([data-iwan-off]) .ci-switcher .ci-dot, :root:not([data-iwan-off]) .ci-company-banner::after{
+  padding:var(--iw-logo-pad, 0); box-shadow:var(--iw-logo-ring, none);
+  background:var(--iw-logo, none) center / contain no-repeat content-box, var(--iw-logo-bg, var(--iw-mark-bg, transparent)) border-box;
+}
+:root:not([data-iwan-off]) #company-indicator-badge .ci-avatar > svg{visibility:var(--iw-logo-icon, visible)}
+/* لو أي شركة ليها شعار: كل العلامات مربعات بحواف ناعمة وبنفس المقاس، علشان الأسماء تفضل على خط واحد */
+:root:not([data-iwan-off])[data-iw-logos] #company-indicator-badge .ci-avatar{border-radius:8px}
+/* الشعار العريض بياخد عرضه (لحد 72px) في الشارة والبانر، بدل ما يصغر لحد ما يتقريش */
+:root:not([data-iwan-off]) #company-indicator-badge .ci-avatar, :root:not([data-iwan-off]) .ci-company-banner::after{inline-size:clamp(28px, calc(24px * var(--iw-logo-ratio, 1) + 6px), 72px)}
+:root:not([data-iwan-off])[data-iw-logos] .ci-switcher .ci-dot{inline-size:28px; block-size:28px; border-radius:7px}
+:root:not([data-iwan-off])[data-iw-logos] .ci-switcher .ci-dot::after{
+  content:""; position:absolute; inset:6px; background:#fff; visibility:var(--iw-logo-icon, visible);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M5%2021V4h10v17M15%209h4v12%27%2F%3E%3Cpath%20d%3D%27M8.5%208h3M8.5%2012h3M8.5%2016h3M3%2021h18%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M5%2021V4h10v17M15%209h4v12%27%2F%3E%3Cpath%20d%3D%27M8.5%208h3M8.5%2012h3M8.5%2016h3M3%2021h18%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat;
+}
+:root:not([data-iwan-off])[data-theme="dark"][data-iw-logos] .ci-switcher .ci-dot::after{background:#12161B}
+
+/* بانر «شركة المستند» في الفورم: التطبيق بيحطه فوق .form-layout، ومن غير أزرار */
+:root:not([data-iwan-off]) .ci-company-banner{
+  display:flex; align-items:center; gap:var(--iw-s-3); padding-block:8px; padding-inline:12px;
+  border:1px solid var(--iw-line); border-radius:var(--iw-r-md); background:var(--iw-sunken); color:var(--iw-ink-2); font-size:var(--iw-fs-sm);
+}
+:root:not([data-iwan-off]) .ci-company-banner .ci-banner-icon{flex:none; display:grid; place-items:center; color:var(--iw-ink-2)}
+:root:not([data-iwan-off]) .ci-company-banner .ci-banner-icon svg{inline-size:18px; block-size:18px}
+:root:not([data-iwan-off]) .ci-company-banner .ci-banner-text{flex:1; min-inline-size:0}
+/* شركة مختلفة: لون «انتباه» + أيقونة التحذير + الجملة نفسها، مش اللون لوحده */
+:root:not([data-iwan-off]) .ci-company-banner.ci-mismatch{border-color:var(--iw-warn-line); background:var(--iw-warn-bg); color:var(--iw-ink); font-weight:600}
+:root:not([data-iwan-off]) .ci-company-banner.ci-mismatch .ci-banner-icon{color:var(--iw-warn-fg)}
+/* ختم في آخر البانر: شعار شركة المستند، بيظهر بس لو ليها شعار اتحمّل */
+:root:not([data-iwan-off]) .ci-company-banner::after{content:""; display:var(--iw-logo-display, none); flex:none; block-size:28px; border-radius:7px}
+
+@media (max-width:640px){
+  :root:not([data-iwan-off]) #company-indicator-badge{inline-size:100%}
+  :root:not([data-iwan-off]) .ci-pill{flex:1}
+  :root:not([data-iwan-off]) .ci-chevron{margin-inline-start:auto}
+}
+/* @ci-skin:end */

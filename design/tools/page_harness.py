@@ -28,6 +28,12 @@ tr.update({
 	"Sales Analytics": "تحليلات المبيعات", "Accounts Receivable": "الذمم المدينة", "Purchase Analytics": "تحليلات المشتريات",
 	"Accounts Payable": "الذمم الدائنة", "Stock Balance": "رصيد المخزون", "Stock Ledger": "دفتر أستاذ المخزون",
 	"General Ledger": "دفتر الأستاذ العام", "Trial Balance": "ميزان المراجعة", "Fixed Asset Register": "سجل الأصول الثابتة",
+	"Balance Sheet": "الميزانية العمومية", "Profit and Loss Statement": "قائمة الأرباح والخسائر", "Cash Flow": "التدفق النقدي",
+	"Trial Balance for Party": "ميزان مراجعة الأطراف", "Customer Ledger Summary": "ملخص دفتر العملاء", "Supplier Ledger Summary": "ملخص دفتر الموردين",
+	"Accounts Receivable Summary": "ملخص الذمم المدينة", "Accounts Payable Summary": "ملخص الذمم الدائنة", "Sales Register": "سجل المبيعات",
+	"Purchase Register": "سجل المشتريات", "Gross Profit": "مجمل الربح", "Budget Variance Report": "تقرير انحراف الميزانية",
+	"Bank Reconciliation Statement": "كشف التسوية البنكية", "Bank Transaction": "معاملة بنكية", "Cost Center": "مركز التكلفة",
+	"Budget": "الميزانية", "Period Closing Voucher": "قيد إقفال الفترة",
 })
 
 STUB = """
@@ -54,7 +60,7 @@ window.frappe = {
 		can_read: function (dt) { return params.get("noread") === "all" ? false : noRead.indexOf(dt) < 0; },
 		can_create: function (dt) { return ["Sales Invoice", "Quotation", "Customer", "Journal Entry", "Payment Entry", "Task", "Purchase Order"].indexOf(dt) > -1; },
 	},
-	boot: { allowed_reports: { "Sales Analytics": 1, "Accounts Receivable": 1, "General Ledger": 1, "Trial Balance": 1, "Stock Balance": 1, "Accounts Payable": 1 } },
+	boot: { allowed_reports: Object.fromEntries(["Sales Analytics","Accounts Receivable","General Ledger","Trial Balance","Stock Balance","Accounts Payable","Balance Sheet","Profit and Loss Statement","Cash Flow","Trial Balance for Party","Customer Ledger Summary","Supplier Ledger Summary","Accounts Receivable Summary","Accounts Payable Summary","Sales Register","Purchase Register","Gross Profit","Bank Reconciliation Statement","Stock Ledger","Fixed Asset Register"].map(function (r) { return [r, 1]; })) },
 	defaults: { get_user_default: function () { return "Premium Aluminium & Glazing Systems"; } },
 	router: { slug: function (d) { return d.toLowerCase().replace(/ /g, "-"); } },
 	route_history: params.get("norecent") ? [] : [
@@ -64,7 +70,7 @@ window.frappe = {
 	],
 	db: { count: function (dt, a) {
 		var COUNTS = { "Sales Invoice": 7, "Sales Order": 12, "Quotation": 0, "Purchase Order": 5, "Material Request": 3, "Purchase Invoice": 2,
-			"Stock Entry": 4, "Delivery Note": 1, "Journal Entry": 9, "Payment Entry": 0, "Asset": 1, "Project": 6, "Task": 14, "Timesheet": 2 };
+			"Stock Entry": 4, "Delivery Note": 1, "Bank Transaction": 23, "Journal Entry": 9, "Payment Entry": 0, "Asset": 1, "Project": 6, "Task": 14, "Timesheet": 2 };
 		IWAN_LOG.push(["count", dt, a.filters]);
 		return new Promise(function (ok, no) {
 			setTimeout(function () { (params.get("fail") === dt) ? no(new Error("mock")) : ok(COUNTS[dt] || 0); }, params.get("shot") ? 0 : 450);

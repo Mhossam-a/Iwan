@@ -32,37 +32,43 @@ var IWAN_MODULES = [
 		key: "selling", cards: [["Overdue sales invoices", "Sales Invoice", { status: "Overdue", docstatus: 1 }], ["Sales orders to deliver", "Sales Order", { status: "To Deliver and Bill", docstatus: 1 }], ["Open quotations", "Quotation", { status: "Open", docstatus: 1 }]],
 		label: "Selling", icon: "m-selling",
 		lists: [["Customer", "i-user"], ["Quotation", "i-quote"], ["Sales Order", "i-order"], ["Delivery Note", "i-truck"], ["Sales Invoice", "i-invoice"]],
-		reports: ["Sales Analytics", "Accounts Receivable"],
+		reports: [["Sales", ["Sales Analytics", "Sales Order Analysis", "Sales Register", "Gross Profit"]], ["Customers", ["Accounts Receivable", "Customer Ledger Summary"]]],
 	},
 	{
 		key: "buying", cards: [["Purchase orders to receive", "Purchase Order", { status: "To Receive and Bill", docstatus: 1 }], ["Pending material requests", "Material Request", { status: "Pending", docstatus: 1 }], ["Overdue purchase invoices", "Purchase Invoice", { status: "Overdue", docstatus: 1 }]],
 		label: "Buying", icon: "m-buying",
 		lists: [["Supplier", "i-users"], ["Material Request", "i-inbox"], ["Request for Quotation", "i-quote"], ["Supplier Quotation", "i-quote"], ["Purchase Order", "i-order"], ["Purchase Receipt", "i-truck"], ["Purchase Invoice", "i-invoice"]],
-		reports: ["Purchase Analytics", "Accounts Payable"],
+		reports: [["Purchases", ["Purchase Analytics", "Purchase Order Analysis", "Purchase Register"]], ["Suppliers", ["Accounts Payable", "Supplier Ledger Summary"]]],
 	},
 	{
 		key: "stock", cards: [["Draft stock entries", "Stock Entry", { docstatus: 0 }], ["Draft delivery notes", "Delivery Note", { docstatus: 0 }], ["Pending material requests", "Material Request", { status: "Pending", docstatus: 1 }]],
 		label: "Stock", icon: "m-stock",
 		lists: [["Item", "i-box"], ["Warehouse", "i-warehouse"], ["Stock Entry", "i-swap"], ["Stock Reconciliation", "i-scale"], ["Delivery Note", "i-truck"], ["Purchase Receipt", "i-truck"]],
-		reports: ["Stock Balance", "Stock Ledger"],
+		reports: [["Stock", ["Stock Balance", "Stock Ledger", "Stock Projected Qty", "Stock Ageing"]]],
 	},
 	{
-		key: "accounting", cards: [["Draft journal entries", "Journal Entry", { docstatus: 0 }], ["Draft payment entries", "Payment Entry", { docstatus: 0 }], ["Overdue sales invoices", "Sales Invoice", { status: "Overdue", docstatus: 1 }]],
+		key: "accounting", cards: [["Overdue sales invoices", "Sales Invoice", { status: "Overdue", docstatus: 1 }], ["Overdue purchase invoices", "Purchase Invoice", { status: "Overdue", docstatus: 1 }], ["Unreconciled bank transactions", "Bank Transaction", { status: "Unreconciled", docstatus: 1 }], ["Draft journal entries", "Journal Entry", { docstatus: 0 }], ["Draft payment entries", "Payment Entry", { docstatus: 0 }]],
 		label: "Accounting", icon: "m-accounting",
-		lists: [["Account", "i-tree"], ["Journal Entry", "i-journal"], ["Payment Entry", "i-pay"], ["Sales Invoice", "i-invoice"], ["Purchase Invoice", "i-invoice"]],
-		reports: ["General Ledger", "Trial Balance", "Accounts Receivable", "Accounts Payable"],
+		lists: [["Account", "i-tree"], ["Journal Entry", "i-journal"], ["Payment Entry", "i-pay"], ["Sales Invoice", "i-invoice"], ["Purchase Invoice", "i-invoice"], ["Bank Transaction", "i-bank"], ["Cost Center", "i-tree"], ["Budget", "i-scale"], ["Period Closing Voucher", "i-lock"]],
+		reports: [
+			["Financial statements", ["Balance Sheet", "Profit and Loss Statement", "Cash Flow", "Trial Balance"]],
+			["Ledgers", ["General Ledger", "Trial Balance for Party", "Customer Ledger Summary", "Supplier Ledger Summary"]],
+			["Receivables and payables", ["Accounts Receivable", "Accounts Receivable Summary", "Accounts Payable", "Accounts Payable Summary"]],
+			["Registers and profit", ["Sales Register", "Purchase Register", "Gross Profit", "Budget Variance Report"]],
+			["Bank", ["Bank Reconciliation Statement"]],
+		],
 	},
 	{
 		key: "assets", cards: [["Draft assets", "Asset", { docstatus: 0 }], ["Assets in maintenance", "Asset", { status: "In Maintenance" }], ["Assets out of order", "Asset", { status: "Out of Order" }]],
 		label: "Assets", icon: "m-assets",
 		lists: [["Asset", "i-building"], ["Asset Category", "i-tag"], ["Asset Movement", "i-swap"], ["Asset Maintenance", "i-wrench"]],
-		reports: ["Fixed Asset Register"],
+		reports: [["Assets", ["Fixed Asset Register", "Asset Depreciation Ledger", "Asset Depreciations and Balances"]]],
 	},
 	{
 		key: "projects", cards: [["Open projects", "Project", { status: "Open" }], ["Overdue tasks", "Task", { status: "Overdue" }], ["Draft timesheets", "Timesheet", { docstatus: 0 }]],
 		label: "Projects", icon: "m-projects",
 		lists: [["Project", "i-flag"], ["Task", "i-check"], ["Timesheet", "i-clock"]],
-		reports: [],
+		reports: [["Projects", ["Project Summary", "Daily Timesheet Summary"]]],
 	},
 ];
 
@@ -91,8 +97,15 @@ function iwan_render(root) {
 				return { dt: l[0], label: __(l[0]), icon: l[1], create: can("can_create", l[0]) };
 			}),
 			cards: (m.cards || []).filter(function (c) { return can("can_read", c[1]); }),
-			reports: reports_allowed ? m.reports.filter(function (r) { return !!reports_allowed[r]; }) : [],
+			report_groups: (m.reports || []).map(function (g) {
+				return [g[0], reports_allowed ? g[1].filter(function (r) { return !!reports_allowed[r]; }) : []];
+			}).filter(function (g) { return g[1].length; }),
 		};
+	}).map(function (m) {
+		var flat = [];
+		m.report_groups.forEach(function (g) { g[1].forEach(function (r) { if (flat.indexOf(r) < 0) flat.push(r); }); });
+		m.reports = flat;
+		return m;
 	}).filter(function (m) { return m.lists.length || m.reports.length; });
 
 	// The company in this session (Company Indicator or the user default).
@@ -183,7 +196,10 @@ function iwan_render(root) {
 						'<span class="iwan-card__dt">' + esc(__(c[1])) + "</span></a></li>";
 				}).join("") + "</ul>" : "") +
 			(m.lists.length ? '<h3 class="iwan-sub">' + esc(__("Lists")) + '</h3><ul class="iwan-tiles">' + m.lists.map(list_tile).join("") + "</ul>" : "") +
-			(m.reports.length ? '<h3 class="iwan-sub">' + esc(__("Reports")) + '</h3><ul class="iwan-reports">' + m.reports.map(report_link).join("") + "</ul>" : "");
+			(m.report_groups.length ? '<h3 class="iwan-sub">' + esc(__("Reports")) + '</h3><div class="iwan-report-groups">' +
+				m.report_groups.map(function (g) {
+					return '<section class="iwan-report-group"><h4>' + esc(__(g[0])) + '</h4><ul class="iwan-reports">' + g[1].map(report_link).join("") + "</ul></section>";
+				}).join("") + "</div>" : "");
 		store.set("iwan-module", key);
 		m.cards.forEach(function (c, i) {
 			var a = mainEl.querySelector('[data-card="' + i + '"]');
