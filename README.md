@@ -4,13 +4,23 @@
 
 A calm, Arabic-first Desk theme for ERPNext v16.
 
-## الحالة دلوقتي / Status
+## اللي فيه / What it does
 
-**النسخة 0.0.2: أول خطوة آمنة على موقع حقيقي.** بتغيّر لون التمييز في الوضع الفاتح بس (لازوردي بدل الأسود)، عن طريق متغيرات CSS اللي Desk بيستخدمها أصلًا. مفيش DocTypes، ولا أحداث على المستندات، ولا مهام مجدولة، فمش بتقرا ولا بتكتب أي بيانات.
+**النسخة 0.1.0**
 
-التصميم الكامل (الـDock بأسماء، وقايمة «انتقل إلى»، والإعدادات، والحالات) لسه نموذج في [`design/`](design/README.md). هيدخل التطبيق خطوة خطوة بعد ما نفحص شكل صفحات Desk على موقع اختبار v16.
+- **صفحة إيوان** (`/desk/iwan`)، وليها أيقونة في شاشة التطبيقات جنب ERPNext:
+  - **Dock بالأسماء** للمبيعات والمشتريات والمخزون والحسابات والأصول والمشاريع.
+  - **«محتاج متابعة»:** أرقام حقيقية لشركة الجلسة، زي الفواتير المتأخرة والأوامر اللي مستنية تسليم أو استلام والمسودات. الضغط على الرقم بيفتح القائمة متفلترة. لو رقم ماوصلش، بيظهر «الرقم غير متاح» مش صفر.
+  - **القوائم والتقارير** بتاعة كل وحدة، وزرار «جديد» بيظهر بس لو حسابك يقدر ينشئ المستند.
+  - **بحث** في القوائم والتقارير، و**آخر ما فتحته**.
+  - لون التمييز (لازوردي، جوزي، رصاصي)، والوضع الفاتح والغامق، وحركة بسيطة بتقف لو الجهاز طالب تقليل الحركة.
+- **الأزرار الأساسية في باقي Desk** بقت لازوردي في الوضع الفاتح.
 
-Version 0.0.2 only recolours the light-mode accent through Desk's own CSS variables. The full design is a static mock in [`design/`](design/README.md).
+**الأمان:** مفيش DocTypes، ولا أحداث على المستندات، ولا مهام مجدولة. الصفحة بتعدّ المستندات اللي حسابك يقدر يشوفها بس (`frappe.db.count`)، زي ما القائمة نفسها بتعمل، ومابتكتبش أي حاجة.
+
+معاينة الصفحة ببيانات وهمية: [`design/iwan-page-preview.html`](design/iwan-page-preview.html). وباقي التصميم في [`design/`](design/README.md).
+
+Iwan 0.1.0 adds its own Desk page (`/desk/iwan`, on the apps screen): a labelled module dock, live "needs attention" counts for the session company, each module's lists and reports, search and recently opened. It only counts documents the user can already see and never writes data.
 
 ## التثبيت / Install
 

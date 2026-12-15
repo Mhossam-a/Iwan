@@ -1,4 +1,4 @@
-/* Iwan 0.0.2: first safe step on a real Desk.
+/* Iwan 0.1.0: first safe step on a real Desk.
    It only changes CSS variables that Desk already uses; it does not restyle
    Desk elements, so it cannot hide or move anything.
 
