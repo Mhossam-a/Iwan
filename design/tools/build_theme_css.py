@@ -27,6 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "iwan" / "public" / "css" / "iwan.css"
 SHARED = ROOT / "design" / "src" / "iwan-desk-shared.css"
+FIXES = ROOT / "design" / "src" / "iwan-frappe-fixes.css"
 JS = ROOT / "iwan" / "public" / "js" / "iwan.js"
 
 # --- colour maths (kept identical to iwan.js) ------------------------------
@@ -292,6 +293,7 @@ parts.append(block(f"{ON}{WS_ACCENT} .widget.shortcut-widget-box:hover .widget-l
 
 parts.append("\n")
 parts.append(SHARED.read_text(encoding="utf-8"))
+parts.append(FIXES.read_text(encoding="utf-8"))
 OUT.write_text("".join(parts), encoding="utf-8")
 
 # --- report -----------------------------------------------------------------

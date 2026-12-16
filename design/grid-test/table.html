@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light" data-theme-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frappe v16 child table: test page (mock data)</title>
+<!-- FRAPPE_DESK_CSS -->
+<!-- IWAN_CSS -->
+<!-- IWAN_JS -->
+</head>
+<!-- Built by design/tools/grid_test.py: Frappe's own desk CSS compiled from source, the row markup grid_row.js makes, mock data. -->
+<body class="" data-route="Form/Sales Invoice/new-sales-invoice-1">
+<div class="main-section">
+<div class="container page-body">
+<div class="page-wrapper"><div class="page-content">
+<div class="layout-main-section-wrapper"><div class="layout-main-section frappe-card form-layout">
+<div class="form-page">
+<div class="row form-section card-section visible-section">
+<div class="section-body">
+<div class="form-column col-sm-12">
+<form>
+<div class="frappe-control" data-fieldtype="Table" data-fieldname="items">
+<div class="form-grid-wrap" id="grid-host"></div>
+</div>
+</form>
+</div></div></div></div></div></div></div></div></div></div>
+
+<script>
+// Columns as Sales Invoice Item shows them, widths as grid.js computes them.
+const COLS = [
+	{ fieldname: "item_code", label: "الصنف", fieldtype: "Link", width: 200, reqd: 1 },
+	{ fieldname: "item_name", label: "اسم الصنف", fieldtype: "Data", width: 140 },
+	{ fieldname: "qty", label: "الكمية", fieldtype: "Float", width: 100, reqd: 1 },
+	{ fieldname: "uom", label: "وحدة القياس", fieldtype: "Link", width: 140 },
+	{ fieldname: "rate", label: "السعر", fieldtype: "Currency", width: 100, reqd: 1 },
+	{ fieldname: "amount", label: "المبلغ", fieldtype: "Currency", width: 100, read_only: 1 },
+];
+const SYMBOL = new URLSearchParams(location.search).get("sym") || "ر.س";
+let editable = null, nrows = 0;
+
+const $ = (h) => { const t = document.createElement("template"); t.innerHTML = h.trim(); return t.content.firstElementChild; };
+
+function make_grid() {
+	const host = document.getElementById("grid-host");
+	host.innerHTML = `
+	<div class="grid-field">
+		<label class="control-label">الأصناف</label>
+		<div class="form-grid-container"><div class="form-grid">
+			<div class="grid-heading-row"></div>
+			<div class="grid-body"><div class="rows"></div>
+				<div class="grid-empty text-center text-extra-muted hidden">لا توجد صفوف</div></div>
+		</div></div>
+		<div class="small form-clickable-section grid-footer"><div class="flex justify-between"><div class="grid-buttons">
+			<button class="btn btn-xs btn-secondary grid-add-row" type="button" id="add">إضافة صف</button>
+		</div></div></div>
+	</div>`;
+	const head = $(`<div class="grid-row"><div class="data-row row m-0"></div></div>`);
+	const r = head.firstElementChild;
+	r.append($(`<div class="row-check sortable-handle col"><input type="checkbox" class="grid-row-check" tabindex="-1"></div>`));
+	r.append($(`<div class="row-index sortable-handle grid-static-col col"><span>رقم</span></div>`));
+	for (const c of COLS) {
+		r.append($(`<div class="col grid-static-col ${c.fieldtype === "Float" || c.fieldtype === "Currency" ? "text-right" : ""}" data-fieldname="${c.fieldname}" data-fieldtype="${c.fieldtype}" style="flex: 1 0 ${c.width}px; width: ${c.width}px;"><div class="field-area" style="display:none"></div><div class="static-area ellipsis ${c.reqd ? "reqd" : ""}">${c.label}</div></div>`));
+	}
+	r.querySelectorAll(".grid-static-col[data-fieldname]")[COLS.length - 1].classList.add("grid-data-last");
+	r.append($(`<div class="col grid-static-col pointer"><a>⚙</a></div>`));
+	host.querySelector(".grid-heading-row").append(head);
+	host.querySelector("#add").addEventListener("click", add_row);
+}
+
+function control(c, value) {
+	if (c.fieldtype === "Link") {
+		return $(`<div class="form-group frappe-control" data-fieldtype="Link" data-fieldname="${c.fieldname}">
+			<div class="link-field ui-front" style="position: relative;">
+				<div class="awesomplete"><input type="text" class="input-with-feedback form-control input-sm" data-fieldtype="Link" data-fieldname="${c.fieldname}" placeholder="${c.label}" value="${value || ""}" autocomplete="off" aria-expanded="false" role="combobox">
+				<ul role="listbox" hidden></ul></div>
+				<span class="link-btn" style="display:none"><a class="btn-clear" style="display: inline-flex;">×</a><a class="btn-open" style="display: inline-flex;">→</a></span>
+			</div></div>`);
+	}
+	const input = `<input type="text" class="input-with-feedback form-control input-sm bold" data-fieldtype="${c.fieldtype}" data-fieldname="${c.fieldname}" placeholder="${c.label}" value="${value ?? ""}" ${c.read_only ? "disabled" : ""}>`;
+	if (c.fieldtype === "Currency") {
+		return $(`<div class="form-group frappe-control" data-fieldtype="Currency" data-fieldname="${c.fieldname}">
+			<div class="grid-currency-input grid-currency-has-value" ><span class="grid-currency-prefix">${SYMBOL}</span>${input}</div></div>`);
+	}
+	return $(`<div class="form-group frappe-control" data-fieldtype="${c.fieldtype}" data-fieldname="${c.fieldname}">${input}</div>`);
+}
+
+function static_text(c, v) {
+	if (v === "" || v == null) return "";
+	if (c.fieldtype === "Currency") return `<div style="text-align: right">${SYMBOL} ${v}</div>`;
+	if (c.fieldtype === "Float") return `<div style="text-align: right">${v}</div>`;
+	return v;
+}
+
+function make_row(doc) {
+	const w = $(`<div class="grid-row" data-idx="${doc.idx}"><div class="data-row row m-0"></div></div>`);
+	const r = w.firstElementChild;
+	r.append($(`<div class="row-check sortable-handle col"><input type="checkbox" class="grid-row-check" tabindex="-1"></div>`));
+	r.append($(`<div class="row-index sortable-handle grid-static-col col"><span>${doc.idx}</span></div>`));
+	for (const c of COLS) {
+		const col = $(`<div class="col grid-static-col ${c.fieldtype === "Float" || c.fieldtype === "Currency" ? "text-right" : ""}" data-fieldname="${c.fieldname}" data-fieldtype="${c.fieldtype}" style="flex: 1 0 ${c.width}px; width: ${c.width}px;" tabindex="0"><div class="field-area" style="display:none"></div><div class="static-area ellipsis">${static_text(c, doc[c.fieldname])}</div></div>`);
+		col._c = c;
+		r.append(col);
+	}
+	r.querySelectorAll(".grid-static-col[data-fieldname]")[COLS.length - 1].classList.add("grid-data-last");
+	r.append($(`<div class="col"><div class="btn-open-row" title="تعديل"><a>✎</a></div></div>`));
+	w._doc = doc;
+	r.addEventListener("click", (e) => { if (!e.target.closest(".row-check,.row-index")) toggle_editable(w, true, e.target.closest(".grid-static-col")); });
+	return w;
+}
+
+// grid_row.js toggle_editable_row: one row in edit mode; each cell keeps its control once made.
+function toggle_editable(w, show, cell) {
+	const r = w.firstElementChild;
+	if (show) {
+		if (editable && editable !== w) toggle_editable(editable, false);
+		r.classList.add("editable-row");
+		r.querySelectorAll(".grid-static-col[data-fieldname]").forEach((col) => {
+			const fa = col.querySelector(".field-area"), sa = col.querySelector(".static-area");
+			if (!fa.firstElementChild) fa.append(control(col._c, w._doc[col._c.fieldname]));
+			sa.style.display = "none"; fa.style.display = "";
+		});
+		r.querySelectorAll(".grid-currency-input").forEach((wr) => {
+			const sym = wr.querySelector(".grid-currency-prefix,.grid-currency-suffix");
+			wr.style.setProperty("--grid-currency-symbol-width", sym.getBoundingClientRect().width + "px");
+		});
+		editable = w;
+		const first = (cell && cell.querySelector("input")) || r.querySelector("input.form-control");
+		first.focus();
+		if (first.dataset.fieldtype === "Link" && !first.value) open_dropdown(first);
+	} else {
+		r.classList.remove("editable-row");
+		r.querySelectorAll(".grid-static-col[data-fieldname]").forEach((col) => {
+			const c = col._c, inp = col.querySelector("input.form-control");
+			if (inp) w._doc[c.fieldname] = inp.value;
+			col.querySelector(".static-area").innerHTML = static_text(c, w._doc[c.fieldname]);
+			col.querySelector(".static-area").style.display = ""; col.querySelector(".field-area").style.display = "none";
+		});
+		document.querySelectorAll(".awesomplete > ul").forEach((u) => (u.hidden = true));
+		editable = null;
+	}
+}
+
+// A Link with no value opens its list on focus (link.js on_input).
+function open_dropdown(input) {
+	const ul = input.parentElement.querySelector("ul");
+	ul.innerHTML = ["لابتوب ديل", "شاشة سامسونج 27", "طابعة إتش بي", "ماوس لاسلكي", "كيبورد عربي"].map((t, i) =>
+		`<li role="option" aria-selected="${i === 0}"><a><p><strong>ITEM-000${i + 1}</strong></p><span class="small">${t}</span></a></li>`).join("");
+	ul.hidden = false;
+	input.setAttribute("aria-expanded", "true");
+}
+
+function add_row() {
+	nrows += 1;
+	const doc = { idx: nrows, item_code: "", item_name: "", qty: 1, uom: "", rate: 0, amount: 0 };
+	const w = make_row(doc);
+	document.querySelector(".grid-body .rows").append(w);
+	toggle_editable(w, true);
+}
+
+// Fill a row the way a user does: pick an item, then Tab through.
+function fill(w, i) {
+	const set = (f, v) => { const el = w.querySelector(`input[data-fieldname="${f}"]`); if (el) el.value = v; };
+	set("item_code", `ITEM-000${i}`); set("item_name", ["لابتوب ديل", "شاشة سامسونج 27", "طابعة إتش بي", "ماوس لاسلكي"][i % 4]);
+	set("qty", 2); set("uom", "وحدة"); set("rate", "1,250.00"); set("amount", "2,500.00");
+	w.querySelectorAll(".awesomplete > ul").forEach((u) => (u.hidden = true));
+}
+
+// Every visible box inside a row must stay inside that row and inside its own cell.
+function overlaps() {
+	const out = [];
+	document.querySelectorAll(".grid-body .grid-row").forEach((w) => {
+		const rr = w.firstElementChild.getBoundingClientRect();
+		w.querySelectorAll(".grid-static-col, .grid-static-col *").forEach((el) => {
+			if (el.closest(".awesomplete > ul")) return; // the open list is meant to float over rows
+			const cs = getComputedStyle(el);
+			if (cs.display === "none" || cs.visibility === "hidden") return;
+			const b = el.getBoundingClientRect();
+			if (!b.width || !b.height) return;
+			const cell = el.closest(".grid-static-col"), cb = cell.getBoundingClientRect();
+			const tag = `row ${w._doc.idx} ${cell.dataset.fieldname || "index"} ${el.tagName.toLowerCase()}.${[...el.classList].slice(0, 2).join(".")}`;
+			if (b.bottom > rr.bottom + 0.5 || b.top < rr.top - 0.5) out.push(`${tag}: ${Math.round(b.height)}px tall, spills ${Math.round(Math.max(b.bottom - rr.bottom, rr.top - b.top))}px out of the row`);
+			if (el !== cell && (b.left < cb.left - 0.5 || b.right > cb.right + 0.5) && getComputedStyle(cell).overflow !== "hidden") out.push(`${tag}: spills ${Math.round(Math.max(cb.left - b.left, b.right - cb.right))}px out of its cell sideways`);
+		});
+	});
+	return out;
+}
+
+function cell_overlaps() {
+	const out = [], box = document.querySelector(".form-grid-container").getBoundingClientRect();
+	document.querySelectorAll(".grid-row .data-row").forEach((r) => {
+		const cells = [...r.children].map((c) => [c, c.getBoundingClientRect()]).filter(([, b]) => b.right > box.left + 1 && b.left < box.right - 1);
+		for (let i = 0; i < cells.length; i++) for (let j = i + 1; j < cells.length; j++) {
+			const [a, A] = cells[i], [b, B] = cells[j];
+			const w = Math.min(A.right, B.right, box.right) - Math.max(A.left, B.left, box.left);
+			if (w > 1) out.push(`${r.closest(".grid-row").dataset.idx || "head"}: ${a.dataset.fieldname || a.className.split(" ")[0]} covers ${b.dataset.fieldname || b.className.split(" ")[0]} by ${Math.round(w)}px`);
+		}
+	});
+	return out;
+}
+function currency_overlaps() {
+	const out = [];
+	document.querySelectorAll(".grid-currency-input.grid-currency-has-value").forEach((wr) => {
+		if (!wr.offsetParent) return;
+		const sym = wr.querySelector(".grid-currency-prefix,.grid-currency-suffix"), inp = wr.querySelector("input");
+		const s = sym.getBoundingClientRect(), b = inp.getBoundingClientRect(), cs = getComputedStyle(inp);
+		const c = document.createElement("canvas").getContext("2d"); c.font = cs.font;
+		const tw = c.measureText(inp.value).width;
+		const left = cs.textAlign === "left" || (cs.textAlign === "start" && cs.direction === "ltr") || (cs.textAlign === "end" && cs.direction === "rtl");
+		const tL = left ? b.left + parseFloat(cs.paddingLeft) : b.right - parseFloat(cs.paddingRight) - tw, tR = tL + tw;
+		const w = Math.min(s.right, tR) - Math.max(s.left, tL);
+		if (w > 0) out.push(`${inp.dataset.fieldname} "${inp.value}" and "${sym.textContent}" overlap by ${Math.round(w)}px (align ${cs.textAlign}, dir ${cs.direction})`);
+	});
+	return out;
+}
+
+async function measure(n = 4) {
+	for (let i = 0; i < n; i++) { add_row(); if (i < n - 1) fill(window.T.rows()[i], i + 1); }
+	await new Promise((r) => setTimeout(r, 60));
+	const c = document.querySelector(".form-grid-container");
+	const res = { iwan: document.documentElement.hasAttribute("data-iwan-off") ? "off" : "on", width: innerWidth, full: document.body.classList.contains("full-width"),
+		scrollable: c.scrollWidth > c.clientWidth, spill: overlaps().slice(0, 3), cells: cell_overlaps().slice(0, 3), currency: currency_overlaps() };
+	if (res.scrollable) { c.scrollLeft = -c.scrollWidth; await new Promise((r) => setTimeout(r, 40)); res.cells_scrolled = cell_overlaps().slice(0, 4); c.scrollLeft = 0; }
+	return JSON.stringify(res);
+}
+if (new URLSearchParams(location.search).get("full")) document.body.classList.add("full-width");
+
+// grid.js setup_column_resize + save_column_width: existing cells get flex 0 0, new rows use col[1].
+function resize(fieldname, width) {
+	document.querySelectorAll(`.grid-static-col[data-fieldname="${fieldname}"]`).forEach((c) => { c.style.width = width + "px"; c.style.flex = `0 0 ${width}px`; });
+	COLS.find((c) => c.fieldname === fieldname).width = width;
+}
+// Every column must start and end at the same x in the heading and in every row.
+function alignment() {
+	const out = [], head = {};
+	document.querySelectorAll(".grid-heading-row .grid-static-col[data-fieldname]").forEach((c) => (head[c.dataset.fieldname] = c.getBoundingClientRect()));
+	document.querySelectorAll(".grid-body .grid-row").forEach((w) => w.querySelectorAll(".grid-static-col[data-fieldname]").forEach((c) => {
+		const b = c.getBoundingClientRect(), H = head[c.dataset.fieldname];
+		const d = Math.max(Math.abs(b.left - H.left), Math.abs(b.right - H.right));
+		if (d > 1) out.push(`row ${w.dataset.idx} ${c.dataset.fieldname}: ${Math.round(b.width)}px wide at x=${Math.round(b.left)}, heading ${Math.round(H.width)}px at x=${Math.round(H.left)}`);
+	}));
+	return out;
+}
+
+// Two rows, widen two columns, then add three more: what the user did.
+async function scenario(resize_too = true) {
+	add_row(); fill(window.T.rows()[0], 1); add_row(); fill(window.T.rows()[1], 2);
+	if (resize_too) { resize("item_name", 200); resize("uom", 90); }
+	add_row(); fill(window.T.rows()[2], 3); add_row(); fill(window.T.rows()[3], 4); add_row();
+	await new Promise((r) => setTimeout(r, 80));
+	const a = alignment();
+	const geo = [...document.querySelectorAll(".grid-heading-row .grid-static-col[data-fieldname]")].map((c) => { const b = c.getBoundingClientRect(); return `${c.dataset.fieldname}:${Math.round(b.left)}+${Math.round(b.width)}`; }).join(" ");
+	return JSON.stringify({ iwan: document.documentElement.hasAttribute("data-iwan-off") ? "off" : "on", full: document.body.classList.contains("full-width"), width: innerWidth,
+		misaligned: a.length, sample: a.slice(0, 2), spill: overlaps().length, cells: cell_overlaps().length, heading: geo });
+}
+
+make_grid();
+window.T = { scenario, resize, alignment, measure, cell_overlaps, currency_overlaps, add_row, fill, overlaps, toggle_editable, rows: () => [...document.querySelectorAll(".grid-body .grid-row")] };
+</script>
+</body>
+</html>

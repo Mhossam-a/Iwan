@@ -3,7 +3,7 @@
 // only (localStorage), so nothing is written to ERPNext.
 // ?iwan=off turns the theme off in this browser, ?iwan=on turns it back on.
 (function () {
-	var VERSION = "0.4.0";
+	var VERSION = "0.4.1";
 	// Same list as design/tools/build_theme_css.py (the build checks it).
 	var ACCENTS = {
 		lapis: "#22508f",

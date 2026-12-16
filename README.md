@@ -6,6 +6,15 @@ A calm, Arabic-first Desk theme for ERPNext v16.
 
 ## اللي فيه / What it does
 
+**النسخة 0.4.1: إصلاح جدول الصفوف في Frappe v16**
+
+- **المشكلة:** لو وسّعت عمود في جدول الصفوف (زي أصناف الفاتورة) بسحب حافته، وبعدين ضفت صفوف قبل ما تحفظ، أعمدة الصفوف الجديدة بتطلع مش على خط العناوين والصفوف اللي فوقها، وكأن الخانات داخلة في بعض. بعد الحفظ بترجع مظبوطة.
+- **السبب:** ده عيب في Frappe v16 نفسه، وموجود كمان في develop، ومش من إيوان. Frappe بيرسم كل خانة بـ`flex: 1 0`، يعني الخانات بتتقاسم المساحة الفاضية. لكن وانت بتسحب الحافة، Frappe بيحط `flex: 0 0` على الخانات الموجودة بس، فالصفوف اللي بتتضاف بعدها بتتقاسم المساحة بطريقة تانية.
+- **الإصلاح:** كل خانات البيانات بتتقاسم المساحة بنفس الطريقة، زي ما Frappe بيرسمها بعد الحفظ بالظبط. العرض اللي سحبته بيتحفظ ويتستخدم عادي. لما مفيش توسيع، الشكل نفس شكل Frappe بالبيكسل.
+- الإصلاح في [design/src/iwan-frappe-fixes.css](design/src/iwan-frappe-fixes.css)، وده المكان الوحيد اللي إيوان بيغيّر فيه مقاس أي حاجة. `?iwan=off` بيقفله مع باقي إيوان، علشان تقارن بـFrappe من غيره.
+- [check_layout_safety.py](design/tools/check_layout_safety.py) بيوقف أي نسخة فيها قاعدة بتغيّر مقاس أو مكان حاجة في ERPNext، إلا الإصلاحات المكتوبة باسمها في القائمة.
+- [grid_test.py](design/tools/grid_test.py) بيبني صفحة تجربة لجدول الصفوف بـCSS بتاع Frappe الأصلي، بعد ما يتجمّع من الكود المصدري. الصور: [قبل](design/screenshots/grid-widen-before.jpg)، [بعد](design/screenshots/grid-widen-after.jpg).
+
 **النسخة 0.4.0: إعدادات مساحات العمل وصفحة إيوان**
 
 في إيوان ‹ الإعدادات:
@@ -52,7 +61,7 @@ A calm, Arabic-first Desk theme for ERPNext v16.
 
 معاينة الصفحة ببيانات وهمية: [`design/iwan-page-preview.html`](design/iwan-page-preview.html). وباقي التصميم في [`design/`](design/README.md).
 
-Iwan 0.4.0 adds workspace settings (raised or flat cards; coloured or grey numbers, link headings and shortcuts), Iwan page settings (which modules show; needs-attention numbers on or off) and readable muted text (Frappe's ink-gray-5 is 4.17:1). Iwan 0.3.0 adds Settings (Iwan > Settings): on/off, six accents or any colour (auto-adjusted for contrast), cool/warm/Frappe greys, calm or clear colour, and Desk's own light/dark switch. Saved per browser; nothing is written to ERPNext. All Iwan translations now carry the context "Iwan" so they never change Frappe or ERPNext wording.
+Iwan 0.4.1 fixes a Frappe v16 child-table bug: after a column is widened by dragging its edge, rows added before saving no longer line up with the heading (grid.js sets flex 0 0 on existing cells while grid_row.js draws new ones with flex 1 0; also in develop). Every data cell now shares spare width as after a save. It is Iwan's only layout rule, listed in design/tools/check_layout_safety.py; design/tools/grid_test.py builds a test page from Frappe's own compiled CSS. Iwan 0.4.0 adds workspace settings (raised or flat cards; coloured or grey numbers, link headings and shortcuts), Iwan page settings (which modules show; needs-attention numbers on or off) and readable muted text (Frappe's ink-gray-5 is 4.17:1). Iwan 0.3.0 adds Settings (Iwan > Settings): on/off, six accents or any colour (auto-adjusted for contrast), cool/warm/Frappe greys, calm or clear colour, and Desk's own light/dark switch. Saved per browser; nothing is written to ERPNext. All Iwan translations now carry the context "Iwan" so they never change Frappe or ERPNext wording.
 
 Iwan 0.1.0 adds its own Desk page (`/desk/iwan`, on the apps screen): a labelled module dock, live "needs attention" counts for the session company, each module's lists and reports, search and recently opened. It only counts documents the user can already see and never writes data.
 

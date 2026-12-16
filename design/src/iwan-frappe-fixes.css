@@ -1,0 +1,20 @@
+
+/* ---- Frappe v16 fixes ------------------------------------------------
+ * The only place where Iwan changes layout: each rule here corrects a Frappe
+ * bug that Iwan's own test reproduces with Iwan switched off, names the Frappe
+ * code it corrects, and is listed in design/tools/check_layout_safety.py.
+ * ?iwan=off switches these off with the rest of Iwan, to compare with Frappe.
+ */
+
+/* Child table: rows added after a column is widened no longer line up.
+ * grid_row.js make_column draws every cell with "flex: 1 0 <width>px", so all
+ * cells share the spare width. grid.js setup_column_resize sets
+ * "flex: 0 0 <width>px" on the cells that exist while the edge is dragged, so
+ * those stop sharing it, while rows added afterwards still share it: their
+ * columns shift against the heading and the rows above (33px in the test).
+ * Saving redraws every row with "1 0", which is why it then looks right.
+ * Here every data cell shares the spare width as after a save; the dragged
+ * width is still saved and used. */
+html:not([data-iwan-off]) .form-grid .grid-static-col[data-fieldname] {
+	flex-grow: 1 !important;
+}
